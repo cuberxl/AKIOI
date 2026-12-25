@@ -1561,7 +1561,7 @@ body.dag-panel-open .dag-legend { opacity: .25; }
 
 /* 拖拽流畅度 */
 #dag-viewport { will-change: transform; }
-.dag-svg { contain: layout style paint; }
+.dag-svg { contain: style; }
 .dag-node .dag-box { transition: none; }
 .dag-node:hover .dag-box { stroke-width: 2; stroke-opacity: 1; }
 
@@ -1700,3 +1700,29 @@ body.dag-panel-open .dag-legend { opacity: .25; }
   color: var(--text-2); font: inherit; font-size: 12px; cursor: pointer;
 }
 .dag-tools button:hover { color: var(--text); border-color: var(--line-2); }
+
+/* ================= 第 49 轮：折叠默认、根节点、浅边、深色适配 ================= */
+
+/* 画布不被 SVG 自身裁切（消除「边界」） */
+.dag-svg { overflow: visible; }
+
+/* 边更浅 */
+.dag-edge.sem { stroke-opacity: .28; stroke-width: 1.5; }
+.dag-edge.chain { stroke-opacity: .08; stroke-width: 1; }
+
+/* 根节点 */
+.dag-root-box { fill: var(--card); stroke: var(--accent); stroke-width: 1.6; }
+.dag-root-t { fill: var(--text); font-size: 15px; font-weight: 700; }
+.dag-root-s { fill: var(--muted); font-size: 10px; }
+.dag-root-edge { stroke-width: 1.2; stroke-opacity: .3; }
+
+/* 深色模式：紫色系控件压暗，避免发白 */
+[data-theme="dark"] .dp-pill,
+[data-theme="dark"] .topic-level { background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); }
+[data-theme="dark"] .dag-frame { fill-opacity: .18; }
+[data-theme="dark"] .dag-frame-t { opacity: .92; }
+[data-theme="dark"] .dag-sub-t { fill: var(--text-2); }
+[data-theme="dark"] .dag-toggle-bg { fill: var(--bg-soft); }
+[data-theme="dark"] .radar-area { fill: color-mix(in srgb, var(--accent) 16%, transparent); }
+[data-theme="dark"] .radar-meter { background: var(--line-2); }
+

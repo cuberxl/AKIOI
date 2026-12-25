@@ -945,8 +945,21 @@
     if (dagCollapsed) return dagCollapsed;
     dagCollapsed = new Set();
     try {
-      var arr = JSON.parse(localStorage.getItem(DAG_COLLAPSE_KEY) || '[]');
-      if (Array.isArray(arr)) arr.forEach(function (id) { dagCollapsed.add(id); });
+      var raw = localStorage.getItem(DAG_COLLAPSE_KEY);
+      if (raw === null) {
+        var S = window.AKIOI_SYLLABUS;
+        if (S && S.nodes) {
+          var seen = {};
+          S.nodes.forEach(function (n) {
+            var cid = 'c:' + n.sec;
+            if (!seen[cid]) { seen[cid] = 1; dagCollapsed.add(cid); }
+          });
+        }
+        saveCollapsed();
+      } else {
+        var arr = JSON.parse(raw || '[]');
+        if (Array.isArray(arr)) arr.forEach(function (id) { dagCollapsed.add(id); });
+      }
     } catch (e) {}
     return dagCollapsed;
   }
@@ -973,14 +986,14 @@
     var set = loadCollapsed();
     if (set.has(nodeId)) set.delete(nodeId); else set.add(nodeId);
     saveCollapsed();
-    buildDag();
+    buildDag(true);
   }
 
   function expandAllDag() {
     var set = loadCollapsed();
     set.clear();
     saveCollapsed();
-    buildDag();
+    buildDag(true);
   }
 
   function collapseAllDag() {
@@ -995,7 +1008,7 @@
       });
     }
     saveCollapsed();
-    buildDag();
+    buildDag(true);
   }
 
   // 折叠到第 N 级（1=只看章节，2=章节+小节，3=全部展开）
@@ -1016,10 +1029,10 @@
       }
     }
     saveCollapsed();
-    buildDag();
+    buildDag(true);
   }
 
-  function buildDag() {
+  function buildDag(keepView) {
     var S = window.AKIOI_SYLLABUS;
     var svg = document.getElementById('dag-svg');
     var vp = document.getElementById('dag-viewport');
@@ -1044,8 +1057,6 @@
       n.hit = n.problems.filter(function (p) { return done.has(p.pid); }).length;
       n.pct = n.problems.length ? Math.round(n.hit / n.problems.length * 100) : 0;
     });
-    if (!nodes.length) return;
-
     // 2) 树：root -> 章节 -> 小节 -> 知识点
     var root = { id: 'root', label: '算法知识架构', children: [] };
     var chapterMap = {};
@@ -1080,6 +1091,7 @@
 
     // 4) 布局：每个章节一列，折叠的章节收窄，列依可见宽度顺序排
     var COLW = 214, GAP = 72, NARROW = 168, PAD = 34, TOP = 46, ROW = 62, HEAD = 28, NW = 178, NH = 52;
+    var Y0 = PAD + 78;
     var blocks = [];
     var cursorX = PAD;
     var maxH = 0;
@@ -1118,13 +1130,13 @@
     });
 
     var width = Math.max(360, cursorX - GAP + PAD);
-    var height = PAD * 2 + TOP + Math.max(1, maxH) + 40;
+    var height = Y0 + TOP + Math.max(1, maxH) + 50;
 
     // 给叶子绝对坐标
     blocks.forEach(function (b) {
       b.subs.forEach(function (sub) {
         sub.leaves.forEach(function (n) {
-          n.y = PAD + TOP + sub.y + HEAD + n._row * ROW;
+          n.y = Y0 + TOP + sub.y + HEAD + n._row * ROW;
         });
       });
     });
@@ -1141,7 +1153,7 @@
     gBands.setAttribute('class', 'dag-frames');
     blocks.forEach(function (b) {
       var pad = 18;
-      var fy = PAD - 10;
+      var fy = Y0 - 10;
       var fh = b.ch.collapsed ? 56 : b.h + 58;
       var frame = document.createElementNS(NS, 'rect');
       frame.setAttribute('x', b.x - pad);
@@ -1192,7 +1204,7 @@
         st.setAttribute('data-id', sub.sb.id);
         var s = document.createElementNS(NS, 'text');
         s.setAttribute('x', b.x + 2);
-        s.setAttribute('y', PAD + TOP + sub.y + 18);
+        s.setAttribute('y', Y0 + TOP + sub.y + 18);
         s.setAttribute('class', 'dag-sub-t');
         s.textContent = (sub.sb.collapsed ? '▸ ' : '▾ ') + sub.sb.label;
         st.appendChild(s);
@@ -1200,6 +1212,42 @@
         gBands.appendChild(st);
       });
     });
+    // 根节点
+    var rw = 200, rh = 52, rx0 = Math.max(PAD, (width - rw) / 2), ry0 = PAD - 2;
+    var rootBox = document.createElementNS(NS, 'g');
+    rootBox.setAttribute('class', 'dag-root');
+    var rrect = document.createElementNS(NS, 'rect');
+    rrect.setAttribute('x', rx0); rrect.setAttribute('y', ry0);
+    rrect.setAttribute('width', rw); rrect.setAttribute('height', rh);
+    rrect.setAttribute('rx', '14');
+    rrect.setAttribute('class', 'dag-root-box');
+    rootBox.appendChild(rrect);
+    var rt = document.createElementNS(NS, 'text');
+    rt.setAttribute('x', rx0 + rw / 2); rt.setAttribute('y', ry0 + 23);
+    rt.setAttribute('text-anchor', 'middle');
+    rt.setAttribute('class', 'dag-root-t');
+    rt.textContent = '算法知识架构';
+    rootBox.appendChild(rt);
+    var rs = document.createElementNS(NS, 'text');
+    rs.setAttribute('x', rx0 + rw / 2); rs.setAttribute('y', ry0 + 41);
+    rs.setAttribute('text-anchor', 'middle');
+    rs.setAttribute('class', 'dag-root-s');
+    rs.textContent = (S.nodes ? S.nodes.length : nodes.length) + ' 个知识点';
+    rootBox.appendChild(rs);
+    gBands.appendChild(rootBox);
+
+    blocks.forEach(function (b) {
+      if (!b.frame) return;
+      var path = document.createElementNS(NS, 'path');
+      var x1 = rx0 + rw / 2, y1 = ry0 + rh;
+      var x2 = b.frame.x + b.frame.w / 2, y2 = b.frame.y;
+      path.setAttribute('d', 'M' + x1 + ',' + y1 + ' C' + x1 + ',' + (y1 + 34) + ' ' + x2 + ',' + (y2 - 34) + ' ' + x2 + ',' + y2);
+      path.setAttribute('fill', 'none');
+      path.setAttribute('class', 'dag-root-edge');
+      path.setAttribute('stroke', b.color);
+      gBands.appendChild(path);
+    });
+
     vp.appendChild(gBands);
 
     // 6) 连线：只画可见节点之间
@@ -1313,27 +1361,7 @@
       });
     }
 
-    // 下一步推荐（只考虑可见节点）
-    var nextNode = null;
-    nodes.forEach(function (n) {
-      var unlocked = n.pre.every(function (pid) { var p = byId[pid]; return p ? p.pct === 100 : true; });
-      if (!unlocked || n.pct === 100 || !n.problems.length) return;
-      if (!nextNode) { nextNode = n; return; }
-      if (n.pct > 0 && nextNode.pct === 0) { nextNode = n; return; }
-      if ((n.pct > 0) === (nextNode.pct > 0) && n.level < nextNode.level) nextNode = n;
-    });
-    if (nextNode) {
-      var g2 = gNodes.querySelector('[data-id="' + nextNode.id + '"]');
-      if (g2) g2.classList.add('is-next');
-      var pill = document.getElementById('dag-next');
-      if (pill) {
-        pill.hidden = false;
-        pill.textContent = '下一步 · ' + nextNode.name;
-        pill.addEventListener('click', function () { openNodePanel(nextNode); });
-      }
-    }
-
-    initPanZoom(svg, vp, width, height);
+    initPanZoom(svg, vp, width, height, keepView);
   }
 
     function openNodePanel(n) {
@@ -1414,7 +1442,7 @@
     if (panel) panel.hidden = true;
     document.body.classList.remove('dag-panel-open');
   }
-    function initPanZoom(svg, vp, width, height) {
+    function initPanZoom(svg, vp, width, height, keepView) {
     dagVP = vp;
     var state = dagView;
     var raf = null;
@@ -1439,13 +1467,16 @@
       state.y = (chh - height * k) / 2;
       apply();
     }
-    requestAnimationFrame(fit);
-    if (window.ResizeObserver) new ResizeObserver(fit).observe(host);
+    if (!keepView) requestAnimationFrame(fit);
+    if (window.ResizeObserver && !host.__resizeObs) {
+      host.__resizeObs = true;
+      new ResizeObserver(fit).observe(host);
+    }
 
     svg.addEventListener('wheel', function (e) {
       e.preventDefault();
       var k = state.k * (e.deltaY > 0 ? 0.92 : 1.08);
-      k = Math.max(0.3, Math.min(2, k));
+      k = Math.max(0.15, Math.min(2, k));
       var r = svg.getBoundingClientRect();
       var px = e.clientX - r.left, py = e.clientY - r.top;
       state.x = px - (px - state.x) * (k / state.k);

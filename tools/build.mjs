@@ -281,7 +281,6 @@ writeFileSync(join(root, 'training', 'index.html'), SHELL({
           <option value="3">3 级</option>
         </select>
       </div>
-      <button type="button" class="dag-next" id="dag-next" hidden></button>
       <div class="dag-legend" id="dag-legend"></div>
       <div class="dag-bar-actions">
         <button type="button" id="dag-zoom-out" title="缩小">－</button>
@@ -377,6 +376,7 @@ function versionize(file) {
   if (next !== html) writeFileSync(p, next, 'utf8');
 }
 ['index.html', 'tools/index.html', 'exam/index.html'].forEach(versionize);
+
 
 
 
