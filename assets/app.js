@@ -898,6 +898,12 @@
       depthSel.value = '';
     });
 
+    var edgeBtn = document.getElementById('dag-edges-toggle');
+    if (edgeBtn) edgeBtn.addEventListener('click', function () {
+      var on = dag.classList.toggle('show-all');
+      edgeBtn.classList.toggle('on', on);
+    });
+
     var lvBox = document.getElementById('dag-levels');
     if (lvBox) lvBox.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('button[data-ph]') : null;
@@ -1359,15 +1365,33 @@
       gNodes.appendChild(g);
     });
 
-    // ---- 依赖边（只画可见叶子之间的） ----
+    // ---- 依赖边：默认隐藏，悬停/点击节点时只显示它的前置与后继 ----
     var visSet = {};
     visibleLeaves.forEach(function (n) { visSet[n.id] = 1; });
+    var depEdges = [];
     visibleLeaves.forEach(function (n) {
       n.pre.forEach(function (pid) {
         var p = byId[pid];
         if (!p || !visSet[pid]) return;
-        gDep.appendChild(makeEdge(p.x + p.w, p.y + p.h / 2, n.x, n.y + n.h / 2, 'dag-edge sem', 'var(--accent)'));
+        var el2 = makeEdge(p.x + p.w, p.y + p.h / 2, n.x, n.y + n.h / 2, 'dag-edge sem', 'var(--accent)');
+        el2.setAttribute('data-from', pid);
+        el2.setAttribute('data-to', n.id);
+        gDep.appendChild(el2);
+        depEdges.push(el2);
       });
+    });
+    function highlightDeps(id) {
+      depEdges.forEach(function (el2) {
+        var on = !!id && (el2.getAttribute('data-from') === id || el2.getAttribute('data-to') === id);
+        el2.classList.toggle('on', on);
+      });
+    }
+    var pinnedId = null;
+    Array.prototype.forEach.call(gNodes.querySelectorAll('.dag-node'), function (g) {
+      var id = g.getAttribute('data-id');
+      g.addEventListener('mouseenter', function () { highlightDeps(id); });
+      g.addEventListener('mouseleave', function () { highlightDeps(pinnedId); });
+      g.addEventListener('click', function () { pinnedId = id; highlightDeps(id); });
     });
 
     vp.appendChild(gTree);

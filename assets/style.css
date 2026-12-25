@@ -1732,3 +1732,14 @@ body.dag-panel-open .dag-legend { opacity: .25; }
 .dag-box.dag-sub-box { fill: var(--card); stroke-opacity: .35; }
 .dag-sub-t { fill: var(--text-2); font-size: 12px; font-weight: 600; }
 .dag-edge.sem { stroke-width: 1.4; stroke-opacity: .26; }
+
+/* ---------- 依赖边：默认隐藏，悬停/点击高亮；「连线」开关显示全部 ---------- */
+.dag-overlay .dag-edge.sem { stroke-opacity: 0; transition: stroke-opacity .15s ease; }
+.dag-overlay .dag-edge.sem.on { stroke-opacity: .6; }
+.dag-overlay.show-all .dag-edge.sem { stroke-opacity: .16; }
+.dag-edge-toggle {
+  height: 28px; padding: 0 10px; border-radius: 7px; flex: none;
+  border: 1px solid var(--line); background: var(--card);
+  color: var(--text-2); font: inherit; font-size: 12px; cursor: pointer;
+}
+.dag-edge-toggle.on { color: var(--accent); border-color: var(--accent); }

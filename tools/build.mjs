@@ -271,6 +271,7 @@ writeFileSync(join(root, 'training', 'index.html'), SHELL({
         <button type="button" data-ph="P" title="入门级 + 提高级">P</button>
         <button type="button" data-ph="X" class="on" title="全部">X</button>
       </div>
+      <button type="button" class="dag-edge-toggle" id="dag-edges-toggle" title="显示全部依赖连线">连线</button>
       <div class="dag-tools" id="dag-tools">
         <button type="button" data-act="expand">展开全部</button>
         <button type="button" data-act="collapse">全部折叠</button>
