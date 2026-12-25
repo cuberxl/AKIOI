@@ -1682,3 +1682,6 @@ body.dag-panel-open .dag-legend { opacity: .25; }
 /* 语义依赖边：统一用强调色，保证在全览缩放下也看得见 */
 .dag-edge.sem { stroke: var(--accent); stroke-width: 2.4; stroke-opacity: .65; }
 .dag-edge.chain { stroke: var(--muted); stroke-width: 1; stroke-opacity: .16; stroke-dasharray: 5 5; }
+
+/* 小节标题（列内分段） */
+.dag-sub-t { fill: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: .04em; }

@@ -554,17 +554,18 @@
     if (!svg || !S || !S.nodes) return;
     var NS = 'http://www.w3.org/2000/svg';
 
-    var stats = [];
-    for (var lv = 1; lv <= 10; lv++) {
+    var secs = [];
+    S.nodes.forEach(function (n) { if (secs.indexOf(n.sec) < 0) secs.push(n.sec); });
+    secs.sort(function (x, y) { return (parseInt(x, 10) || 0) - (parseInt(y, 10) || 0); });
+    var stats = secs.map(function (sec) {
       var total = 0, hit = 0;
       S.nodes.forEach(function (n) {
-        if (n.level !== lv) return;
+        if (n.sec !== sec) return;
         n.problems.forEach(function (p) { total++; if (done.has(p.pid)) hit++; });
       });
-      stats.push({ key: 'L' + lv, name: lv + ' 级', total: total, hit: hit, pct: total ? hit / total : 0 });
-    }
-    var use = stats.filter(function (s) { return s.total > 0; });
-    if (use.length < 3) use = stats;
+      return { key: sec.split(' ')[0] || sec, name: sec, total: total, hit: hit, pct: total ? hit / total : 0 };
+    });
+    var use = stats;
 
     var c = 170, R = 116;
     svg.innerHTML = '';
@@ -625,7 +626,7 @@
       stats.forEach(function (s) {
         var row = el('div', 'radar-row');
         row.appendChild(el('span', 'radar-key', s.key));
-        row.appendChild(el('span', 'radar-name', 'NOI 大纲 ' + s.name + ' · ' + s.total + ' 题'));
+        row.appendChild(el('span', 'radar-name', s.name + ' · ' + s.total + ' 题'));
         var meter = el('span', 'radar-meter');
         var fill = el('i');
         fill.style.width = Math.round(s.pct * 100) + '%';
@@ -930,7 +931,7 @@
 
     var nodes = S.nodes.map(function (n) {
       return {
-        id: n.id, name: n.title, sub: n.sub, sec: n.sec, level: n.level, phase: n.phase,
+        id: n.id, name: n.title, sub: n.sub, sec: n.sec, level: n.level, phase: n.phase, diff: n.diff,
         label: n.label, pre: (n.pre || []).slice(), problems: n.problems || []
       };
     });
@@ -951,22 +952,25 @@
     nodes.forEach(function (n) { n.pre = n.pre.filter(function (p) { return byId[p]; }); });
     if (!nodes.length) return;
 
-    // 按「章节 + 小结」分组
+    // 按顶层章节分组
     var groups = [];
     nodes.forEach(function (n) {
-      var key = n.sec + '|' + n.sub;
+      var key = n.sec;
       var g = null;
       for (var i = 0; i < groups.length; i++) if (groups[i].key === key) { g = groups[i]; break; }
       if (!g) { g = { key: key, sec: n.sec, sub: n.sub, items: [] }; groups.push(g); }
       g.items.push(n);
     });
-    groups.sort(function (a, b) { return SEC_ORDER.indexOf(a.sec) - SEC_ORDER.indexOf(b.sec); });
+    groups.sort(function (a, b) { return (parseInt(a.sec, 10) || 0) - (parseInt(b.sec, 10) || 0); });
 
     var COL = 286, ROW = 62, PAD = 34, NW = 178, NH = 52, TOP = 40;
     var maxRows = 0;
     groups.forEach(function (g) {
-      g.items.sort(function (a, b) { return a.level - b.level || a.id.localeCompare(b.id); });
-      maxRows = Math.max(maxRows, g.items.length);
+      g.items.sort(function (a, b) { return (parseInt(a.id.slice(1), 10) || 0) - (parseInt(b.id.slice(1), 10) || 0); });
+      var subs = [];
+      g.items.forEach(function (n) { if (subs.indexOf(n.sub) < 0) subs.push(n.sub); });
+      g.rows = g.items.length + Math.max(0, subs.length - 1) * 0.35;
+      maxRows = Math.max(maxRows, g.rows);
     });
 
     groups.forEach(function (g, gi) {
@@ -974,13 +978,20 @@
       g.hue = Math.round((gi * 360) / groups.length);
       g.color = 'hsl(' + g.hue + ', 68%, 55%)';
       g.soft = 'hsl(' + g.hue + ', 68%, 55%, .07)';
-      var offset = (maxRows - g.items.length) / 2;
-      g.items.forEach(function (n, i) {
+      var offset = (maxRows - g.rows) / 2;
+      var y = PAD + TOP + offset * ROW;
+      var lastSub = null;
+      g.items.forEach(function (n) {
+        var first = lastSub !== n.sub;
+        if (lastSub !== null && first) y += ROW * 0.35 + 14;
+        lastSub = n.sub;
+        n.subHead = first ? n.sub : null;
         n.color = g.color;
         n.x = PAD + gi * COL;
-        n.y = PAD + TOP + (i + offset) * ROW;
+        n.y = y;
         n.w = NW;
         n.h = NH;
+        y += ROW;
       });
     });
 
@@ -1020,6 +1031,17 @@
       head.setAttribute('fill', g.color);
       head.textContent = g.sec + ' · ' + g.sub;
       gBands.appendChild(head);
+    });
+    groups.forEach(function (g) {
+      g.items.forEach(function (n) {
+        if (!n.subHead) return;
+        var sh = document.createElementNS(NS, 'text');
+        sh.setAttribute('x', n.x + 2);
+        sh.setAttribute('y', n.y - 9);
+        sh.setAttribute('class', 'dag-sub-t');
+        sh.textContent = n.subHead;
+        gBands.appendChild(sh);
+      });
     });
     vp.appendChild(gBands);
 
@@ -1168,7 +1190,7 @@
     var meta = document.getElementById('dp-meta');
     if (meta) {
       meta.innerHTML = '';
-      meta.appendChild(el('span', 'dp-pill', 'NOI 大纲 ' + n.level + ' 级'));
+      meta.appendChild(el('span', 'dp-pill', '难度 ' + (n.diff || n.phase) + ' · NOI ' + n.level + ' 级'));
       meta.appendChild(el('span', 'dp-pill', n.problems.length + ' 题'));
       var hit = n.problems.filter(function (p) { return done.has(p.pid); }).length;
       meta.appendChild(el('span', 'dp-pill', '已完成 ' + hit + '/' + n.problems.length));

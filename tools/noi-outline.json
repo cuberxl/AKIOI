@@ -2,1263 +2,1326 @@
   "items": [
     {
       "id": "K1",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 3,
-      "title": "链表：单链表、双向链表、循环链表"
+      "sec": "0 前置能力",
+      "sub": "前置",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "编程语言基础、STL、输入输出、调试"
     },
     {
       "id": "K2",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 3,
-      "title": "栈"
+      "sec": "0 前置能力",
+      "sub": "前置",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "时间/空间复杂度分析、数据范围估算"
     },
     {
       "id": "K3",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 3,
-      "title": "队列"
+      "sec": "0 前置能力",
+      "sub": "前置",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "递归与迭代"
     },
     {
       "id": "K4",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 3,
-      "title": "树的定义与相关概念"
+      "sec": "0 前置能力",
+      "sub": "前置",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "位运算基础"
     },
     {
       "id": "K5",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 4,
-      "title": "树的表示与存储"
+      "sec": "0 前置能力",
+      "sub": "前置",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "数学基础：初等数论、集合、排列组合直觉"
     },
     {
       "id": "K6",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 3,
-      "title": "二叉树的定义与基本性质"
+      "sec": "1 基础算法",
+      "sub": "基础算法",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "排序：快排、归并排序、排序应用"
     },
     {
       "id": "K7",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 4,
-      "title": "二叉树的表示与存储"
+      "sec": "1 基础算法",
+      "sub": "基础算法",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "整数二分与浮点二分"
     },
     {
       "id": "K8",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 4,
-      "title": "二叉树的前序、中序、后序遍历"
+      "sec": "1 基础算法",
+      "sub": "基础算法",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "答案二分"
     },
     {
       "id": "K9",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 4,
-      "title": "完全二叉树的定义与数组表示"
+      "sec": "1 基础算法",
+      "sub": "基础算法",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "高精度加减乘除"
     },
     {
       "id": "K10",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 4,
-      "title": "哈夫曼树与哈夫曼编码"
+      "sec": "1 基础算法",
+      "sub": "基础算法",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "前缀和与差分（一维/二维）"
     },
     {
       "id": "K11",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 4,
-      "title": "二叉搜索树的定义与构造"
+      "sec": "1 基础算法",
+      "sub": "基础算法",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "双指针算法（同向/相向）"
     },
     {
       "id": "K12",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 3,
-      "title": "图的定义与相关概念"
+      "sec": "1 基础算法",
+      "sub": "基础算法",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "位运算：lowbit 与状态压缩基础"
     },
     {
       "id": "K13",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 4,
-      "title": "邻接矩阵"
+      "sec": "1 基础算法",
+      "sub": "基础算法",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "离散化"
     },
     {
       "id": "K14",
-      "sec": "入门",
-      "sub": "数据结构",
-      "level": 4,
-      "title": "邻接表"
+      "sec": "1 基础算法",
+      "sub": "基础算法",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "区间合并"
     },
     {
       "id": "K15",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 1,
-      "title": "算法概念"
+      "sec": "1 基础算法",
+      "sub": "基础算法",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "RMQ 区间最值查询"
     },
     {
       "id": "K16",
-      "sec": "入门",
-      "sub": "算法",
+      "sec": "2 数据结构",
+      "sub": "线性结构",
+      "diff": "B",
+      "phase": "B",
       "level": 2,
-      "title": "算法的自然语言、流程图与伪代码描述"
+      "title": "链表与邻接表"
     },
     {
       "id": "K17",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 1,
-      "title": "枚举法"
+      "sec": "2 数据结构",
+      "sub": "线性结构",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "栈与队列"
     },
     {
       "id": "K18",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 1,
-      "title": "模拟法"
+      "sec": "2 数据结构",
+      "sub": "线性结构",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "单调栈与单调队列"
     },
     {
       "id": "K19",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 3,
-      "title": "贪心法"
+      "sec": "2 数据结构",
+      "sub": "线性结构",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "Hash 表"
     },
     {
       "id": "K20",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 3,
-      "title": "递推法"
+      "sec": "2 数据结构",
+      "sub": "字符串结构",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "KMP"
     },
     {
       "id": "K21",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 4,
-      "title": "递归法"
+      "sec": "2 数据结构",
+      "sub": "字符串结构",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "Trie"
     },
     {
       "id": "K22",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 4,
-      "title": "二分法"
+      "sec": "2 数据结构",
+      "sub": "字符串结构",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "AC 自动机"
     },
     {
       "id": "K23",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 4,
-      "title": "倍增法"
+      "sec": "2 数据结构",
+      "sub": "字符串结构",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "后缀数组"
     },
     {
       "id": "K24",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 3,
-      "title": "前缀和"
+      "sec": "2 数据结构",
+      "sub": "字符串结构",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "后缀自动机"
     },
     {
       "id": "K25",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 4,
-      "title": "差分"
+      "sec": "2 数据结构",
+      "sub": "集合与优先结构",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "并查集（基础）"
     },
     {
       "id": "K26",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 4,
-      "title": "高精度加法与减法"
+      "sec": "2 数据结构",
+      "sub": "集合与优先结构",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "并查集（扩展/带权）"
     },
     {
       "id": "K27",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 4,
-      "title": "高精度乘法与除法"
+      "sec": "2 数据结构",
+      "sub": "集合与优先结构",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "堆（基础）"
     },
     {
       "id": "K28",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 3,
-      "title": "排序的基本概念与冒泡、选择、插入排序"
+      "sec": "2 数据结构",
+      "sub": "集合与优先结构",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "堆（扩展应用）"
     },
     {
       "id": "K29",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 3,
-      "title": "计数排序"
-    },
-    {
-      "id": "K30",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 5,
-      "title": "深度优先搜索"
-    },
-    {
-      "id": "K31",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 5,
-      "title": "广度优先搜索"
-    },
-    {
-      "id": "K32",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 4,
-      "title": "图的深度优先遍历与广度优先遍历"
-    },
-    {
-      "id": "K33",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 5,
-      "title": "泛洪算法 Flood Fill"
-    },
-    {
-      "id": "K34",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 4,
-      "title": "动态规划的基本思路与简单一维 DP"
-    },
-    {
-      "id": "K35",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 5,
-      "title": "简单背包类型动态规划"
-    },
-    {
-      "id": "K36",
-      "sec": "入门",
-      "sub": "算法",
-      "level": 5,
-      "title": "简单区间类型动态规划"
-    },
-    {
-      "id": "K37",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 1,
-      "title": "数与算术运算"
-    },
-    {
-      "id": "K38",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 1,
-      "title": "进制与进制转换"
-    },
-    {
-      "id": "K39",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 1,
-      "title": "初等代数与几何"
-    },
-    {
-      "id": "K40",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 3,
-      "title": "整除、因数、质数与合数"
-    },
-    {
-      "id": "K41",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 3,
-      "title": "取整与模运算"
-    },
-    {
-      "id": "K42",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 3,
-      "title": "整数唯一分解定理"
-    },
-    {
-      "id": "K43",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 3,
-      "title": "辗转相除法（欧几里得算法）"
-    },
-    {
-      "id": "K44",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 4,
-      "title": "素数筛法：埃氏筛与线性筛"
-    },
-    {
-      "id": "K45",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 2,
-      "title": "集合与加法、乘法原理"
-    },
-    {
-      "id": "K46",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 4,
-      "title": "排列、组合与杨辉三角"
-    },
-    {
-      "id": "K47",
-      "sec": "入门",
-      "sub": "数学与其他",
-      "level": 2,
-      "title": "ASCII 码"
-    },
-    {
-      "id": "K48",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 5,
-      "title": "双端栈与双端队列"
-    },
-    {
-      "id": "K49",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 5,
-      "title": "单调队列"
-    },
-    {
-      "id": "K50",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "优先队列"
-    },
-    {
-      "id": "K51",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "ST 表"
-    },
-    {
-      "id": "K52",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "并查集"
-    },
-    {
-      "id": "K53",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "树的孩子兄弟表示法"
-    },
-    {
-      "id": "K54",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "二叉堆"
-    },
-    {
-      "id": "K55",
-      "sec": "提高",
-      "sub": "数据结构",
+      "sec": "2 数据结构",
+      "sub": "树形与区间结构",
+      "diff": "P",
+      "phase": "P",
       "level": 6,
       "title": "树状数组"
     },
     {
-      "id": "K56",
-      "sec": "提高",
-      "sub": "数据结构",
+      "id": "K30",
+      "sec": "2 数据结构",
+      "sub": "树形与区间结构",
+      "diff": "P",
+      "phase": "P",
       "level": 6,
-      "title": "线段树"
+      "title": "线段树（一维）"
     },
     {
-      "id": "K57",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "字典树 Trie"
-    },
-    {
-      "id": "K58",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 7,
-      "title": "笛卡尔树"
-    },
-    {
-      "id": "K59",
-      "sec": "提高",
-      "sub": "数据结构",
+      "id": "K31",
+      "sec": "2 数据结构",
+      "sub": "树形与区间结构",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "平衡树 AVL、Treap、Splay"
-    },
-    {
-      "id": "K60",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 5,
-      "title": "稀疏图"
-    },
-    {
-      "id": "K61",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "二分图"
-    },
-    {
-      "id": "K62",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "欧拉图"
-    },
-    {
-      "id": "K63",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "有向无环图"
-    },
-    {
-      "id": "K64",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 7,
-      "title": "连通图与强连通图"
-    },
-    {
-      "id": "K65",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 7,
-      "title": "双连通图"
-    },
-    {
-      "id": "K66",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 5,
-      "title": "数值哈希函数构造"
-    },
-    {
-      "id": "K67",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "字符串哈希函数构造"
-    },
-    {
-      "id": "K68",
-      "sec": "提高",
-      "sub": "数据结构",
-      "level": 6,
-      "title": "哈希冲突的处理方法"
-    },
-    {
-      "id": "K69",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "时间复杂度分析"
-    },
-    {
-      "id": "K70",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "空间复杂度分析"
-    },
-    {
-      "id": "K71",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "离散化"
-    },
-    {
-      "id": "K72",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 7,
-      "title": "扫描线"
-    },
-    {
-      "id": "K73",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "分治算法"
-    },
-    {
-      "id": "K74",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 5,
-      "title": "归并排序与快速排序、桶排序"
-    },
-    {
-      "id": "K75",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "堆排序与基数排序"
-    },
-    {
-      "id": "K76",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "字符串匹配：KMP 算法"
-    },
-    {
-      "id": "K77",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 7,
-      "title": "Manacher 算法"
-    },
-    {
-      "id": "K78",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "搜索的剪枝优化"
-    },
-    {
-      "id": "K79",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "记忆化搜索"
-    },
-    {
-      "id": "K80",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 7,
-      "title": "启发式搜索"
-    },
-    {
-      "id": "K81",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 7,
-      "title": "双向广度优先搜索"
-    },
-    {
-      "id": "K82",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 7,
-      "title": "迭代加深搜索"
-    },
-    {
-      "id": "K83",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "最小生成树 Prim 与 Kruskal"
-    },
-    {
-      "id": "K84",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "单源最短路 Bellman-Ford、Dijkstra、SPFA"
-    },
-    {
-      "id": "K85",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 7,
-      "title": "单源次短路"
-    },
-    {
-      "id": "K86",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "Floyd-Warshall 算法"
-    },
-    {
-      "id": "K87",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "有向无环图的拓扑排序"
-    },
-    {
-      "id": "K88",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "欧拉道路与欧拉回路"
-    },
-    {
-      "id": "K89",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "二分图的判定"
-    },
-    {
-      "id": "K90",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 7,
-      "title": "强连通分量"
-    },
-    {
-      "id": "K91",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 7,
-      "title": "割点与割边"
-    },
-    {
-      "id": "K92",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "树的中心、直径、DFS 序与欧拉序"
-    },
-    {
-      "id": "K93",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "树上差分、子树和与倍增"
-    },
-    {
-      "id": "K94",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "最近公共祖先 LCA"
-    },
-    {
-      "id": "K95",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "多维动态规划"
-    },
-    {
-      "id": "K96",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 6,
-      "title": "树型动态规划"
-    },
-    {
-      "id": "K97",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 7,
-      "title": "状态压缩动态规划"
-    },
-    {
-      "id": "K98",
-      "sec": "提高",
-      "sub": "算法",
-      "level": 8,
-      "title": "动态规划的常用优化"
-    },
-    {
-      "id": "K99",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 5,
-      "title": "代数（高中部分）"
-    },
-    {
-      "id": "K100",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 6,
-      "title": "几何（高中部分）"
-    },
-    {
-      "id": "K101",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 5,
-      "title": "同余式"
-    },
-    {
-      "id": "K102",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 7,
-      "title": "欧拉定理与欧拉函数"
-    },
-    {
-      "id": "K103",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 7,
-      "title": "费马小定理"
-    },
-    {
-      "id": "K104",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 7,
-      "title": "威尔逊定理"
-    },
-    {
-      "id": "K105",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 7,
-      "title": "裴蜀定理"
-    },
-    {
-      "id": "K106",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 7,
-      "title": "模意义下的乘法逆元"
-    },
-    {
-      "id": "K107",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 7,
-      "title": "扩展欧几里得算法"
-    },
-    {
-      "id": "K108",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 7,
-      "title": "中国剩余定理"
-    },
-    {
-      "id": "K109",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 6,
-      "title": "多重集合与等价关系"
-    },
-    {
-      "id": "K110",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 6,
-      "title": "多重集上的排列与组合"
-    },
-    {
-      "id": "K111",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 6,
-      "title": "错排列与圆排列"
-    },
-    {
-      "id": "K112",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 6,
-      "title": "鸽巢原理"
-    },
-    {
-      "id": "K113",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 6,
-      "title": "二项式定理"
-    },
-    {
-      "id": "K114",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 7,
-      "title": "容斥原理"
-    },
-    {
-      "id": "K115",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 7,
-      "title": "卡特兰数"
-    },
-    {
-      "id": "K116",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 5,
-      "title": "向量与矩阵的概念"
-    },
-    {
-      "id": "K117",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 6,
-      "title": "向量的运算"
-    },
-    {
-      "id": "K118",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 6,
-      "title": "矩阵的初等变换与运算"
-    },
-    {
-      "id": "K119",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 6,
-      "title": "特殊矩阵：单位阵、三角阵、对称阵"
-    },
-    {
-      "id": "K120",
-      "sec": "提高",
-      "sub": "数学",
-      "level": 7,
-      "title": "高斯消元法"
-    },
-    {
-      "id": "K121",
-      "sec": "NOI",
-      "sub": "数据结构",
-      "level": 8,
-      "title": "块状链表"
-    },
-    {
-      "id": "K122",
-      "sec": "NOI",
-      "sub": "数据结构",
-      "level": 8,
-      "title": "树链剖分"
-    },
-    {
-      "id": "K123",
-      "sec": "NOI",
-      "sub": "数据结构",
-      "level": 10,
-      "title": "动态树 LCT"
-    },
-    {
-      "id": "K124",
-      "sec": "NOI",
-      "sub": "数据结构",
+      "title": "线段树（二维）"
+    },
+    {
+      "id": "K32",
+      "sec": "2 数据结构",
+      "sub": "树形与区间结构",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "可持久化数据结构"
+    },
+    {
+      "id": "K33",
+      "sec": "2 数据结构",
+      "sub": "树形与区间结构",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "平衡树（Treap / Splay）"
+    },
+    {
+      "id": "K34",
+      "sec": "2 数据结构",
+      "sub": "树形与区间结构",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
       "title": "树套树"
     },
     {
-      "id": "K125",
-      "sec": "NOI",
-      "sub": "数据结构",
+      "id": "K35",
+      "sec": "2 数据结构",
+      "sub": "树形与区间结构",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "k-d 树"
+      "title": "树链剖分"
     },
     {
-      "id": "K126",
-      "sec": "NOI",
-      "sub": "数据结构",
-      "level": 8,
-      "title": "虚树"
+      "id": "K36",
+      "sec": "2 数据结构",
+      "sub": "树形与区间结构",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "动态树"
     },
     {
-      "id": "K127",
-      "sec": "NOI",
-      "sub": "数据结构",
-      "level": 8,
+      "id": "K37",
+      "sec": "2 数据结构",
+      "sub": "树形与区间结构",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
       "title": "左偏树"
     },
     {
-      "id": "K128",
-      "sec": "NOI",
-      "sub": "数据结构",
-      "level": 10,
-      "title": "二项堆"
-    },
-    {
-      "id": "K129",
-      "sec": "NOI",
-      "sub": "数据结构",
-      "level": 8,
-      "title": "可持久化线段树"
-    },
-    {
-      "id": "K130",
-      "sec": "NOI",
-      "sub": "数据结构",
+      "id": "K38",
+      "sec": "2 数据结构",
+      "sub": "树形与区间结构",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "其他可持久化数据结构"
+      "title": "点分治与点分树"
     },
     {
-      "id": "K131",
-      "sec": "NOI",
-      "sub": "算法",
+      "id": "K39",
+      "sec": "2 数据结构",
+      "sub": "分块与离线",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "分块"
+      "title": "分块、块状链表"
     },
     {
-      "id": "K132",
-      "sec": "NOI",
-      "sub": "算法",
+      "id": "K40",
+      "sec": "2 数据结构",
+      "sub": "分块与离线",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "离线处理思想"
+      "title": "莫队（基础）"
     },
     {
-      "id": "K133",
-      "sec": "NOI",
-      "sub": "算法",
+      "id": "K41",
+      "sec": "2 数据结构",
+      "sub": "分块与离线",
+      "diff": "P/X",
+      "phase": "X",
+      "level": 8,
+      "title": "莫队（带修改）"
+    },
+    {
+      "id": "K42",
+      "sec": "2 数据结构",
+      "sub": "分块与离线",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "复杂分治思想"
+      "title": "CDQ 分治"
     },
     {
-      "id": "K134",
-      "sec": "NOI",
-      "sub": "算法",
+      "id": "K43",
+      "sec": "2 数据结构",
+      "sub": "其他高级结构",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "平衡规划思想"
+      "title": "Dancing Links"
     },
     {
-      "id": "K135",
-      "sec": "NOI",
-      "sub": "算法",
+      "id": "K44",
+      "sec": "2 数据结构",
+      "sub": "其他高级结构",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "构造思想"
+      "title": "仙人掌"
     },
     {
-      "id": "K136",
-      "sec": "NOI",
-      "sub": "算法",
+      "id": "K45",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "BFS：Flood Fill"
+    },
+    {
+      "id": "K46",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "BFS：最短路模型"
+    },
+    {
+      "id": "K47",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "BFS：多源 BFS"
+    },
+    {
+      "id": "K48",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "BFS：最小步数模型"
+    },
+    {
+      "id": "K49",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "BFS：双端队列广搜"
+    },
+    {
+      "id": "K50",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "扩展 KMP 算法"
+      "title": "BFS：双向广搜"
     },
     {
-      "id": "K137",
-      "sec": "NOI",
-      "sub": "算法",
+      "id": "K51",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "有穷自动机的概念"
+      "title": "BFS：A*"
     },
     {
-      "id": "K138",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 8,
-      "title": "AC 自动机"
+      "id": "K52",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "DFS：连通性模型"
     },
     {
-      "id": "K139",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 8,
-      "title": "后缀数组"
+      "id": "K53",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "DFS：搜索顺序"
     },
     {
-      "id": "K140",
-      "sec": "NOI",
-      "sub": "算法",
+      "id": "K54",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "DFS：剪枝与优化"
+    },
+    {
+      "id": "K55",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "DFS：迭代加深"
+    },
+    {
+      "id": "K56",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "后缀树"
+      "title": "DFS：双向 DFS"
     },
     {
-      "id": "K141",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 10,
-      "title": "后缀自动机"
+      "id": "K57",
+      "sec": "3 搜索与图论",
+      "sub": "搜索",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "DFS：IDA*"
     },
     {
-      "id": "K142",
-      "sec": "NOI",
-      "sub": "算法",
+      "id": "K58",
+      "sec": "3 搜索与图论",
+      "sub": "图基础",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "树与图存储（邻接表）"
+    },
+    {
+      "id": "K59",
+      "sec": "3 搜索与图论",
+      "sub": "图基础",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "树与图遍历"
+    },
+    {
+      "id": "K60",
+      "sec": "3 搜索与图论",
+      "sub": "图基础",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "拓扑排序"
+    },
+    {
+      "id": "K61",
+      "sec": "3 搜索与图论",
+      "sub": "最短路",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "单源最短路：建图方式"
+    },
+    {
+      "id": "K62",
+      "sec": "3 搜索与图论",
+      "sub": "最短路",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "单源最短路：综合应用"
+    },
+    {
+      "id": "K63",
+      "sec": "3 搜索与图论",
+      "sub": "最短路",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "单源最短路：扩展应用"
+    },
+    {
+      "id": "K64",
+      "sec": "3 搜索与图论",
+      "sub": "最短路",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "Floyd 算法及变形"
+    },
+    {
+      "id": "K65",
+      "sec": "3 搜索与图论",
+      "sub": "最短路",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "SPFA 求负环"
+    },
+    {
+      "id": "K66",
+      "sec": "3 搜索与图论",
+      "sub": "最短路",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "基环树"
+      "title": "差分约束"
     },
     {
-      "id": "K143",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 10,
-      "title": "最小树形图"
+      "id": "K67",
+      "sec": "3 搜索与图论",
+      "sub": "最小生成树",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "最小生成树：典型应用"
     },
     {
-      "id": "K144",
-      "sec": "NOI",
-      "sub": "算法",
+      "id": "K68",
+      "sec": "3 搜索与图论",
+      "sub": "最小生成树",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "2-SAT"
+      "title": "最小生成树：扩展应用"
     },
     {
-      "id": "K145",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 8,
-      "title": "网络流"
+      "id": "K69",
+      "sec": "3 搜索与图论",
+      "sub": "二分图",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "染色法"
     },
     {
-      "id": "K146",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 10,
-      "title": "图的支配集、独立集与覆盖集"
-    },
-    {
-      "id": "K147",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 8,
+      "id": "K70",
+      "sec": "3 搜索与图论",
+      "sub": "二分图",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
       "title": "匈牙利算法"
     },
     {
-      "id": "K148",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 10,
-      "title": "KM 算法"
-    },
-    {
-      "id": "K149",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 10,
-      "title": "一般图的匹配"
-    },
-    {
-      "id": "K150",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 9,
-      "title": "复杂动态规划模型的构建"
-    },
-    {
-      "id": "K151",
-      "sec": "NOI",
-      "sub": "算法",
-      "level": 9,
-      "title": "复杂动态规划模型的优化"
-    },
-    {
-      "id": "K152",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K71",
+      "sec": "3 搜索与图论",
+      "sub": "二分图",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "原根与指数"
+      "title": "二分图匹配"
     },
     {
-      "id": "K153",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K72",
+      "sec": "3 搜索与图论",
+      "sub": "图论进阶",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "大步小步 BSGS 算法"
+      "title": "最近公共祖先 LCA"
     },
     {
-      "id": "K154",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K73",
+      "sec": "3 搜索与图论",
+      "sub": "图论进阶",
+      "diff": "P/X",
+      "phase": "X",
+      "level": 8,
+      "title": "有向图强连通分量 SCC"
+    },
+    {
+      "id": "K74",
+      "sec": "3 搜索与图论",
+      "sub": "图论进阶",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "狄利克雷卷积"
+      "title": "无向图双连通分量 BCC"
     },
     {
-      "id": "K155",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 10,
-      "title": "二次剩余与二次同余式"
+      "id": "K75",
+      "sec": "3 搜索与图论",
+      "sub": "图论进阶",
+      "diff": "P/X",
+      "phase": "X",
+      "level": 8,
+      "title": "欧拉回路与欧拉路径"
     },
     {
-      "id": "K156",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K76",
+      "sec": "3 搜索与图论",
+      "sub": "网络流",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "群及其基本性质"
+      "title": "最大流：模板"
     },
     {
-      "id": "K157",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K77",
+      "sec": "3 搜索与图论",
+      "sub": "网络流",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "置换群与循环群"
+      "title": "最大流：二分图匹配、上下界、多源汇、拆点"
     },
     {
-      "id": "K158",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K78",
+      "sec": "3 搜索与图论",
+      "sub": "网络流",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "母函数"
+      "title": "最小割：模板与直接应用"
     },
     {
-      "id": "K159",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K79",
+      "sec": "3 搜索与图论",
+      "sub": "网络流",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "最小割：闭合图、密度子图、覆盖集、独立集"
+    },
+    {
+      "id": "K80",
+      "sec": "3 搜索与图论",
+      "sub": "网络流",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "费用流：模板与直接应用"
+    },
+    {
+      "id": "K81",
+      "sec": "3 搜索与图论",
+      "sub": "网络流",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "费用流：最优匹配、最大权不相交路径、网格图、上下界"
+    },
+    {
+      "id": "K82",
+      "sec": "3 搜索与图论",
+      "sub": "图论其他专题",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "2-SAT"
+    },
+    {
+      "id": "K83",
+      "sec": "3 搜索与图论",
+      "sub": "图论其他专题",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "朱刘算法"
+    },
+    {
+      "id": "K84",
+      "sec": "3 搜索与图论",
+      "sub": "图论其他专题",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "Prüfer 编码"
+    },
+    {
+      "id": "K85",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "筛质数"
+    },
+    {
+      "id": "K86",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "分解质因数"
+    },
+    {
+      "id": "K87",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "约数个数与约数"
+    },
+    {
+      "id": "K88",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "欧拉函数"
+    },
+    {
+      "id": "K89",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "快速幂"
+    },
+    {
+      "id": "K90",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "扩展欧几里得算法"
+    },
+    {
+      "id": "K91",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "同余"
+    },
+    {
+      "id": "K92",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "中国剩余定理 CRT"
+    },
+    {
+      "id": "K93",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
       "title": "莫比乌斯反演"
     },
     {
-      "id": "K160",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K94",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
-      "title": "Burnside 引理与 Pólya 定理"
+      "title": "积性函数"
     },
     {
-      "id": "K161",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K95",
+      "sec": "4 数学知识",
+      "sub": "数论",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "BSGS"
+    },
+    {
+      "id": "K96",
+      "sec": "4 数学知识",
+      "sub": "线性代数与方程",
+      "diff": "P/X",
+      "phase": "X",
+      "level": 8,
+      "title": "高斯消元"
+    },
+    {
+      "id": "K97",
+      "sec": "4 数学知识",
+      "sub": "线性代数与方程",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "矩阵乘法"
+    },
+    {
+      "id": "K98",
+      "sec": "4 数学知识",
+      "sub": "线性代数与方程",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "线性基"
+    },
+    {
+      "id": "K99",
+      "sec": "4 数学知识",
+      "sub": "组合计数",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "组合计数"
+    },
+    {
+      "id": "K100",
+      "sec": "4 数学知识",
+      "sub": "组合计数",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "容斥原理"
+    },
+    {
+      "id": "K101",
+      "sec": "4 数学知识",
+      "sub": "组合计数",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "生成函数"
+    },
+    {
+      "id": "K102",
+      "sec": "4 数学知识",
+      "sub": "组合计数",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "Burnside 引理与 Polya 定理"
+    },
+    {
+      "id": "K103",
+      "sec": "4 数学知识",
+      "sub": "组合计数",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
       "title": "斯特林数"
     },
     {
-      "id": "K162",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 9,
-      "title": "无根树的 Prüfer 序列"
-    },
-    {
-      "id": "K163",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 9,
-      "title": "逆矩阵与行列式"
-    },
-    {
-      "id": "K164",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 9,
-      "title": "向量空间与线性相关"
-    },
-    {
-      "id": "K165",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 9,
-      "title": "基与线性基"
-    },
-    {
-      "id": "K166",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K104",
+      "sec": "4 数学知识",
+      "sub": "概率与博弈",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "多项式函数的微分与积分"
+      "title": "概率与数学期望"
     },
     {
-      "id": "K167",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 10,
-      "title": "泰勒级数"
+      "id": "K105",
+      "sec": "4 数学知识",
+      "sub": "概率与博弈",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "简单博弈论"
     },
     {
-      "id": "K168",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 10,
-      "title": "快速傅里叶变换 FFT"
+      "id": "K106",
+      "sec": "4 数学知识",
+      "sub": "快速变换",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "FFT"
     },
     {
-      "id": "K169",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K107",
+      "sec": "5 动态规划",
+      "sub": "核心方法",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "状态表示与状态计算"
+    },
+    {
+      "id": "K108",
+      "sec": "5 动态规划",
+      "sub": "核心方法",
+      "diff": "B",
+      "phase": "B",
+      "level": 2,
+      "title": "边界、初始化与答案表示"
+    },
+    {
+      "id": "K109",
+      "sec": "5 动态规划",
+      "sub": "核心方法",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "DP 优化：滚动数组"
+    },
+    {
+      "id": "K110",
+      "sec": "5 动态规划",
+      "sub": "核心方法",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "概率的基本概念"
+      "title": "DP 优化：单调队列与斜率优化"
     },
     {
-      "id": "K170",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 9,
-      "title": "离散随机变量的期望与方差"
+      "id": "K111",
+      "sec": "5 动态规划",
+      "sub": "基础模型",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "数字三角形模型"
     },
     {
-      "id": "K171",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 9,
-      "title": "条件概率与贝叶斯公式"
+      "id": "K112",
+      "sec": "5 动态规划",
+      "sub": "基础模型",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "最长上升子序列模型"
     },
     {
-      "id": "K172",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 9,
-      "title": "尼姆博弈"
+      "id": "K113",
+      "sec": "5 动态规划",
+      "sub": "基础模型",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "背包问题"
     },
     {
-      "id": "K173",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 9,
-      "title": "SG 函数"
+      "id": "K114",
+      "sec": "5 动态规划",
+      "sub": "基础模型",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "线性 DP"
     },
     {
-      "id": "K174",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 10,
-      "title": "单纯形法"
+      "id": "K115",
+      "sec": "5 动态规划",
+      "sub": "基础模型",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "区间 DP"
     },
     {
-      "id": "K175",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K116",
+      "sec": "5 动态规划",
+      "sub": "基础模型",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "计数类 DP"
+    },
+    {
+      "id": "K117",
+      "sec": "5 动态规划",
+      "sub": "基础模型",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "数位统计 DP"
+    },
+    {
+      "id": "K118",
+      "sec": "5 动态规划",
+      "sub": "基础模型",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "状态压缩 DP"
+    },
+    {
+      "id": "K119",
+      "sec": "5 动态规划",
+      "sub": "基础模型",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "树形 DP"
+    },
+    {
+      "id": "K120",
+      "sec": "5 动态规划",
+      "sub": "基础模型",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "记忆化搜索"
+    },
+    {
+      "id": "K121",
+      "sec": "5 动态规划",
+      "sub": "状态与优化专题",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "状态机模型"
+    },
+    {
+      "id": "K122",
+      "sec": "5 动态规划",
+      "sub": "状态与优化专题",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "点线面位置关系判定"
+      "title": "单调队列优化 DP"
     },
     {
-      "id": "K176",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K123",
+      "sec": "5 动态规划",
+      "sub": "状态与优化专题",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "斜率优化 DP"
+    },
+    {
+      "id": "K124",
+      "sec": "5 动态规划",
+      "sub": "进阶模型",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "基环树 DP"
+    },
+    {
+      "id": "K125",
+      "sec": "5 动态规划",
+      "sub": "进阶模型",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "四边形不等式优化"
+    },
+    {
+      "id": "K126",
+      "sec": "5 动态规划",
+      "sub": "进阶模型",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "插头 DP"
+    },
+    {
+      "id": "K127",
+      "sec": "6 贪心",
+      "sub": "贪心",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "贪心策略与正确性证明"
+    },
+    {
+      "id": "K128",
+      "sec": "6 贪心",
+      "sub": "贪心",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "排序贪心、区间贪心"
+    },
+    {
+      "id": "K129",
+      "sec": "6 贪心",
+      "sub": "贪心",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "哈夫曼类问题"
+    },
+    {
+      "id": "K130",
+      "sec": "6 贪心",
+      "sub": "贪心",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
-      "title": "一般图形面积计算"
+      "title": "反悔贪心等扩展模型"
     },
     {
-      "id": "K177",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K131",
+      "sec": "7 计算几何",
+      "sub": "计算几何",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "二维计算几何基础"
+    },
+    {
+      "id": "K132",
+      "sec": "7 计算几何",
+      "sub": "计算几何",
+      "diff": "P/X",
+      "phase": "X",
       "level": 8,
       "title": "二维凸包"
     },
     {
-      "id": "K178",
-      "sec": "NOI",
-      "sub": "数学与其他",
+      "id": "K133",
+      "sec": "7 计算几何",
+      "sub": "计算几何",
+      "diff": "X",
+      "phase": "X",
       "level": 9,
       "title": "半平面交"
     },
     {
-      "id": "K179",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 10,
-      "title": "熵、互信息与相对熵"
+      "id": "K134",
+      "sec": "7 计算几何",
+      "sub": "计算几何",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "最小圆覆盖"
     },
     {
-      "id": "K180",
-      "sec": "NOI",
-      "sub": "数学与其他",
-      "level": 10,
-      "title": "信息复杂度与通讯复杂度"
+      "id": "K135",
+      "sec": "7 计算几何",
+      "sub": "计算几何",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "三维计算几何基础"
+    },
+    {
+      "id": "K136",
+      "sec": "7 计算几何",
+      "sub": "计算几何",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "三维凸包"
+    },
+    {
+      "id": "K137",
+      "sec": "7 计算几何",
+      "sub": "计算几何",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "旋转卡壳"
+    },
+    {
+      "id": "K138",
+      "sec": "7 计算几何",
+      "sub": "计算几何",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "三角剖分"
+    },
+    {
+      "id": "K139",
+      "sec": "7 计算几何",
+      "sub": "计算几何",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "扫描线"
+    },
+    {
+      "id": "K140",
+      "sec": "7 计算几何",
+      "sub": "计算几何",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "自适应辛普森积分"
+    },
+    {
+      "id": "K141",
+      "sec": "8 高级搜索与基础专题",
+      "sub": "专题",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "模拟退火"
+    },
+    {
+      "id": "K142",
+      "sec": "8 高级搜索与基础专题",
+      "sub": "专题",
+      "diff": "X",
+      "phase": "X",
+      "level": 9,
+      "title": "爬山法"
+    },
+    {
+      "id": "K143",
+      "sec": "8 高级搜索与基础专题",
+      "sub": "专题",
+      "diff": "P/X",
+      "phase": "X",
+      "level": 8,
+      "title": "启发式合并"
+    },
+    {
+      "id": "K144",
+      "sec": "8 高级搜索与基础专题",
+      "sub": "专题",
+      "diff": "P/X",
+      "phase": "X",
+      "level": 8,
+      "title": "Manacher 算法"
+    },
+    {
+      "id": "K145",
+      "sec": "8 高级搜索与基础专题",
+      "sub": "专题",
+      "diff": "P",
+      "phase": "P",
+      "level": 6,
+      "title": "最小表示法"
+    },
+    {
+      "id": "K146",
+      "sec": "8 高级搜索与基础专题",
+      "sub": "专题",
+      "diff": "P/X",
+      "phase": "X",
+      "level": 8,
+      "title": "构造"
+    },
+    {
+      "id": "K147",
+      "sec": "8 高级搜索与基础专题",
+      "sub": "专题",
+      "diff": "B/P",
+      "phase": "P",
+      "level": 5,
+      "title": "打表"
     }
   ]
 }

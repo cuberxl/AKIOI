@@ -150,8 +150,8 @@ const nodes = outline.map((it, idx) => {
   const pre = sem && sem.length ? sem : (prev && prev.sub === it.sub ? [prev.id] : []);
   const preSem = !!(sem && sem.length);
   return {
-    id: it.id, sec: it.sec, sub: it.sub, title: it.title, level: it.level,
-    phase: PHASE(it.level), pre: Array.isArray(pre) ? pre : [pre].filter(Boolean), preSem, problems
+    id: it.id, sec: it.sec, sub: it.sub, title: it.title, level: it.level, diff: it.diff,
+    phase: it.phase || PHASE(it.level), pre: Array.isArray(pre) ? pre : [pre].filter(Boolean), preSem, problems
   };
 });
 
