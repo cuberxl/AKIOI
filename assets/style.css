@@ -1726,3 +1726,9 @@ body.dag-panel-open .dag-legend { opacity: .25; }
 [data-theme="dark"] .radar-area { fill: color-mix(in srgb, var(--accent) 16%, transparent); }
 [data-theme="dark"] .radar-meter { background: var(--line-2); }
 
+
+/* ---------- 左→右树布局 ---------- */
+.dag-edge.tree { stroke-width: 1.1; stroke-opacity: .22; }
+.dag-box.dag-sub-box { fill: var(--card); stroke-opacity: .35; }
+.dag-sub-t { fill: var(--text-2); font-size: 12px; font-weight: 600; }
+.dag-edge.sem { stroke-width: 1.4; stroke-opacity: .26; }
