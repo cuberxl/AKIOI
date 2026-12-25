@@ -1685,3 +1685,18 @@ body.dag-panel-open .dag-legend { opacity: .25; }
 
 /* 小节标题（列内分段） */
 .dag-sub-t { fill: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: .04em; }
+
+/* ---------- 图谱折叠 ---------- */
+.dag-toggle { cursor: pointer; }
+.dag-toggle-bg { fill: var(--card); stroke: var(--line); stroke-width: 1; }
+.dag-toggle-t { font-size: 12px; fill: var(--muted); }
+.dag-toggle:hover .dag-toggle-bg { stroke: var(--accent); }
+.dag-sub-toggle { cursor: pointer; }
+.dag-sub-toggle:hover .dag-sub-t { fill: var(--text); }
+.dag-tools { display: inline-flex; align-items: center; gap: 4px; flex: none; }
+.dag-tools button, .dag-tools select {
+  height: 28px; padding: 0 9px; border-radius: 7px;
+  border: 1px solid var(--line); background: var(--card);
+  color: var(--text-2); font: inherit; font-size: 12px; cursor: pointer;
+}
+.dag-tools button:hover { color: var(--text); border-color: var(--line-2); }

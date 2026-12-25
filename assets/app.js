@@ -883,6 +883,19 @@
     var closeBtn = document.getElementById('dag-close');
     if (closeBtn) closeBtn.addEventListener('click', function () { show('list'); });
     var dpClose = document.getElementById('dp-close');
+    var tools = document.getElementById('dag-tools');
+    if (tools) tools.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('button[data-act]') : null;
+      if (!btn) return;
+      if (btn.dataset.act === 'expand') expandAllDag();
+      else if (btn.dataset.act === 'collapse') collapseAllDag();
+    });
+    var depthSel = document.getElementById('dag-depth');
+    if (depthSel) depthSel.addEventListener('change', function () {
+      if (depthSel.value) collapseToLevel(Number(depthSel.value));
+      depthSel.value = '';
+    });
+
     var lvBox = document.getElementById('dag-levels');
     if (lvBox) lvBox.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('button[data-ph]') : null;
@@ -923,18 +936,107 @@
   var dagView = { x: 0, y: 0, k: 1 };
   var dagVP = null;
 
+  /* ================= 图谱：折叠 / 展开 ================= */
+
+  var DAG_COLLAPSE_KEY = 'akioi.dag.collapsed.v1';
+  var dagCollapsed = null;
+
+  function loadCollapsed() {
+    if (dagCollapsed) return dagCollapsed;
+    dagCollapsed = new Set();
+    try {
+      var arr = JSON.parse(localStorage.getItem(DAG_COLLAPSE_KEY) || '[]');
+      if (Array.isArray(arr)) arr.forEach(function (id) { dagCollapsed.add(id); });
+    } catch (e) {}
+    return dagCollapsed;
+  }
+
+  function saveCollapsed() {
+    try {
+      localStorage.setItem(DAG_COLLAPSE_KEY, JSON.stringify(Array.from(dagCollapsed || [])));
+    } catch (e) {}
+  }
+
+  // 只返回可见节点（折叠节点的后代不进入结果）
+  function getVisibleNodes(tree) {
+    var out = [];
+    (function walk(list) {
+      list.forEach(function (n) {
+        out.push(n);
+        if (!n.collapsed && n.children) walk(n.children);
+      });
+    })(tree.children || []);
+    return out;
+  }
+
+  function toggleCollapse(nodeId) {
+    var set = loadCollapsed();
+    if (set.has(nodeId)) set.delete(nodeId); else set.add(nodeId);
+    saveCollapsed();
+    buildDag();
+  }
+
+  function expandAllDag() {
+    var set = loadCollapsed();
+    set.clear();
+    saveCollapsed();
+    buildDag();
+  }
+
+  function collapseAllDag() {
+    var S = window.AKIOI_SYLLABUS;
+    var set = loadCollapsed();
+    set.clear();
+    if (S && S.nodes) {
+      var seen = {};
+      S.nodes.forEach(function (n) {
+        var cid = 'c:' + n.sec;
+        if (!seen[cid]) { seen[cid] = 1; set.add(cid); }
+      });
+    }
+    saveCollapsed();
+    buildDag();
+  }
+
+  // 折叠到第 N 级（1=只看章节，2=章节+小节，3=全部展开）
+  function collapseToLevel(n) {
+    var S = window.AKIOI_SYLLABUS;
+    var set = loadCollapsed();
+    set.clear();
+    if (S && S.nodes) {
+      if (n <= 1) {
+        var seenC = {};
+        S.nodes.forEach(function (x) { var cid = 'c:' + x.sec; if (!seenC[cid]) { seenC[cid] = 1; set.add(cid); } });
+      } else if (n === 2) {
+        var seenS = {};
+        S.nodes.forEach(function (x) {
+          var sid = 's:' + x.sec + '|' + x.sub;
+          if (!seenS[sid]) { seenS[sid] = 1; set.add(sid); }
+        });
+      }
+    }
+    saveCollapsed();
+    buildDag();
+  }
+
   function buildDag() {
     var S = window.AKIOI_SYLLABUS;
     var svg = document.getElementById('dag-svg');
     var vp = document.getElementById('dag-viewport');
     if (!svg || !vp || !S || !S.nodes) return;
 
+    var collapsed = loadCollapsed();
+
+    // 1) 叶子基础数据 + 等级筛选
     var nodes = S.nodes.map(function (n) {
       return {
         id: n.id, name: n.title, sub: n.sub, sec: n.sec, level: n.level, phase: n.phase, diff: n.diff,
-        label: n.label, pre: (n.pre || []).slice(), problems: n.problems || []
+        label: n.label, preSem: n.preSem, pre: (n.pre || []).slice(), problems: n.problems || []
       };
     });
+    var RANK = { B: 0, P: 1, X: 2 };
+    var cap = RANK[dagPhase] === undefined ? 2 : RANK[dagPhase];
+    nodes = nodes.filter(function (n) { return RANK[n.phase] <= cap; });
     var byId = {};
     nodes.forEach(function (n) { byId[n.id] = n; });
     nodes.forEach(function (n) {
@@ -942,61 +1044,90 @@
       n.hit = n.problems.filter(function (p) { return done.has(p.pid); }).length;
       n.pct = n.problems.length ? Math.round(n.hit / n.problems.length * 100) : 0;
     });
-
-    // 等级筛选：B 只看入门，P 看入门+提高，X 全部
-    var RANK = { B: 0, P: 1, X: 2 };
-    var cap = RANK[dagPhase] === undefined ? 2 : RANK[dagPhase];
-    nodes = nodes.filter(function (n) { return RANK[n.phase] <= cap; });
-    byId = {};
-    nodes.forEach(function (n) { byId[n.id] = n; });
-    nodes.forEach(function (n) { n.pre = n.pre.filter(function (p) { return byId[p]; }); });
     if (!nodes.length) return;
 
-    // 按顶层章节分组
-    var groups = [];
+    // 2) 树：root -> 章节 -> 小节 -> 知识点
+    var root = { id: 'root', label: '算法知识架构', children: [] };
+    var chapterMap = {};
+    var subMap = {};
     nodes.forEach(function (n) {
-      var key = n.sec;
-      var g = null;
-      for (var i = 0; i < groups.length; i++) if (groups[i].key === key) { g = groups[i]; break; }
-      if (!g) { g = { key: key, sec: n.sec, sub: n.sub, items: [] }; groups.push(g); }
-      g.items.push(n);
+      var cid = 'c:' + n.sec;
+      var ch = chapterMap[cid];
+      if (!ch) {
+        ch = { id: cid, label: n.sec, collapsed: collapsed.has(cid), children: [] };
+        chapterMap[cid] = ch;
+        root.children.push(ch);
+      }
+      var sid = 's:' + n.sec + '|' + n.sub;
+      var sb = subMap[sid];
+      if (!sb) {
+        sb = { id: sid, label: n.sub, collapsed: collapsed.has(sid), children: [], chapterId: cid };
+        subMap[sid] = sb;
+        ch.children.push(sb);
+      }
+      sb.children.push({ id: n.id, label: n.title, node: n, chapterId: cid, sub: n.sub });
     });
-    groups.sort(function (a, b) { return (parseInt(a.sec, 10) || 0) - (parseInt(b.sec, 10) || 0); });
+    root.children.sort(function (a, b) { return (parseInt(a.label, 10) || 0) - (parseInt(b.label, 10) || 0); });
 
-    var COL = 286, ROW = 62, PAD = 34, NW = 178, NH = 52, TOP = 40;
-    var maxRows = 0;
-    groups.forEach(function (g) {
-      g.items.sort(function (a, b) { return (parseInt(a.id.slice(1), 10) || 0) - (parseInt(b.id.slice(1), 10) || 0); });
-      var subs = [];
-      g.items.forEach(function (n) { if (subs.indexOf(n.sub) < 0) subs.push(n.sub); });
-      g.rows = g.items.length + Math.max(0, subs.length - 1) * 0.35;
-      maxRows = Math.max(maxRows, g.rows);
+    // 3) 只对可见节点做布局
+    var vis = getVisibleNodes(root);
+    var visIds = {};
+    vis.forEach(function (x) { visIds[x.id] = 1; });
+    var visLeaves = vis.filter(function (x) { return x.node && visIds[x.id]; }).map(function (x) { return x.node; });
+    var visSet = {};
+    visLeaves.forEach(function (n) { visSet[n.id] = 1; });
+    nodes = visLeaves;
+
+    // 4) 布局：每个章节一列，折叠的章节收窄，列依可见宽度顺序排
+    var COLW = 214, GAP = 72, NARROW = 168, PAD = 34, TOP = 46, ROW = 62, HEAD = 28, NW = 178, NH = 52;
+    var blocks = [];
+    var cursorX = PAD;
+    var maxH = 0;
+    var chapters = root.children.filter(function (ch) { return visIds[ch.id]; });
+    chapters.forEach(function (ch, ci) {
+      var block = { ch: ch, x: cursorX, hue: Math.round((ci * 360) / Math.max(1, chapters.length)) };
+      block.color = 'hsl(' + block.hue + ', 68%, 55%)';
+      block.soft = 'hsl(' + block.hue + ', 68%, 55%, .07)';
+      block.subs = [];
+      if (ch.collapsed) {
+        block.w = NARROW;
+        block.h = 0;
+      } else {
+        var y = 0;
+        ch.children.forEach(function (sb) {
+          if (!visIds[sb.id]) return;
+          var leaves = sb.collapsed ? [] : sb.children.filter(function (l) { return visSet[l.id]; }).map(function (l) { return l.node; });
+          leaves.forEach(function (n, i) {
+            n.color = block.color;
+            n.x = block.x;
+            n.y = 0; // 稍后加上 TOP
+            n.w = NW;
+            n.h = NH;
+            n._subY = y;
+            n._row = i;
+          });
+          block.subs.push({ sb: sb, y: y, leaves: leaves });
+          y += HEAD + leaves.length * ROW + (sb.collapsed ? 4 : 8);
+        });
+        block.h = Math.max(0, y);
+        block.w = COLW;
+      }
+      maxH = Math.max(maxH, block.h);
+      cursorX += block.w + GAP;
+      blocks.push(block);
     });
 
-    groups.forEach(function (g, gi) {
-      // 每组一个色相，区分度更高
-      g.hue = Math.round((gi * 360) / groups.length);
-      g.color = 'hsl(' + g.hue + ', 68%, 55%)';
-      g.soft = 'hsl(' + g.hue + ', 68%, 55%, .07)';
-      var offset = (maxRows - g.rows) / 2;
-      var y = PAD + TOP + offset * ROW;
-      var lastSub = null;
-      g.items.forEach(function (n) {
-        var first = lastSub !== n.sub;
-        if (lastSub !== null && first) y += ROW * 0.35 + 14;
-        lastSub = n.sub;
-        n.subHead = first ? n.sub : null;
-        n.color = g.color;
-        n.x = PAD + gi * COL;
-        n.y = y;
-        n.w = NW;
-        n.h = NH;
-        y += ROW;
+    var width = Math.max(360, cursorX - GAP + PAD);
+    var height = PAD * 2 + TOP + Math.max(1, maxH) + 40;
+
+    // 给叶子绝对坐标
+    blocks.forEach(function (b) {
+      b.subs.forEach(function (sub) {
+        sub.leaves.forEach(function (n) {
+          n.y = PAD + TOP + sub.y + HEAD + n._row * ROW;
+        });
       });
     });
-
-    var width = PAD * 2 + Math.max(1, groups.length - 1) * COL + NW;
-    var height = PAD * 2 + TOP + Math.max(1, maxRows) * ROW;
 
     var NS = 'http://www.w3.org/2000/svg';
     vp.innerHTML = '';
@@ -1005,46 +1136,73 @@
     defs.innerHTML = '<marker id="dag-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker>';
     vp.appendChild(defs);
 
-    // 每章一个框
+    // 5) 章节框 + 折叠按钮 + 小节标题
     var gBands = document.createElementNS(NS, 'g');
     gBands.setAttribute('class', 'dag-frames');
-    groups.forEach(function (g) {
-      var minY = Infinity, maxY = -Infinity;
-      g.items.forEach(function (n) { minY = Math.min(minY, n.y); maxY = Math.max(maxY, n.y + n.h); });
+    blocks.forEach(function (b) {
       var pad = 18;
+      var fy = PAD - 10;
+      var fh = b.ch.collapsed ? 56 : b.h + 58;
       var frame = document.createElementNS(NS, 'rect');
-      frame.setAttribute('x', g.items[0].x - pad);
-      frame.setAttribute('y', minY - pad - 24);
-      frame.setAttribute('width', NW + pad * 2);
-      frame.setAttribute('height', (maxY - minY) + pad * 2 + 24);
+      frame.setAttribute('x', b.x - pad);
+      frame.setAttribute('y', fy);
+      frame.setAttribute('width', b.w + pad * 2);
+      frame.setAttribute('height', fh);
       frame.setAttribute('rx', '20');
       frame.setAttribute('class', 'dag-frame');
-      frame.setAttribute('fill', g.soft);
-      frame.setAttribute('stroke', g.color);
+      frame.setAttribute('fill', b.soft);
+      frame.setAttribute('stroke', b.color);
       gBands.appendChild(frame);
-      g.frame = { x: g.items[0].x - pad, y: minY - pad - 24, w: NW + pad * 2, h: (maxY - minY) + pad * 2 + 24 };
+      b.frame = { x: b.x - pad, y: fy, w: b.w + pad * 2, h: fh };
 
+      // 章节标题（可点击折叠）
       var head = document.createElementNS(NS, 'text');
-      head.setAttribute('x', g.items[0].x - 2);
-      head.setAttribute('y', minY - pad - 6);
+      head.setAttribute('x', b.x);
+      head.setAttribute('y', fy + 24);
       head.setAttribute('class', 'dag-frame-t');
-      head.setAttribute('fill', g.color);
-      head.textContent = g.sec + ' · ' + g.sub;
+      head.setAttribute('fill', b.color);
+      head.textContent = b.ch.label;
       gBands.appendChild(head);
-    });
-    groups.forEach(function (g) {
-      g.items.forEach(function (n) {
-        if (!n.subHead) return;
-        var sh = document.createElementNS(NS, 'text');
-        sh.setAttribute('x', n.x + 2);
-        sh.setAttribute('y', n.y - 9);
-        sh.setAttribute('class', 'dag-sub-t');
-        sh.textContent = n.subHead;
-        gBands.appendChild(sh);
+
+      var toggle = document.createElementNS(NS, 'g');
+      toggle.setAttribute('class', 'dag-toggle');
+      toggle.setAttribute('data-id', b.ch.id);
+      var tbg = document.createElementNS(NS, 'circle');
+      tbg.setAttribute('cx', b.x + b.w - 6);
+      tbg.setAttribute('cy', fy + 20);
+      tbg.setAttribute('r', '10');
+      tbg.setAttribute('class', 'dag-toggle-bg');
+      toggle.appendChild(tbg);
+      var tt = document.createElementNS(NS, 'text');
+      tt.setAttribute('x', b.x + b.w - 6);
+      tt.setAttribute('y', fy + 24.5);
+      tt.setAttribute('text-anchor', 'middle');
+      tt.setAttribute('class', 'dag-toggle-t');
+      tt.textContent = b.ch.collapsed ? '▸' : '▾';
+      toggle.appendChild(tt);
+      toggle.addEventListener('click', function (e) { e.stopPropagation(); toggleCollapse(b.ch.id); });
+      gBands.appendChild(toggle);
+
+      if (b.ch.collapsed) return;
+
+      // 小节标题
+      b.subs.forEach(function (sub) {
+        var st = document.createElementNS(NS, 'g');
+        st.setAttribute('class', 'dag-sub-toggle');
+        st.setAttribute('data-id', sub.sb.id);
+        var s = document.createElementNS(NS, 'text');
+        s.setAttribute('x', b.x + 2);
+        s.setAttribute('y', PAD + TOP + sub.y + 18);
+        s.setAttribute('class', 'dag-sub-t');
+        s.textContent = (sub.sb.collapsed ? '▸ ' : '▾ ') + sub.sb.label;
+        st.appendChild(s);
+        st.addEventListener('click', function (e) { e.stopPropagation(); toggleCollapse(sub.sb.id); });
+        gBands.appendChild(st);
       });
     });
     vp.appendChild(gBands);
 
+    // 6) 连线：只画可见节点之间
     var gEdges = document.createElementNS(NS, 'g');
     gEdges.setAttribute('class', 'dag-edges');
     var gNodes = document.createElementNS(NS, 'g');
@@ -1053,7 +1211,7 @@
     nodes.forEach(function (n) {
       n.pre.forEach(function (pid) {
         var p = byId[pid];
-        if (!p) return;
+        if (!p || !visSet[pid]) return;
         var x1 = p.x + p.w, y1 = p.y + p.h / 2;
         var x2 = n.x, y2 = n.y + n.h / 2;
         var mx = (x1 + x2) / 2;
@@ -1067,6 +1225,7 @@
       });
     });
 
+    // 7) 节点渲染（沿用原有卡片）
     nodes.forEach(function (n) {
       var g = document.createElementNS(NS, 'g');
       g.setAttribute('class', 'dag-node');
@@ -1092,13 +1251,11 @@
       bar.setAttribute('fill', n.color);
       g.appendChild(bar);
 
-      // 完成度圈
       var R = 9, C = 2 * Math.PI * R, cx = n.w - 20, cy = 18;
       var ringBg = document.createElementNS(NS, 'circle');
       ringBg.setAttribute('cx', cx); ringBg.setAttribute('cy', cy); ringBg.setAttribute('r', R);
       ringBg.setAttribute('class', 'dag-ring-bg');
       g.appendChild(ringBg);
-
       var ringFg = document.createElementNS(NS, 'circle');
       ringFg.setAttribute('cx', cx); ringFg.setAttribute('cy', cy); ringFg.setAttribute('r', R);
       ringFg.setAttribute('class', 'dag-ring-fg');
@@ -1109,23 +1266,20 @@
       g.appendChild(ringFg);
 
       var pctText = document.createElementNS(NS, 'text');
-      pctText.setAttribute('x', cx);
-      pctText.setAttribute('y', cy + 3);
+      pctText.setAttribute('x', cx); pctText.setAttribute('y', cy + 3);
       pctText.setAttribute('text-anchor', 'middle');
       pctText.setAttribute('class', 'dag-pct');
       pctText.textContent = n.pct + '%';
       g.appendChild(pctText);
 
       var t1 = document.createElementNS(NS, 'text');
-      t1.setAttribute('x', '18');
-      t1.setAttribute('y', '22');
+      t1.setAttribute('x', '18'); t1.setAttribute('y', '22');
       t1.setAttribute('class', 'dag-t');
       t1.textContent = n.name.length > 10 ? n.name.slice(0, 10) + '…' : n.name;
       g.appendChild(t1);
 
       var t2 = document.createElementNS(NS, 'text');
-      t2.setAttribute('x', '18');
-      t2.setAttribute('y', '38');
+      t2.setAttribute('x', '18'); t2.setAttribute('y', '38');
       t2.setAttribute('class', 'dag-s');
       t2.textContent = n.label + ' · ' + n.problems.length + ' 题';
       g.appendChild(t2);
@@ -1145,20 +1299,21 @@
     svg.setAttribute('width', width);
     svg.setAttribute('height', height);
 
-    // 图例：章节
+    // 图例
     var legend = document.getElementById('dag-legend');
     if (legend) {
       legend.innerHTML = '';
-      groups.forEach(function (g) {
+      blocks.forEach(function (b) {
         var item = el('span', 'dag-legend-item');
         var dot = el('i');
-        dot.style.background = g.color;
+        dot.style.background = b.color;
         item.appendChild(dot);
-        item.appendChild(el('span', null, g.sec + '·' + g.sub));
+        item.appendChild(el('span', null, b.ch.label));
         legend.appendChild(item);
       });
     }
 
+    // 下一步推荐（只考虑可见节点）
     var nextNode = null;
     nodes.forEach(function (n) {
       var unlocked = n.pre.every(function (pid) { var p = byId[pid]; return p ? p.pct === 100 : true; });

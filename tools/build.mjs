@@ -271,6 +271,16 @@ writeFileSync(join(root, 'training', 'index.html'), SHELL({
         <button type="button" data-ph="P" title="入门级 + 提高级">P</button>
         <button type="button" data-ph="X" class="on" title="全部">X</button>
       </div>
+      <div class="dag-tools" id="dag-tools">
+        <button type="button" data-act="expand">展开全部</button>
+        <button type="button" data-act="collapse">全部折叠</button>
+        <select id="dag-depth" title="折叠到第 N 级">
+          <option value="">折叠到…</option>
+          <option value="1">1 级</option>
+          <option value="2">2 级</option>
+          <option value="3">3 级</option>
+        </select>
+      </div>
       <button type="button" class="dag-next" id="dag-next" hidden></button>
       <div class="dag-legend" id="dag-legend"></div>
       <div class="dag-bar-actions">

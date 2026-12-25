@@ -16,7 +16,7 @@
     } catch (e) {}
   })();
 </script>
-<link rel="stylesheet" href="../assets/style.css?v=c89de6f" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/gh/cuberxl/AKIOI@main/assets/style.css'">
+<link rel="stylesheet" href="../assets/style.css?v=0abb6d5" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/gh/cuberxl/AKIOI@main/assets/style.css'">
 </head>
 <body data-page="parts" data-base="../">
 <header class="topbar">
@@ -61,6 +61,16 @@
         <button type="button" data-ph="P" title="入门级 + 提高级">P</button>
         <button type="button" data-ph="X" class="on" title="全部">X</button>
       </div>
+      <div class="dag-tools" id="dag-tools">
+        <button type="button" data-act="expand">展开全部</button>
+        <button type="button" data-act="collapse">全部折叠</button>
+        <select id="dag-depth" title="折叠到第 N 级">
+          <option value="">折叠到…</option>
+          <option value="1">1 级</option>
+          <option value="2">2 级</option>
+          <option value="3">3 级</option>
+        </select>
+      </div>
       <button type="button" class="dag-next" id="dag-next" hidden></button>
       <div class="dag-legend" id="dag-legend"></div>
       <div class="dag-bar-actions">
@@ -91,8 +101,8 @@
   <p class="muted">Built by cuberxl · 笔记站点：<a href="https://cuberxl.github.io/Coders-Note/" target="_blank" rel="noopener">Coders-Note</a></p>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="../data/problems.js?v=c89de6f"></script>
-<script src="../data/syllabus.js?v=c89de6f"></script>
-<script src="../assets/app.js?v=c89de6f"></script>
+<script src="../data/problems.js?v=0abb6d5"></script>
+<script src="../data/syllabus.js?v=0abb6d5"></script>
+<script src="../assets/app.js?v=0abb6d5"></script>
 </body>
 </html>
