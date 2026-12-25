@@ -16458,5 +16458,5381 @@
   "P17694": {
     "name": "主旋律",
     "difficulty": 8
+  },
+  "P1035": {
+    "name": "[NOIP 2002 普及组] 级数求和",
+    "difficulty": 1
+  },
+  "P1055": {
+    "name": "[NOIP 2008 普及组] ISBN 号码",
+    "difficulty": 2
+  },
+  "P1065": {
+    "name": "[NOIP 2006 提高组] 作业调度方案",
+    "difficulty": 3
+  },
+  "P1071": {
+    "name": "[NOIP 2009 提高组] 潜伏者",
+    "difficulty": 2
+  },
+  "P1079": {
+    "name": "[NOIP 2012 提高组] Vigenère 密码",
+    "difficulty": 2
+  },
+  "P1086": {
+    "name": "[NOIP 2004 普及组] 花生采摘",
+    "difficulty": 2
+  },
+  "P1089": {
+    "name": "[NOIP 2004 提高组] 津津的储蓄计划",
+    "difficulty": 1
+  },
+  "P1097": {
+    "name": "[NOIP 2007 提高组] 统计数字",
+    "difficulty": 2
+  },
+  "P1105": {
+    "name": "平台",
+    "difficulty": 2
+  },
+  "P1109": {
+    "name": "学生分组",
+    "difficulty": 2
+  },
+  "P1124": {
+    "name": "[ZJOI2001] 文件压缩",
+    "difficulty": 4
+  },
+  "P1125": {
+    "name": "[NOIP 2008 提高组] 笨小猴",
+    "difficulty": 2
+  },
+  "P1138": {
+    "name": "第 k 小整数",
+    "difficulty": 2
+  },
+  "P1146": {
+    "name": "硬币翻转",
+    "difficulty": 2
+  },
+  "P1148": {
+    "name": "拱猪计分",
+    "difficulty": 3
+  },
+  "P1150": {
+    "name": "Peter 的烟",
+    "difficulty": 1
+  },
+  "P1159": {
+    "name": "[CHCI 2001 National Competition #2 Seniors] 排行榜",
+    "difficulty": 3
+  },
+  "P1166": {
+    "name": "打保龄球",
+    "difficulty": 3
+  },
+  "P1167": {
+    "name": "刷题",
+    "difficulty": 3
+  },
+  "P1175": {
+    "name": "表达式的转换",
+    "difficulty": 4
+  },
+  "P1178": {
+    "name": "到天宫做客",
+    "difficulty": 2
+  },
+  "P1181": {
+    "name": "数列分段 Section I",
+    "difficulty": 2
+  },
+  "P1187": {
+    "name": "3D模型",
+    "difficulty": 2
+  },
+  "P1188": {
+    "name": "[COI 2001] PASTE",
+    "difficulty": 3
+  },
+  "P1201": {
+    "name": "[USACO1.1] 贪婪的送礼者 Greedy Gift Givers",
+    "difficulty": 2
+  },
+  "P1202": {
+    "name": "[USACO1.1] 黑色星期五 Friday the Thirteenth",
+    "difficulty": 2
+  },
+  "P1205": {
+    "name": "[USACO1.2] 方块转换 Transformations",
+    "difficulty": 3
+  },
+  "P1276": {
+    "name": "校门外的树（增强版）",
+    "difficulty": 2
+  },
+  "P1317": {
+    "name": "低洼地",
+    "difficulty": 1
+  },
+  "P1318": {
+    "name": "积水面积",
+    "difficulty": 3
+  },
+  "P1319": {
+    "name": "压缩技术",
+    "difficulty": 1
+  },
+  "P1320": {
+    "name": "压缩技术（续集版）",
+    "difficulty": 1
+  },
+  "P1321": {
+    "name": "单词覆盖还原",
+    "difficulty": 1
+  },
+  "P1322": {
+    "name": "logo语言",
+    "difficulty": 3
+  },
+  "P1367": {
+    "name": "蚂蚁",
+    "difficulty": 3
+  },
+  "P1401": {
+    "name": "[入门赛 #18] 禁止在 int 乘 int 时不开 long long",
+    "difficulty": 1
+  },
+  "P1420": {
+    "name": "最长连号",
+    "difficulty": 1
+  },
+  "P1426": {
+    "name": "小鱼会有危险吗",
+    "difficulty": 1
+  },
+  "P1428": {
+    "name": "小鱼比可爱",
+    "difficulty": 1
+  },
+  "P1053": {
+    "name": "[NOIP 2005 提高组] 篝火晚会",
+    "difficulty": 5
+  },
+  "P1248": {
+    "name": "加工生产调度",
+    "difficulty": 5
+  },
+  "P1254": {
+    "name": "扇区填数",
+    "difficulty": 5
+  },
+  "P1324": {
+    "name": "矩形分割",
+    "difficulty": 3
+  },
+  "P1336": {
+    "name": "最佳课题选择",
+    "difficulty": 3
+  },
+  "P1376": {
+    "name": "[USACO05MAR] Yogurt factory 机器工厂",
+    "difficulty": 2
+  },
+  "P1412": {
+    "name": "经营与开发",
+    "difficulty": 3
+  },
+  "P1413": {
+    "name": "坚果保龄球",
+    "difficulty": 2
+  },
+  "P1459": {
+    "name": "[IOI 1996 / USACO2.1] 三值的排序 Sorting a Three-Valued Sequence",
+    "difficulty": 2
+  },
+  "P1515": {
+    "name": "旅行",
+    "difficulty": 2
+  },
+  "P1561": {
+    "name": "[USACO12JAN] Mountain Climbing S",
+    "difficulty": 5
+  },
+  "P1589": {
+    "name": "[USACO05OPEN] 泥泞路",
+    "difficulty": 2
+  },
+  "P1603": {
+    "name": "斯诺登的密码",
+    "difficulty": 2
+  },
+  "P1610": {
+    "name": "鸿山洞的灯",
+    "difficulty": 2
+  },
+  "P1639": {
+    "name": "[USACO18FEB] Teleportation B",
+    "difficulty": 1
+  },
+  "P1658": {
+    "name": "购物",
+    "difficulty": 3
+  },
+  "P1684": {
+    "name": "考验",
+    "difficulty": 3
+  },
+  "P1694": {
+    "name": "[USACO19FEB] The Great Revegetation B",
+    "difficulty": 3
+  },
+  "P1709": {
+    "name": "[SEERC 2003 / USACO5.5] 隐藏口令 Hidden Password",
+    "difficulty": 5
+  },
+  "P1711": {
+    "name": "[USACO18FEB] Taming the Herd B",
+    "difficulty": 2
+  },
+  "P1755": {
+    "name": "斐波那契的拆分",
+    "difficulty": 2
+  },
+  "P1809": {
+    "name": "过河问题",
+    "difficulty": 4
+  },
+  "P1899": {
+    "name": "魔法物品",
+    "difficulty": 5
+  },
+  "P1915": {
+    "name": "[NOI2010] 成长快乐",
+    "difficulty": 8
+  },
+  "P1968": {
+    "name": "[CHCI 2001 Regional Competition Seniors] 美元汇率",
+    "difficulty": 2
+  },
+  "P1176": {
+    "name": "路径计数2",
+    "difficulty": 2
+  },
+  "P1240": {
+    "name": "诸侯安置",
+    "difficulty": 4
+  },
+  "P1243": {
+    "name": "排序集合",
+    "difficulty": 3
+  },
+  "P1244": {
+    "name": "[NOI2000] 青蛙过河",
+    "difficulty": 2
+  },
+  "P1246": {
+    "name": "[ECNA 1995] 编码",
+    "difficulty": 3
+  },
+  "P1293": {
+    "name": "班级聚会",
+    "difficulty": 2
+  },
+  "P1373": {
+    "name": "小 a 和 uim 之大逃离",
+    "difficulty": 4
+  },
+  "P1409": {
+    "name": "骰子",
+    "difficulty": 5
+  },
+  "P1573": {
+    "name": "栈的操作",
+    "difficulty": 0
+  },
+  "P1634": {
+    "name": "禽兽的传染病",
+    "difficulty": 1
+  },
+  "P1720": {
+    "name": "月落乌啼算钱（斐波那契数列）",
+    "difficulty": 1
+  },
+  "P1722": {
+    "name": "矩阵 II",
+    "difficulty": 2
+  },
+  "P1736": {
+    "name": "创意吃鱼法",
+    "difficulty": 4
+  },
+  "P1743": {
+    "name": "矩阵 III",
+    "difficulty": 3
+  },
+  "P1758": {
+    "name": "[NOI2009] 管道取珠",
+    "difficulty": 6
+  },
+  "P1769": {
+    "name": "淘汰赛制",
+    "difficulty": 5
+  },
+  "P1773": {
+    "name": "符文之语",
+    "difficulty": 4
+  },
+  "P1826": {
+    "name": "猴子选大王数据再加强版",
+    "difficulty": 4
+  },
+  "P1866": {
+    "name": "编号",
+    "difficulty": 2
+  },
+  "P1936": {
+    "name": "水晶灯火灵",
+    "difficulty": 2
+  },
+  "P1958": {
+    "name": "[JOI2007 预选赛] 上学路线",
+    "difficulty": 2
+  },
+  "P2051": {
+    "name": "[AHOI2009] 中国象棋",
+    "difficulty": 5
+  },
+  "P2059": {
+    "name": "[JLOI2013] 卡牌游戏",
+    "difficulty": 5
+  },
+  "P2144": {
+    "name": "[FJOI2007] 轮状病毒",
+    "difficulty": 6
+  },
+  "P2215": {
+    "name": "[HAOI2007] 上升序列",
+    "difficulty": 5
+  },
+  "P2327": {
+    "name": "[SCOI2005] 扫雷",
+    "difficulty": 3
+  },
+  "P2331": {
+    "name": "[SCOI2005] 最大子矩阵",
+    "difficulty": 5
+  },
+  "P2501": {
+    "name": "[HAOI2006] 数字序列",
+    "difficulty": 7
+  },
+  "P2519": {
+    "name": "[HAOI2011] problem a",
+    "difficulty": 5
+  },
+  "P2626": {
+    "name": "斐波那契数列（升级版）",
+    "difficulty": 2
+  },
+  "P2696": {
+    "name": "慈善的约瑟夫",
+    "difficulty": 3
+  },
+  "P2721": {
+    "name": "小 Q 的赚钱计划",
+    "difficulty": 3
+  },
+  "P2807": {
+    "name": "三角形计数",
+    "difficulty": 2
+  },
+  "P2837": {
+    "name": "[USACO08FEB] Dining Cows B",
+    "difficulty": 2
+  },
+  "P2943": {
+    "name": "[USACO09MAR] Cleaning Up G",
+    "difficulty": 5
+  },
+  "P1575": {
+    "name": "正误问题",
+    "difficulty": 4
+  },
+  "P1739": {
+    "name": "表达式括号匹配",
+    "difficulty": 1
+  },
+  "P1748": {
+    "name": "H 数",
+    "difficulty": 3
+  },
+  "P2021": {
+    "name": "faebdc玩扑克",
+    "difficulty": 2
+  },
+  "P2031": {
+    "name": "脑力达人之分割字串",
+    "difficulty": 3
+  },
+  "P2072": {
+    "name": "宗教问题",
+    "difficulty": 3
+  },
+  "P2084": {
+    "name": "进制转换",
+    "difficulty": 1
+  },
+  "P2130": {
+    "name": "狂奔的Wzf",
+    "difficulty": 4
+  },
+  "P2198": {
+    "name": "杀蚂蚁",
+    "difficulty": 4
+  },
+  "P2242": {
+    "name": "公路维修问题",
+    "difficulty": 2
+  },
+  "P2339": {
+    "name": "[USACO04OPEN] Turning in Homework G",
+    "difficulty": 5
+  },
+  "P2814": {
+    "name": "家谱",
+    "difficulty": 3
+  },
+  "P3452": {
+    "name": "[POI 2007] BIU-Offices",
+    "difficulty": 5
+  },
+  "P3570": {
+    "name": "[POI 2014] PRZ-Criminals",
+    "difficulty": 5
+  },
+  "B4071": {
+    "name": "[GESP202412 五级] 武器强化",
+    "difficulty": 3
+  },
+  "B4156": {
+    "name": "[厦门小学生 C++ 2023] 太空旅行",
+    "difficulty": 5
+  },
+  "P8188": {
+    "name": "[USACO22FEB] Email Filing S",
+    "difficulty": 4
+  },
+  "P10174": {
+    "name": "「OICon-02」Great Segments",
+    "difficulty": 5
+  },
+  "P11787": {
+    "name": "「FAOI-R4」蒲公英的约定",
+    "difficulty": 5
+  },
+  "P16999": {
+    "name": "[NWERC 2019] 平均排名 / Average Rank",
+    "difficulty": 4
+  },
+  "P1542": {
+    "name": "包裹快递",
+    "difficulty": 3
+  },
+  "P1574": {
+    "name": "超级数",
+    "difficulty": 5
+  },
+  "P1663": {
+    "name": "山",
+    "difficulty": 5
+  },
+  "P1730": {
+    "name": "最小密度路径",
+    "difficulty": 4
+  },
+  "P1768": {
+    "name": "天路",
+    "difficulty": 5
+  },
+  "P1800": {
+    "name": "[ICPC 2005 Tehran R] Software",
+    "difficulty": 5
+  },
+  "P1947": {
+    "name": "猜数",
+    "difficulty": 2
+  },
+  "P2022": {
+    "name": "[NEERC 2002] 有趣的数",
+    "difficulty": 4
+  },
+  "P2218": {
+    "name": "[HAOI2007] 覆盖问题",
+    "difficulty": 5
+  },
+  "P2427": {
+    "name": "Wave",
+    "difficulty": 3
+  },
+  "P2511": {
+    "name": "[HAOI2008] 木棍分割",
+    "difficulty": 5
+  },
+  "P2650": {
+    "name": "弹幕考察",
+    "difficulty": 4
+  },
+  "P1392": {
+    "name": "取数",
+    "difficulty": 5
+  },
+  "P1628": {
+    "name": "合并序列",
+    "difficulty": 2
+  },
+  "B2168": {
+    "name": "【模板】哈夫曼编码",
+    "difficulty": 3
+  },
+  "P2369": {
+    "name": "EXCEEDED WARNING A",
+    "difficulty": 2
+  },
+  "P2654": {
+    "name": "原核生物培养",
+    "difficulty": 5
+  },
+  "P2707": {
+    "name": "Facer 帮父亲",
+    "difficulty": 5
+  },
+  "P4857": {
+    "name": "[PA 2013] Konduktorzy",
+    "difficulty": 4
+  },
+  "P4952": {
+    "name": "[USACO04MAR] Financial Aid",
+    "difficulty": 5
+  },
+  "P5120": {
+    "name": "[USACO18DEC] Convention II S",
+    "difficulty": 3
+  },
+  "P5819": {
+    "name": "【L&K R-03】音游大计算",
+    "difficulty": 7
+  },
+  "P5967": {
+    "name": "[POI 2016] Korale",
+    "difficulty": 6
+  },
+  "P6044": {
+    "name": "[POI 2018] Prawnicy",
+    "difficulty": 3
+  },
+  "P6049": {
+    "name": "燔祭",
+    "difficulty": 7
+  },
+  "P6270": {
+    "name": "[湖北省队互测 2014] 十万人的地铁",
+    "difficulty": 8
+  },
+  "P6646": {
+    "name": "[CCO 2020] Shopping Plans",
+    "difficulty": 8
+  },
+  "P6797": {
+    "name": "「StOI-2」不朽的逃亡者",
+    "difficulty": 6
+  },
+  "P7054": {
+    "name": "[NWRRC 2015] Graph",
+    "difficulty": 7
+  },
+  "P7095": {
+    "name": "[yLOI2020] 不离",
+    "difficulty": 4
+  },
+  "P7151": {
+    "name": "[USACO20DEC] Replication G",
+    "difficulty": 5
+  },
+  "P7476": {
+    "name": "「C.E.L.U-02」苦涩",
+    "difficulty": 7
+  },
+  "P7878": {
+    "name": "「SWTR-7」My rating is 1064（hard version）",
+    "difficulty": 4
+  },
+  "P8056": {
+    "name": "C 图上的数",
+    "difficulty": 7
+  },
+  "P8118": {
+    "name": "「RdOI R3.5」Mystery",
+    "difficulty": 7
+  },
+  "P8286": {
+    "name": "「DAOI R1」Ciky",
+    "difficulty": 5
+  },
+  "P8483": {
+    "name": "「HGOI-1」Build",
+    "difficulty": 4
+  },
+  "P8484": {
+    "name": "「HGOI-1」Mole",
+    "difficulty": 7
+  },
+  "P8581": {
+    "name": "[CoE R5] X 细胞",
+    "difficulty": 8
+  },
+  "P8755": {
+    "name": "[蓝桥杯 2021 省 AB2] 负载均衡",
+    "difficulty": 3
+  },
+  "P8767": {
+    "name": "[蓝桥杯 2021 国 A] 冰山",
+    "difficulty": 5
+  },
+  "P8861": {
+    "name": "线段",
+    "difficulty": 8
+  },
+  "P8950": {
+    "name": "[YsOI2022] 道路修建",
+    "difficulty": 8
+  },
+  "P9115": {
+    "name": "[IOI 2009] Garage",
+    "difficulty": 3
+  },
+  "P9214": {
+    "name": "[入门赛 #11] 洛谷评测机模拟器 (Hard Version)",
+    "difficulty": 2
+  },
+  "P9977": {
+    "name": "[USACO23DEC] Bovine Acrobatics S",
+    "difficulty": 4
+  },
+  "P10195": {
+    "name": "[USACO24FEB] Quantum Moochanics G",
+    "difficulty": 4
+  },
+  "P10277": {
+    "name": "[USACO24OPEN] Bessie's Interview S",
+    "difficulty": 4
+  },
+  "P10381": {
+    "name": "「HOI R1」杂赛选比",
+    "difficulty": 5
+  },
+  "P10647": {
+    "name": "[NordicOI 2023] Ice Cream Machines",
+    "difficulty": 5
+  },
+  "P10768": {
+    "name": "「CROI · R2」落月摇情",
+    "difficulty": 6
+  },
+  "P10924": {
+    "name": "Happybob's Game (UBC001D)",
+    "difficulty": 4
+  },
+  "P11512": {
+    "name": "[ROIR 2017] 力场 (Day 2)",
+    "difficulty": 4
+  },
+  "P11880": {
+    "name": "[RMI 2024] 选区间 / Choose Interval",
+    "difficulty": 8
+  },
+  "P11886": {
+    "name": "「Stoi2025」爱你没差",
+    "difficulty": 3
+  },
+  "P12054": {
+    "name": "[THUPC 2025 决赛] 食堂",
+    "difficulty": 5
+  },
+  "P12187": {
+    "name": "[蓝桥杯 2025 省 Python A/Java A/研究生组] 原料采购",
+    "difficulty": 4
+  },
+  "P12247": {
+    "name": "跳舞机",
+    "difficulty": 4
+  },
+  "P12258": {
+    "name": "[蓝桥杯 2024 国 Java B] 背包问题",
+    "difficulty": 4
+  },
+  "P12459": {
+    "name": "[JOI2025 预选赛 R2] 亲密的厨师 / Intimate Chef",
+    "difficulty": 5
+  },
+  "P1236": {
+    "name": "算24点",
+    "difficulty": 4
+  },
+  "P1242": {
+    "name": "新汉诺塔",
+    "difficulty": 5
+  },
+  "P1657": {
+    "name": "选书",
+    "difficulty": 2
+  },
+  "P1660": {
+    "name": "数位平方和",
+    "difficulty": 5
+  },
+  "P1762": {
+    "name": "偶数",
+    "difficulty": 4
+  },
+  "P1812": {
+    "name": "区间运算",
+    "difficulty": 5
+  },
+  "P1814": {
+    "name": "[ECNA 2001] 树的序号",
+    "difficulty": 5
+  },
+  "P1885": {
+    "name": "[USACO12FEB] Moo B",
+    "difficulty": 3
+  },
+  "P1911": {
+    "name": "L 国的战斗之排兵布阵",
+    "difficulty": 4
+  },
+  "P1928": {
+    "name": "外星密码",
+    "difficulty": 3
+  },
+  "P1961": {
+    "name": "[JOI 2007 Final] 最轻的天平",
+    "difficulty": 3
+  },
+  "P2274": {
+    "name": "[HNOI2002] 树的排序",
+    "difficulty": 5
+  },
+  "P2386": {
+    "name": "放苹果",
+    "difficulty": 2
+  },
+  "P2475": {
+    "name": "[SCOI2008] 斜堆",
+    "difficulty": 7
+  },
+  "P2544": {
+    "name": "[AHOI2004] 数字迷阵",
+    "difficulty": 7
+  },
+  "P2562": {
+    "name": "[AHOI2002] Kitty 猫基因编码",
+    "difficulty": 2
+  },
+  "P2660": {
+    "name": "zzc 种田",
+    "difficulty": 2
+  },
+  "P2789": {
+    "name": "直线交点数",
+    "difficulty": 4
+  },
+  "P2799": {
+    "name": "国王的魔镜",
+    "difficulty": 2
+  },
+  "P2819": {
+    "name": "图的 m 着色问题",
+    "difficulty": 2
+  },
+  "P2907": {
+    "name": "[USACO08OPEN] Roads Around The Farm S",
+    "difficulty": 1
+  },
+  "P3152": {
+    "name": "正整数序列",
+    "difficulty": 2
+  },
+  "P3612": {
+    "name": "[USACO17JAN] Secret Cow Code S",
+    "difficulty": 2
+  },
+  "P3617": {
+    "name": "电阻网络",
+    "difficulty": 5
+  },
+  "P3719": {
+    "name": "[AHOI2017初中组] rexp",
+    "difficulty": 4
+  },
+  "P3764": {
+    "name": "签到题 III",
+    "difficulty": 7
+  },
+  "P3773": {
+    "name": "[CTSC2017] 吉夫特",
+    "difficulty": 6
+  },
+  "B3789": {
+    "name": "[信息与未来 2023] 程序分析",
+    "difficulty": 3
+  },
+  "P3848": {
+    "name": "[TJOI2007] 跳棋",
+    "difficulty": 3
+  },
+  "B3874": {
+    "name": "[GESP202309 六级] 小杨的握手问题",
+    "difficulty": 3
+  },
+  "P3908": {
+    "name": "数列之异或",
+    "difficulty": 3
+  },
+  "P3986": {
+    "name": "斐波那契数列",
+    "difficulty": 5
+  },
+  "P4062": {
+    "name": "[Code+#1] Yazid 的新生舞会",
+    "difficulty": 7
+  },
+  "P4179": {
+    "name": "[CQOI2010] 鼹鼠",
+    "difficulty": 7
+  },
+  "P4246": {
+    "name": "[SHOI2008] 堵塞的交通",
+    "difficulty": 7
+  },
+  "P2391": {
+    "name": "白雪皑皑",
+    "difficulty": 4
+  },
+  "P2930": {
+    "name": "[USACO09HOL] Holiday Painting G",
+    "difficulty": 4
+  },
+  "P5066": {
+    "name": "[Ynoi Easy Round 2014] 人人本着正义之名",
+    "difficulty": 8
+  },
+  "P5251": {
+    "name": "[LnOI2019] 第二代图灵机",
+    "difficulty": 6
+  },
+  "P5568": {
+    "name": "[SDOI2008] 校门外的区间",
+    "difficulty": 5
+  },
+  "P5852": {
+    "name": "[USACO19DEC] Bessie's Snow Cow P",
+    "difficulty": 5
+  },
+  "P7134": {
+    "name": "小 H 的序列",
+    "difficulty": 7
+  },
+  "P7803": {
+    "name": "[JOI Open 2021] 杂交 / Crossing",
+    "difficulty": 7
+  },
+  "P7983": {
+    "name": "[JRKSJ R3] practiceZ",
+    "difficulty": 8
+  },
+  "P8146": {
+    "name": "[JRKSJ R4] risrqnis",
+    "difficulty": 7
+  },
+  "P8463": {
+    "name": "「REOI-1」深潜的第六兽",
+    "difficulty": 4
+  },
+  "P8512": {
+    "name": "[Ynoi Easy Round 2021] TEST_152",
+    "difficulty": 7
+  },
+  "P8747": {
+    "name": "[蓝桥杯 2021 省 B] 双向排序",
+    "difficulty": 6
+  },
+  "P8936": {
+    "name": "[JRKSJ R7] 月下缭乱",
+    "difficulty": 7
+  },
+  "P9221": {
+    "name": "「TAOI-1」Pentiment",
+    "difficulty": 5
+  },
+  "P9320": {
+    "name": "[EGOI 2022] Tourists / 乌托邦旅行团",
+    "difficulty": 7
+  },
+  "P10169": {
+    "name": "[DTCPC 2024] mex,min,max",
+    "difficulty": 7
+  },
+  "P10611": {
+    "name": "故事结局",
+    "difficulty": 8
+  },
+  "P11331": {
+    "name": "[NOISG 2022 Finals] Fruits",
+    "difficulty": 8
+  },
+  "P11408": {
+    "name": "[RMI 2020] 树咖 / Arboras",
+    "difficulty": 8
+  },
+  "P11534": {
+    "name": "[NOISG 2023 Finals] Inspections",
+    "difficulty": 6
+  },
+  "P11735": {
+    "name": "[集训队互测 2015] 胡策的数列",
+    "difficulty": 7
+  },
+  "P11803": {
+    "name": "【MX-X9-T7】『GROI-R3』此花绽放之时",
+    "difficulty": 8
+  },
+  "P11833": {
+    "name": "[省选联考 2025] 推箱子",
+    "difficulty": 6
+  },
+  "P12073": {
+    "name": "[OOI 2025] Alice, Bob, and two arrays.",
+    "difficulty": 8
+  },
+  "P12194": {
+    "name": "[NOISG 2025 Prelim] Snacks",
+    "difficulty": 4
+  },
+  "P13078": {
+    "name": "[NOISG 2019] Rigged Roads",
+    "difficulty": 6
+  },
+  "P13693": {
+    "name": "[CEOI 2025] Equal Mex",
+    "difficulty": 7
+  },
+  "P13766": {
+    "name": "[CERC 2021] DJ Darko",
+    "difficulty": 7
+  },
+  "P14132": {
+    "name": "【MX-X22-T3】「TPOI-4C」Another MEX Problem",
+    "difficulty": 4
+  },
+  "P14228": {
+    "name": "[ICPC 2024 Kunming I] 漫步野径",
+    "difficulty": 5
+  },
+  "P14365": {
+    "name": "[JOISC 2018] 高速公路建设 / Construction of Highway",
+    "difficulty": 7
+  },
+  "P14379": {
+    "name": "【MX-S9-T2】「LAOI-16」摩天大楼",
+    "difficulty": 6
+  },
+  "P14548": {
+    "name": "[IO 2024 #3] 拯救波利尼西亚",
+    "difficulty": 4
+  },
+  "P14623": {
+    "name": "[2018 KAIST RUN Fall] Coloring Roads",
+    "difficulty": 5
+  },
+  "P15585": {
+    "name": "[KTSC 2026] 绝妙区间 2 / Wonderful Interval 2",
+    "difficulty": 7
+  },
+  "P15939": {
+    "name": "[JOI Final 2026] 传奇团子吃家 / Legendary Dango Eater",
+    "difficulty": 7
+  },
+  "P15945": {
+    "name": "[JOI Final 2026] 雨落三角 / Triangular Rainfall",
+    "difficulty": 8
+  },
+  "P16062": {
+    "name": "[CSPro 24] 磁盘文件操作",
+    "difficulty": 7
+  },
+  "P16679": {
+    "name": "[CSPro 27] 吉祥物投票",
+    "difficulty": 7
+  },
+  "P16697": {
+    "name": "[CSPro 29] 星际网络II",
+    "difficulty": 5
+  },
+  "P17090": {
+    "name": "『lnOI-R1』掐头去尾",
+    "difficulty": 6
+  },
+  "P17877": {
+    "name": "糖葫芦 / tanghulu",
+    "difficulty": 6
+  },
+  "P18101": {
+    "name": "[CCPC 2026 长春站] 纸带染色",
+    "difficulty": 5
+  },
+  "P2571": {
+    "name": "[SCOI2010] 传送带",
+    "difficulty": 5
+  },
+  "P3382": {
+    "name": "三分",
+    "difficulty": 3
+  },
+  "P3650": {
+    "name": "[USACO1.3] 滑雪课程设计 Ski Course Design",
+    "difficulty": 2
+  },
+  "P3745": {
+    "name": "[六省联考 2017] 期末考试",
+    "difficulty": 4
+  },
+  "P4653": {
+    "name": "[CEOI 2017] Sure Bet",
+    "difficulty": 3
+  },
+  "P4846": {
+    "name": "LJJ 爱数书",
+    "difficulty": 7
+  },
+  "P5931": {
+    "name": "[清华集训 2015] 灯泡",
+    "difficulty": 4
+  },
+  "P7000": {
+    "name": "[NEERC 2013] Easy Geometry",
+    "difficulty": 7
+  },
+  "P7579": {
+    "name": "「RdOI R2」称重(weigh)",
+    "difficulty": 4
+  },
+  "P8568": {
+    "name": "[JRKSJ R6] func",
+    "difficulty": 7
+  },
+  "P9025": {
+    "name": "[CCC 2021 S3] Lunch Concert",
+    "difficulty": 3
+  },
+  "P9359": {
+    "name": "[ICPC 2022 Xi'an R] Cells Coloring",
+    "difficulty": 5
+  },
+  "P9762": {
+    "name": "[ROIR 2021] 分割数表 (Day 1)",
+    "difficulty": 4
+  },
+  "P9936": {
+    "name": "[NFLSPC #6] 等差数列",
+    "difficulty": 4
+  },
+  "P9982": {
+    "name": "[USACO23DEC] Haybale Distribution G",
+    "difficulty": 4
+  },
+  "P10260": {
+    "name": "[COCI 2023/2024 #5] Rolete",
+    "difficulty": 5
+  },
+  "P10616": {
+    "name": "[ICPC 2013 WF] Hey, Better Bettor",
+    "difficulty": 8
+  },
+  "P10819": {
+    "name": "[EC Final 2020] City Brain",
+    "difficulty": 5
+  },
+  "P10989": {
+    "name": "[蓝桥杯 2023 国 Python A/Java A] 等腰三角形",
+    "difficulty": 6
+  },
+  "P11558": {
+    "name": "[ROIR 2016] 和谐数列 (Day 2)",
+    "difficulty": 6
+  },
+  "P11854": {
+    "name": "[CSP-J 2022 山东] 宴会",
+    "difficulty": 3
+  },
+  "P12261": {
+    "name": "[蓝桥杯 2024 国 Java B] 激光炮",
+    "difficulty": 4
+  },
+  "P12298": {
+    "name": "[ICPC 2022/2023 WF] Carl 的假期",
+    "difficulty": 7
+  },
+  "P12413": {
+    "name": "「YLLOI-R1-T2」圣诞星",
+    "difficulty": 3
+  },
+  "P12458": {
+    "name": "[JOI2025 预选赛 R2] 冰淇淋 / Softcream",
+    "difficulty": 4
+  },
+  "P12503": {
+    "name": "「ROI 2025 Day1」索契游乐园",
+    "difficulty": 7
+  },
+  "P13024": {
+    "name": "[GCJ 2021 Qualification] Median Sort",
+    "difficulty": 5
+  },
+  "P13330": {
+    "name": "[GCJ 2012 #3] Quality Food",
+    "difficulty": 7
+  },
+  "P13438": {
+    "name": "[GCJ 2009 #1C] Center of Mass",
+    "difficulty": 4
+  },
+  "P13820": {
+    "name": "「LDOI R3」村村振兴",
+    "difficulty": 7
+  },
+  "P13851": {
+    "name": "[CERC 2023] Going to the Moon",
+    "difficulty": 4
+  },
+  "P13952": {
+    "name": "[ICPC 2023 Nanjing R] 交并比",
+    "difficulty": 8
+  },
+  "P14282": {
+    "name": "[ICPC 2025 WF] Bride of Pipe Stream",
+    "difficulty": 8
+  },
+  "P14485": {
+    "name": "[集训队互测 2018] 有向图",
+    "difficulty": 8
+  },
+  "P14665": {
+    "name": "[KenOI 2025] 序列题",
+    "difficulty": 4
+  },
+  "P14763": {
+    "name": "[Opoi 2025] CCD 的赌局",
+    "difficulty": 7
+  },
+  "P14966": {
+    "name": "Staring at Stars",
+    "difficulty": 3
+  },
+  "P15105": {
+    "name": "[ICPC 2025 LAC] Keep Fighting",
+    "difficulty": 4
+  },
+  "P15260": {
+    "name": "[USACO26JAN2] Balancing the Barns G",
+    "difficulty": 5
+  },
+  "P15551": {
+    "name": "Get MiN? Get MeX! 加强版",
+    "difficulty": 7
+  },
+  "P16181": {
+    "name": "[ICPC 2014 NAIPC] Reconnaissance",
+    "difficulty": 3
+  },
+  "P16199": {
+    "name": "[ROIR 2014 Day 2] Sweets 糖果",
+    "difficulty": 5
+  },
+  "P16393": {
+    "name": "[ECUSTPC 2026 Spring] 聚光灯下",
+    "difficulty": 5
+  },
+  "P16434": {
+    "name": "[APIO 2026 中国赛区] 蛋糕",
+    "difficulty": 7
+  },
+  "P17054": {
+    "name": "[NWERC 2022] 超光速 / Faster Than Light",
+    "difficulty": 7
+  },
+  "P17141": {
+    "name": "[NOI 2026] 传送",
+    "difficulty": 7
+  },
+  "P17201": {
+    "name": "「奶龙OI」Round 1 - 廊途行",
+    "difficulty": 5
+  },
+  "P18069": {
+    "name": "[UKIEPC 2025] Enclosure",
+    "difficulty": 5
+  },
+  "P3101": {
+    "name": "[USACO14JAN] Ski Course Rating G",
+    "difficulty": 5
+  },
+  "P4616": {
+    "name": "[COCI 2017/2018 #5] Pictionary",
+    "difficulty": 5
+  },
+  "P5360": {
+    "name": "[SDOI2019] 世界地图",
+    "difficulty": 8
+  },
+  "P6004": {
+    "name": "[USACO20JAN] Wormhole Sort S",
+    "difficulty": 4
+  },
+  "P6765": {
+    "name": "[APIO2020] 交换城市",
+    "difficulty": 7
+  },
+  "P7834": {
+    "name": "[ONTAK2010] Peaks 加强版",
+    "difficulty": 7
+  },
+  "P8240": {
+    "name": "[AGM 2022 资格赛] 偷铀计划",
+    "difficulty": 6
+  },
+  "P9235": {
+    "name": "[蓝桥杯 2023 省 A] 网络稳定性",
+    "difficulty": 5
+  },
+  "P9638": {
+    "name": "「yyOI R1」youyou 的军训",
+    "difficulty": 5
+  },
+  "P11593": {
+    "name": "[NordicOI 2024] Thin Ice",
+    "difficulty": 7
+  },
+  "P11907": {
+    "name": "[NHSPC 2023] F. 恐怖的黑色魔物",
+    "difficulty": 5
+  },
+  "P11985": {
+    "name": "[JOIST 2025] 比太郎之旅 2 / Bitaro's Travel 2",
+    "difficulty": 7
+  },
+  "P12806": {
+    "name": "[AMPPZ 2019] The Great Drone Show",
+    "difficulty": 7
+  },
+  "P13342": {
+    "name": "[EGOI 2025] Wind Turbines / 风力涡轮机",
+    "difficulty": 7
+  },
+  "P13548": {
+    "name": "[OOI 2022] Air Reform",
+    "difficulty": 8
+  },
+  "P13758": {
+    "name": "【MX-X17-T7】夏终",
+    "difficulty": 8
+  },
+  "P13908": {
+    "name": "「TFXOI Round 3」旅者之树",
+    "difficulty": 6
+  },
+  "P13948": {
+    "name": "[EC Final 2019] All Pair Maximum Flow",
+    "difficulty": 8
+  },
+  "P14422": {
+    "name": "[JOISC 2014] 水壶 / Water Bottle",
+    "difficulty": 6
+  },
+  "P14486": {
+    "name": "[集训队互测 2018] 北校门外的未来",
+    "difficulty": 8
+  },
+  "P14545": {
+    "name": "[IO 2024 #3] 安全航行",
+    "difficulty": 7
+  },
+  "P15098": {
+    "name": "[ICPC 2025 LAC] Dangerous City",
+    "difficulty": 4
+  },
+  "P15455": {
+    "name": "[JOI 2026 SemiFinal] 新的桥梁 / New Bridge",
+    "difficulty": 7
+  },
+  "P16265": {
+    "name": "[蓝桥杯 2026 省 Python B 组] 蓝小圈",
+    "difficulty": 4
+  },
+  "P16609": {
+    "name": "[SYSUCPC 2025] Road2",
+    "difficulty": 7
+  },
+  "P17897": {
+    "name": "[ICPC 2026 Nanchang I] Journey of GCD",
+    "difficulty": 5
+  },
+  "P1298": {
+    "name": "最接近的分数",
+    "difficulty": 6
+  },
+  "P1998": {
+    "name": "DGF 等比求和",
+    "difficulty": 7
+  },
+  "P2019": {
+    "name": "四平方和定理",
+    "difficulty": 8
+  },
+  "P2063": {
+    "name": "二平方和定理",
+    "difficulty": 8
+  },
+  "P2090": {
+    "name": "数字对",
+    "difficulty": 3
+  },
+  "P2371": {
+    "name": "[国家集训队] 墨墨的等式",
+    "difficulty": 5
+  },
+  "P2662": {
+    "name": "[WC2002] 牛场围栏",
+    "difficulty": 5
+  },
+  "B3715": {
+    "name": "分解质因子 2",
+    "difficulty": 2
+  },
+  "B3801": {
+    "name": "[NICA #1] 乘只因",
+    "difficulty": 3
+  },
+  "P3861": {
+    "name": "拆分",
+    "difficulty": 5
+  },
+  "B3871": {
+    "name": "[GESP202309 五级] 因数分解",
+    "difficulty": 2
+  },
+  "B3941": {
+    "name": "[GESP样题 五级] 小杨的锻炼",
+    "difficulty": 2
+  },
+  "B4025": {
+    "name": "最大公约数",
+    "difficulty": 1
+  },
+  "B4050": {
+    "name": "[GESP202409 五级] 挑战怪物",
+    "difficulty": 3
+  },
+  "B4070": {
+    "name": "[GESP202412 五级] 奇妙数字",
+    "difficulty": 3
+  },
+  "P4108": {
+    "name": "[HEOI2015] 公约数数列",
+    "difficulty": 7
+  },
+  "B4174": {
+    "name": "[BCSP-X 2024 6 月初中组] 厂房",
+    "difficulty": 3
+  },
+  "P4193": {
+    "name": "数字",
+    "difficulty": 4
+  },
+  "P4213": {
+    "name": "【模板】杜教筛",
+    "difficulty": 7
+  },
+  "B4268": {
+    "name": "[朝阳区小学组 2019] nonzero",
+    "difficulty": 2
+  },
+  "B4395": {
+    "name": "[常州市赛 2025] 金币",
+    "difficulty": 5
+  },
+  "B4398": {
+    "name": "[蓝桥杯青少年组国赛 2025] 第三题",
+    "difficulty": 3
+  },
+  "P4466": {
+    "name": "[国家集训队] 和与积",
+    "difficulty": 7
+  },
+  "P4495": {
+    "name": "[HAOI2018] 奇怪的背包",
+    "difficulty": 7
+  },
+  "P4718": {
+    "name": "【模板】Pollard-Rho",
+    "difficulty": 7
+  },
+  "P4885": {
+    "name": "灭顶之灾",
+    "difficulty": 5
+  },
+  "P4904": {
+    "name": "排版",
+    "difficulty": 2
+  },
+  "P5106": {
+    "name": "dkw的lcm",
+    "difficulty": 7
+  },
+  "P5160": {
+    "name": "WD与循环",
+    "difficulty": 5
+  },
+  "P5271": {
+    "name": "OwenOwl 不学车也不删库",
+    "difficulty": 6
+  },
+  "P5316": {
+    "name": "恋恋的数学题",
+    "difficulty": 5
+  },
+  "P5325": {
+    "name": "【模板】Min_25 筛",
+    "difficulty": 7
+  },
+  "P5435": {
+    "name": "基于值域预处理的快速 GCD",
+    "difficulty": 7
+  },
+  "P5495": {
+    "name": "【模板】Dirichlet 前缀和",
+    "difficulty": 6
+  },
+  "P5589": {
+    "name": "小猪佩奇玩游戏",
+    "difficulty": 5
+  },
+  "P5598": {
+    "name": "【XR-4】混乱度",
+    "difficulty": 7
+  },
+  "P5610": {
+    "name": "[Ynoi2013] 大学",
+    "difficulty": 7
+  },
+  "P5919": {
+    "name": "[POI 2004] MAK",
+    "difficulty": 7
+  },
+  "P5956": {
+    "name": "[POI 2017] Podzielno",
+    "difficulty": 3
+  },
+  "P6147": {
+    "name": "[USACO20FEB] Delegation G",
+    "difficulty": 5
+  },
+  "P6962": {
+    "name": "[NEERC 2017] Knapsack Cryptosystem",
+    "difficulty": 8
+  },
+  "P7229": {
+    "name": "[COCI 2015/2016 #3] SLON",
+    "difficulty": 4
+  },
+  "P7281": {
+    "name": "[COCI 2020/2021 #4] Vepar",
+    "difficulty": 4
+  },
+  "P7325": {
+    "name": "[WC2021] 斐波那契",
+    "difficulty": 7
+  },
+  "P7517": {
+    "name": "[省选联考 2021 B 卷] 数对",
+    "difficulty": 3
+  },
+  "P1051": {
+    "name": "[NOIP 2005 提高组] 谁拿了最多奖学金",
+    "difficulty": 2
+  },
+  "P1458": {
+    "name": "[USACO2.1] 顺序的分数 Ordered Fractions",
+    "difficulty": 2
+  },
+  "P1583": {
+    "name": "魔法照片",
+    "difficulty": 2
+  },
+  "P1626": {
+    "name": "象棋比赛",
+    "difficulty": 2
+  },
+  "P1677": {
+    "name": "[USACO18FEB] Hoofball B",
+    "difficulty": 2
+  },
+  "P1693": {
+    "name": "[USACO19FEB] Sleepy Cow Herding B",
+    "difficulty": 2
+  },
+  "P1698": {
+    "name": "[USACO18JAN] Out of Place B",
+    "difficulty": 2
+  },
+  "P1716": {
+    "name": "双调序列",
+    "difficulty": 2
+  },
+  "P1786": {
+    "name": "帮贡排序",
+    "difficulty": 3
+  },
+  "P1808": {
+    "name": "单词分类",
+    "difficulty": 2
+  },
+  "P1844": {
+    "name": "阅览室",
+    "difficulty": 4
+  },
+  "P1862": {
+    "name": "输油管道问题",
+    "difficulty": 2
+  },
+  "P1888": {
+    "name": "三角函数",
+    "difficulty": 1
+  },
+  "P1889": {
+    "name": "[CEOI 1998] 士兵站队",
+    "difficulty": 3
+  },
+  "P1987": {
+    "name": "摇钱树",
+    "difficulty": 5
+  },
+  "P2082": {
+    "name": "区间覆盖（加强版）",
+    "difficulty": 3
+  },
+  "P2095": {
+    "name": "营养膳食",
+    "difficulty": 2
+  },
+  "B2158": {
+    "name": "谁考了第 k 名",
+    "difficulty": 1
+  },
+  "P2159": {
+    "name": "[SHOI2009] 舞会",
+    "difficulty": 6
+  },
+  "P2160": {
+    "name": "[SHOI2007] 书柜的尺寸",
+    "difficulty": 7
+  },
+  "B2160": {
+    "name": "病人排队",
+    "difficulty": 2
+  },
+  "P2207": {
+    "name": "[USACO13OPEN] Photo B",
+    "difficulty": 3
+  },
+  "P2255": {
+    "name": "[USACO14JAN] Recording the Moolympics S",
+    "difficulty": 3
+  },
+  "P2502": {
+    "name": "[HAOI2006] 旅行",
+    "difficulty": 5
+  },
+  "P1662": {
+    "name": "数7",
+    "difficulty": 5
+  },
+  "P1708": {
+    "name": "[入门赛 #21] 星云 hard ver.",
+    "difficulty": 3
+  },
+  "P1831": {
+    "name": "[ICPC 2010 Chengdu R] 杠杆数",
+    "difficulty": 6
+  },
+  "P1836": {
+    "name": "数页码",
+    "difficulty": 4
+  },
+  "P2188": {
+    "name": "小Z的 k 紧凑数",
+    "difficulty": 5
+  },
+  "P2235": {
+    "name": "[HNOI2002] Kathy函数",
+    "difficulty": 7
+  },
+  "P2481": {
+    "name": "[SDOI2010] 代码拍卖会",
+    "difficulty": 7
+  },
+  "P2518": {
+    "name": "[HAOI2010] 计数",
+    "difficulty": 5
+  },
+  "P2727": {
+    "name": "[USACO3.2] 01串 Stringsobits",
+    "difficulty": 5
+  },
+  "P3107": {
+    "name": "[USACO14OPEN] Odometer S",
+    "difficulty": 6
+  },
+  "P3286": {
+    "name": "[SCOI2014] 方伯伯的商场之旅",
+    "difficulty": 7
+  },
+  "P3303": {
+    "name": "[SDOI2013] 淘金",
+    "difficulty": 6
+  },
+  "B3883": {
+    "name": "[信息与未来 2015] 求回文数（加强版）",
+    "difficulty": 4
+  },
+  "P4067": {
+    "name": "[SDOI2016] 储能表",
+    "difficulty": 7
+  },
+  "B4206": {
+    "name": "[常州市赛 2021] 数字翻转",
+    "difficulty": 3
+  },
+  "P4345": {
+    "name": "[SHOI2015] 超能粒子炮·改",
+    "difficulty": 7
+  },
+  "B4516": {
+    "name": "[四川青少年 C++ 算法设计大赛 2025] 醒来的统计",
+    "difficulty": 4
+  },
+  "P4798": {
+    "name": "[CEOI 2015] 卡尔文球锦标赛 (Day1)",
+    "difficulty": 4
+  },
+  "P5128": {
+    "name": "好时光",
+    "difficulty": 5
+  },
+  "P5261": {
+    "name": "[JSOI2013] 数字理论",
+    "difficulty": 7
+  },
+  "P5674": {
+    "name": "「SWTR-2」Magical Gates",
+    "difficulty": 7
+  },
+  "P5950": {
+    "name": "[BalticOI 2000] Stickers",
+    "difficulty": 7
+  },
+  "P5985": {
+    "name": "[PA 2019] Muzyka pop",
+    "difficulty": 5
+  },
+  "P6218": {
+    "name": "[USACO06NOV] Round Numbers S",
+    "difficulty": 5
+  },
+  "P6371": {
+    "name": "[COCI 2006/2007 #6] V",
+    "difficulty": 6
+  },
+  "P6400": {
+    "name": "[COI 2008] UMNOZAK",
+    "difficulty": 6
+  },
+  "P6669": {
+    "name": "[清华集训 2016] 组合数问题",
+    "difficulty": 7
+  },
+  "P6754": {
+    "name": "[BalticOI 2013] Palindrome-Free Numbers (Day1)",
+    "difficulty": 6
+  },
+  "P6791": {
+    "name": "[SNOI2020] 取石子",
+    "difficulty": 8
+  },
+  "P6819": {
+    "name": "[PA 2012] Binary Dodgeball",
+    "difficulty": 7
+  },
+  "P7156": {
+    "name": "[USACO20DEC] Cowmistry P",
+    "difficulty": 8
+  },
+  "P7415": {
+    "name": "[USACO21FEB] Count the Cows G",
+    "difficulty": 5
+  },
+  "P7609": {
+    "name": "[THUPC 2021] 游戏",
+    "difficulty": 7
+  },
+  "P7829": {
+    "name": "[CCO 2021] Weird Numeral System",
+    "difficulty": 7
+  },
+  "P7970": {
+    "name": "[KSN2021] Binary Sea",
+    "difficulty": 5
+  },
+  "P7976": {
+    "name": "「Stoi2033」园游会",
+    "difficulty": 5
+  },
+  "P8764": {
+    "name": "[蓝桥杯 2021 国 BC] 二进制问题",
+    "difficulty": 4
+  },
+  "P8766": {
+    "name": "[蓝桥杯 2021 国 AB] 异或三角",
+    "difficulty": 7
+  },
+  "P9002": {
+    "name": "[RC-07] 心跳",
+    "difficulty": 4
+  },
+  "P9006": {
+    "name": "[入门赛 #9] 神树大人挥动魔杖 (Hard Version)",
+    "difficulty": 3
+  },
+  "P9092": {
+    "name": "[PA 2020] Liczba Potyczkowa",
+    "difficulty": 5
+  },
+  "P9129": {
+    "name": "[USACO23FEB] Piling Papers G",
+    "difficulty": 7
+  },
+  "P9362": {
+    "name": "[ICPC 2022 Xi'an R] Find Maximum",
+    "difficulty": 4
+  },
+  "P9640": {
+    "name": "[SNCPC2019] Digit Mode",
+    "difficulty": 7
+  },
+  "P9718": {
+    "name": "[EC Final 2022] Best Carry Player 2",
+    "difficulty": 5
+  },
+  "P9821": {
+    "name": "[ICPC 2020 Shanghai R] Sum of Log",
+    "difficulty": 5
+  },
+  "P10697": {
+    "name": "[SNCPC2024] 消失的数字",
+    "difficulty": 2
+  },
+  "P10958": {
+    "name": "启示录",
+    "difficulty": 5
+  },
+  "P10959": {
+    "name": "月之谜",
+    "difficulty": 5
+  },
+  "P11338": {
+    "name": "[COI 2019] LJEPOTICA",
+    "difficulty": 6
+  },
+  "P11557": {
+    "name": "[ROIR 2016] 有趣数字 (Day 2)",
+    "difficulty": 4
+  },
+  "P11571": {
+    "name": "「chaynOI R1 T4」橙红色的鱼",
+    "difficulty": 5
+  },
+  "P11799": {
+    "name": "【MX-X9-T3】『GROI-R3』Powerless",
+    "difficulty": 6
+  },
+  "P12087": {
+    "name": "[RMI 2019] 好数 / Lucky Numbers",
+    "difficulty": 7
+  },
+  "P12284": {
+    "name": "[蓝桥杯 2024 国 Python A] 数字与留言",
+    "difficulty": 5
+  },
+  "P12607": {
+    "name": "三叉求和",
+    "difficulty": 7
+  },
+  "P12750": {
+    "name": "[POI 2017 R2] 数字之和 Sum of digits",
+    "difficulty": 6
+  },
+  "P12835": {
+    "name": "[蓝桥杯 2025 国 B] 蓝桥星数字",
+    "difficulty": 4
+  },
+  "P12884": {
+    "name": "[蓝桥杯 2025 国 C] 整齐的数",
+    "difficulty": 4
+  },
+  "P13085": {
+    "name": "[SCOI2009] windy 数（加强版）",
+    "difficulty": 5
+  },
+  "P13125": {
+    "name": "[GCJ 2019 Finals] Won't sum? Must now",
+    "difficulty": 8
+  },
+  "P13251": {
+    "name": "[GCJ 2014 #1B] New Lottery Game",
+    "difficulty": 5
+  },
+  "P13406": {
+    "name": "[GCJ 2010 #3] Different Sum",
+    "difficulty": 7
+  },
+  "P13650": {
+    "name": "[NOISG 2016] UnluckyFloors",
+    "difficulty": 5
+  },
+  "P14071": {
+    "name": "送礼",
+    "difficulty": 4
+  },
+  "P14074": {
+    "name": "[GESP202509 五级] 有趣的数字和",
+    "difficulty": 3
+  },
+  "P14084": {
+    "name": "「CZOI-R7」敲击",
+    "difficulty": 5
+  },
+  "P14094": {
+    "name": "[ICPC 2023 Seoul R] Special Numbers",
+    "difficulty": 5
+  },
+  "P14287": {
+    "name": "[ICPC 2025 WF] Score Values",
+    "difficulty": 7
+  },
+  "P14565": {
+    "name": "翻转",
+    "difficulty": 7
+  },
+  "P15132": {
+    "name": "[ROIR 2026] 位魔法",
+    "difficulty": 4
+  },
+  "P16140": {
+    "name": "圆圈函数（circle）",
+    "difficulty": 5
+  },
+  "P16258": {
+    "name": "[DSTOI Round 0] 万分之一的光",
+    "difficulty": 6
+  },
+  "P16641": {
+    "name": "[GKS 2018 #B] No Nine",
+    "difficulty": 4
+  },
+  "P16776": {
+    "name": "[GKS 2020 #H] Boring Numbers",
+    "difficulty": 4
+  },
+  "P16794": {
+    "name": "[蓝桥杯 2026 国 B] 生成派生码",
+    "difficulty": 3
+  },
+  "P1493": {
+    "name": "分梨子",
+    "difficulty": 5
+  },
+  "P1973": {
+    "name": "[NOI2011] NOI 嘉年华",
+    "difficulty": 7
+  },
+  "P2418": {
+    "name": "yyy loves OI IV",
+    "difficulty": 5
+  },
+  "P3541": {
+    "name": "[POI 2010] Monotonicity",
+    "difficulty": 5
+  },
+  "P3642": {
+    "name": "[APIO2016] 烟花表演",
+    "difficulty": 8
+  },
+  "P4280": {
+    "name": "[AHOI2008] 逆序对",
+    "difficulty": 5
+  },
+  "P4441": {
+    "name": "[COCI 2017/2018 #3] Retro",
+    "difficulty": 5
+  },
+  "P4699": {
+    "name": "[CEOI 2011] Teams",
+    "difficulty": 7
+  },
+  "P4845": {
+    "name": "LJJ 爱数树",
+    "difficulty": 8
+  },
+  "P5244": {
+    "name": "[USACO19FEB] Mowing Mischief P",
+    "difficulty": 8
+  },
+  "P5902": {
+    "name": "[IOI 2009] Salesman",
+    "difficulty": 5
+  },
+  "P5972": {
+    "name": "[PA 2019] Desant",
+    "difficulty": 8
+  },
+  "P6001": {
+    "name": "[CEOI 2016] popeala",
+    "difficulty": 7
+  },
+  "P6007": {
+    "name": "[USACO20JAN] Springboards G",
+    "difficulty": 5
+  },
+  "P6040": {
+    "name": "「ACOI2020」课后期末考试滑溜滑溜补习班",
+    "difficulty": 4
+  },
+  "P6525": {
+    "name": "「Wdoi-1」蓬莱玉枝",
+    "difficulty": 5
+  },
+  "P6564": {
+    "name": "[POI 2007] 堆积木KLO",
+    "difficulty": 5
+  },
+  "P6647": {
+    "name": "[CCC 2019 S4] Tourism",
+    "difficulty": 6
+  },
+  "P6689": {
+    "name": "序列",
+    "difficulty": 7
+  },
+  "P6773": {
+    "name": "[NOI2020] 命运",
+    "difficulty": 7
+  },
+  "P6891": {
+    "name": "[JOISC 2020] ビルの飾り付け 4",
+    "difficulty": 6
+  },
+  "P7057": {
+    "name": "[NWRRC 2015] Journey to the “The World’s Start”",
+    "difficulty": 4
+  },
+  "P7421": {
+    "name": "「PMOI-2」子序列",
+    "difficulty": 5
+  },
+  "P7444": {
+    "name": "「EZEC-7」猜排列",
+    "difficulty": 7
+  },
+  "P7576": {
+    "name": "「PMOI-3」期望乘积",
+    "difficulty": 7
+  },
+  "P7641": {
+    "name": "[BalticOI 2006] RLE COMPRESSION (Day 2)",
+    "difficulty": 5
+  },
+  "P7804": {
+    "name": "[JOI Open 2021] 决算报告 / Financial Report",
+    "difficulty": 5
+  },
+  "P7810": {
+    "name": "[JRKSJ R2] Upper",
+    "difficulty": 6
+  },
+  "P7846": {
+    "name": "「dWoi R2」Arcade hall / 街机厅",
+    "difficulty": 4
+  },
+  "P7985": {
+    "name": "[USACO21DEC] Paired Up P",
+    "difficulty": 7
+  },
+  "P8096": {
+    "name": "[USACO22JAN] Drought G",
+    "difficulty": 5
+  },
+  "P8108": {
+    "name": "[Cnoi2021] 绀珠传说",
+    "difficulty": 7
+  },
+  "P8145": {
+    "name": "[JRKSJ R4] kth",
+    "difficulty": 7
+  },
+  "P8194": {
+    "name": "[USACO22FEB] Phone Numbers P",
+    "difficulty": 8
+  },
+  "P8275": {
+    "name": "[USACO22OPEN] 262144 Revisited P",
+    "difficulty": 8
+  },
+  "P8277": {
+    "name": "[USACO22OPEN] Up Down Subsequence P",
+    "difficulty": 7
+  },
+  "P8476": {
+    "name": "「GLR-R3」惊蛰",
+    "difficulty": 7
+  },
+  "P8490": {
+    "name": "[IOI 2022] 鲶鱼塘",
+    "difficulty": 7
+  },
+  "P8863": {
+    "name": "「KDOI-03」构造数组",
+    "difficulty": 6
+  },
+  "P8983": {
+    "name": "「DROI」Round 1 失控",
+    "difficulty": 7
+  },
+  "P9040": {
+    "name": "[PA 2021] Desant 2",
+    "difficulty": 8
+  },
+  "P9047": {
+    "name": "[PA 2021] Poborcy podatkowi",
+    "difficulty": 8
+  },
+  "P9049": {
+    "name": "[PA 2021] Mopadulo",
+    "difficulty": 4
+  },
+  "P9400": {
+    "name": "「DBOI」Round 1 三班不一般",
+    "difficulty": 6
+  },
+  "P9415": {
+    "name": "「NnOI R1-T4」下楼",
+    "difficulty": 5
+  },
+  "P9480": {
+    "name": "[NOI2023] 深搜",
+    "difficulty": 8
+  },
+  "P9509": {
+    "name": "『STA - R3』Aulvwc",
+    "difficulty": 4
+  },
+  "P9594": {
+    "name": "「Daily OI Round 1」Memory",
+    "difficulty": 6
+  },
+  "P9662": {
+    "name": "[ICPC 2021 Macao R] Cyclic Buffer",
+    "difficulty": 6
+  },
+  "P9769": {
+    "name": "[HUSTFC 2023] 简单的加法乘法计算题",
+    "difficulty": 3
+  },
+  "P9848": {
+    "name": "[ICPC 2021 Nanjing R] Cloud Retainer's Game",
+    "difficulty": 5
+  },
+  "P9871": {
+    "name": "[NOIP2023] 天天爱打卡",
+    "difficulty": 6
+  },
+  "P9985": {
+    "name": "[USACO23DEC] Train Scheduling P",
+    "difficulty": 7
+  },
+  "P10013": {
+    "name": "[集训队互测 2023] Tree Topological Order Counting",
+    "difficulty": 7
+  },
+  "P10036": {
+    "name": "「FAOI-R2」A trip to Macao",
+    "difficulty": 6
+  },
+  "P10099": {
+    "name": "[ROIR 2023] 美丽序列 (Day 2)",
+    "difficulty": 5
+  },
+  "P10119": {
+    "name": "『STA - R4』踱步",
+    "difficulty": 5
+  },
+  "P10138": {
+    "name": "[USACO24JAN] Cowmpetency G",
+    "difficulty": 6
+  },
+  "P10786": {
+    "name": "[NOI2024] 百万富翁",
+    "difficulty": 7
+  },
+  "P10044": {
+    "name": "[CCPC 2023 北京市赛] 最小环",
+    "difficulty": 7
+  },
+  "P2868": {
+    "name": "[USACO07DEC] Sightseeing Cows G",
+    "difficulty": 5
+  },
+  "P3288": {
+    "name": "[SCOI2014] 方伯伯运椰子",
+    "difficulty": 7
+  },
+  "P4258": {
+    "name": "[WC2016] 挑战NPC",
+    "difficulty": 7
+  },
+  "P15242": {
+    "name": "[NHSPC 2025] 神圣的连线仪式",
+    "difficulty": 8
+  },
+  "P18398": {
+    "name": "Luogu Academic",
+    "difficulty": 8
+  },
+  "P1701": {
+    "name": "[USACO19OPEN] Cow Evolution B",
+    "difficulty": 3
+  },
+  "B2169": {
+    "name": "树的深度优先遍历序列",
+    "difficulty": 2
+  },
+  "B2170": {
+    "name": "树上结点深度",
+    "difficulty": 2
+  },
+  "B2171": {
+    "name": "结点子树大小",
+    "difficulty": 2
+  },
+  "B2172": {
+    "name": "树的广度优先遍历序列",
+    "difficulty": 2
+  },
+  "B3642": {
+    "name": "二叉树的遍历",
+    "difficulty": 2
+  },
+  "B4173": {
+    "name": "[BCSP-X 2024 6 月小学高年级组] 先序遍历",
+    "difficulty": 4
+  },
+  "B4562": {
+    "name": "[合肥市小学组 2024 T4] 量子网络",
+    "difficulty": 2
+  },
+  "P4974": {
+    "name": "毒瘤之神秘通道",
+    "difficulty": 4
+  },
+  "P5588": {
+    "name": "小猪佩奇爬树",
+    "difficulty": 5
+  },
+  "P5908": {
+    "name": "猫猫和企鹅",
+    "difficulty": 2
+  },
+  "P8997": {
+    "name": "[CEOI 2022] Homework",
+    "difficulty": 5
+  },
+  "P9304": {
+    "name": "「DTOI-5」3-1",
+    "difficulty": 3
+  },
+  "P9648": {
+    "name": "[SNCPC2019] Unrooted Trie",
+    "difficulty": 4
+  },
+  "P9872": {
+    "name": "[EC Final 2021] DFS Order",
+    "difficulty": 2
+  },
+  "P10418": {
+    "name": "[蓝桥杯 2023 国 A] 相连的边",
+    "difficulty": 3
+  },
+  "P10723": {
+    "name": "[GESP202406 七级] 黑白翻转",
+    "difficulty": 4
+  },
+  "P11206": {
+    "name": "「Cfz Round 9」Dove",
+    "difficulty": 4
+  },
+  "P11249": {
+    "name": "[GESP202409 七级] 小杨寻宝",
+    "difficulty": 3
+  },
+  "P11306": {
+    "name": "[COTS 2016] 搜索树 Jelka",
+    "difficulty": 7
+  },
+  "P11315": {
+    "name": "[RMI 2021] 速通 / Speedrun",
+    "difficulty": 7
+  },
+  "P11378": {
+    "name": "[GESP202412 七级] 燃烧",
+    "difficulty": 3
+  },
+  "P11379": {
+    "name": "[GESP202412 八级] 树上移动",
+    "difficulty": 3
+  },
+  "P11624": {
+    "name": "[迷宫寻路 Round 3] 挂掉的模板",
+    "difficulty": 3
+  },
+  "P11627": {
+    "name": "[迷宫寻路 Round 3] 游戏",
+    "difficulty": 7
+  },
+  "P11840": {
+    "name": "[USACO25FEB] Vocabulary Quiz S",
+    "difficulty": 4
+  },
+  "P11855": {
+    "name": "[CSP-J 2022 山东] 部署",
+    "difficulty": 3
+  },
+  "P11962": {
+    "name": "[GESP202503 六级] 树上漫步",
+    "difficulty": 2
+  },
+  "P12126": {
+    "name": "[蓝桥杯 2024 省 B 第二场] 狡兔 k 窟",
+    "difficulty": 3
+  },
+  "P12255": {
+    "name": "[蓝桥杯 2024 国 Java B] 园丁",
+    "difficulty": 4
+  },
+  "P12317": {
+    "name": "[蓝桥杯 2024 国 C] 树的结点值",
+    "difficulty": 3
+  },
+  "P12343": {
+    "name": "[蓝桥杯 2025 省 AB/Python B 第二场] 树上寻宝",
+    "difficulty": 2
+  },
+  "P12659": {
+    "name": "[KOI 2023 Round 1] 加油站",
+    "difficulty": 3
+  },
+  "P12873": {
+    "name": "[蓝桥杯 2025 国 Python A] 哨兵",
+    "difficulty": 2
+  },
+  "P12874": {
+    "name": "[蓝桥杯 2025 国 Python A] 巡逻",
+    "difficulty": 3
+  },
+  "P12906": {
+    "name": "[NERC 2020] Guide",
+    "difficulty": 3
+  },
+  "P13228": {
+    "name": "[GCJ 2015 #3] Fairland",
+    "difficulty": 4
+  },
+  "P13279": {
+    "name": "「CZOI-R4」生长的树",
+    "difficulty": 5
+  },
+  "P13503": {
+    "name": "[OOI 2024] Evidence Board",
+    "difficulty": 5
+  },
+  "P13763": {
+    "name": "[CERC 2021] Airline",
+    "difficulty": 5
+  },
+  "P13804": {
+    "name": "[SWERC 2023] In-order",
+    "difficulty": 8
+  },
+  "P14076": {
+    "name": "[GESP202509 六级] 货物运输",
+    "difficulty": 2
+  },
+  "P14998": {
+    "name": "[Nordic OI 2019] Distance Code（通信题不支持评测）",
+    "difficulty": 4
+  },
+  "P15108": {
+    "name": "白井黑子",
+    "difficulty": 8
+  },
+  "P15446": {
+    "name": "「IXOI R1」BA BA 博弈",
+    "difficulty": 6
+  },
+  "P15801": {
+    "name": "[GESP202603 六级] 完全二叉树",
+    "difficulty": 3
+  },
+  "P16338": {
+    "name": "「ALFR Round 10」纸牌",
+    "difficulty": 3
+  },
+  "P17013": {
+    "name": "[GESP202606 六级] 满二叉树",
+    "difficulty": 2
+  },
+  "P17108": {
+    "name": "[入门赛 #49] GPA 计算？",
+    "difficulty": 3
+  },
+  "P17130": {
+    "name": "[ICPC 2025 Shanghai R] Yet another mailbox problem",
+    "difficulty": 5
+  },
+  "P17271": {
+    "name": "[eJOI 2026] Reconstruct",
+    "difficulty": 5
+  },
+  "P17276": {
+    "name": "『__OI R1』Rotating Mole",
+    "difficulty": 3
+  },
+  "P17458": {
+    "name": "[GESP202609 六级] 分树规划",
+    "difficulty": 2
+  },
+  "P17511": {
+    "name": "[入门赛 #52] 月饼调配",
+    "difficulty": 3
+  },
+  "P6915": {
+    "name": "[ICPC 2015 WF] Weather Report",
+    "difficulty": 7
+  },
+  "P7124": {
+    "name": "[Ynoi2008] stcm",
+    "difficulty": 7
+  },
+  "P9969": {
+    "name": "[THUPC 2024 初赛] 分治乘法",
+    "difficulty": 7
+  },
+  "P2713": {
+    "name": "罗马游戏",
+    "difficulty": 5
+  },
+  "P4359": {
+    "name": "[CQOI2016] 伪光滑数",
+    "difficulty": 7
+  },
+  "P4971": {
+    "name": "断罪者",
+    "difficulty": 6
+  },
+  "P8393": {
+    "name": "[BalticOI 2022] Stranded Far From Home (Day2)",
+    "difficulty": 7
+  },
+  "P10641": {
+    "name": "BZOJ3252 攻略",
+    "difficulty": 5
+  },
+  "P11820": {
+    "name": "[PA 2015] 健身房 / Siłownia",
+    "difficulty": 7
+  },
+  "P14964": {
+    "name": " [LBA-OI R2 C] 可比豆出道计划",
+    "difficulty": 8
+  },
+  "P18207": {
+    "name": "[ICPC 2026 Yokohama R] Wiping Out Monsters",
+    "difficulty": 8
+  },
+  "P1069": {
+    "name": "[NOIP 2009 普及组] 细胞分裂",
+    "difficulty": 4
+  },
+  "P1304": {
+    "name": "哥德巴赫猜想",
+    "difficulty": 1
+  },
+  "P1579": {
+    "name": "哥德巴赫猜想（升级版）",
+    "difficulty": 2
+  },
+  "P1871": {
+    "name": "对撞机",
+    "difficulty": 3
+  },
+  "B2085": {
+    "name": "第 n 小的质数",
+    "difficulty": 1
+  },
+  "B2137": {
+    "name": "判决素数个数",
+    "difficulty": 1
+  },
+  "P2291": {
+    "name": "[PA 2011] Prime prime power 质数的质数次方",
+    "difficulty": 5
+  },
+  "P2359": {
+    "name": "三素数数",
+    "difficulty": 4
+  },
+  "P2441": {
+    "name": "角色属性树",
+    "difficulty": 4
+  },
+  "P2563": {
+    "name": "[AHOI2001] 质数和分解",
+    "difficulty": 2
+  },
+  "P2926": {
+    "name": "[USACO08DEC] Patting Heads S",
+    "difficulty": 3
+  },
+  "P3200": {
+    "name": "[HNOI2009] 有趣的数列",
+    "difficulty": 5
+  },
+  "P3499": {
+    "name": "[POI 2010] NAJ-Divine Divisor",
+    "difficulty": 7
+  },
+  "P3653": {
+    "name": "小清新数学题",
+    "difficulty": 7
+  },
+  "B3738": {
+    "name": "[信息与未来 2018] 素数方阵",
+    "difficulty": 2
+  },
+  "B3750": {
+    "name": "[信息与未来 2019] 幸运素数",
+    "difficulty": 2
+  },
+  "P3792": {
+    "name": "由乃与大母神原型和偶像崇拜",
+    "difficulty": 6
+  },
+  "P3912": {
+    "name": "素数个数",
+    "difficulty": 2
+  },
+  "P3927": {
+    "name": "SAC E#1 - 一道中档题 Factorial",
+    "difficulty": 4
+  },
+  "B3939": {
+    "name": "[GESP样题 四级] 绝对素数",
+    "difficulty": 2
+  },
+  "B3969": {
+    "name": "[GESP202403 五级] B-smooth 数",
+    "difficulty": 2
+  },
+  "P4000": {
+    "name": "斐波那契数列",
+    "difficulty": 7
+  },
+  "B4130": {
+    "name": "[信息与未来 2014] 连续非素数子序列的最大长度",
+    "difficulty": 2
+  },
+  "P4161": {
+    "name": "[SCOI2009] 游戏",
+    "difficulty": 5
+  },
+  "B4170": {
+    "name": "[BCSP-X 2024 6 月小学高年级组] 最小质因子",
+    "difficulty": 2
+  },
+  "B4224": {
+    "name": "[常州市赛 2024] 最小值",
+    "difficulty": 2
+  },
+  "P4256": {
+    "name": "公主の#19准备月考",
+    "difficulty": 7
+  },
+  "B4266": {
+    "name": "[朝阳区小学组 2019] factorization",
+    "difficulty": 2
+  },
+  "P4397": {
+    "name": "[JLOI2014] 聪明的燕姿",
+    "difficulty": 5
+  },
+  "P4446": {
+    "name": "[AHOI2018初中组] 根式化简",
+    "difficulty": 4
+  },
+  "B4463": {
+    "name": "[海淀区入门组 2025] 素数和回文数",
+    "difficulty": 3
+  },
+  "B4587": {
+    "name": "[CSP-X 2026 河南] 质数数组 / prime",
+    "difficulty": 2
+  },
+  "P4607": {
+    "name": "[SDOI2018] 反回文串",
+    "difficulty": 8
+  },
+  "P4626": {
+    "name": "一道水题 II",
+    "difficulty": 3
+  },
+  "P4714": {
+    "name": "「数学」约数个数和",
+    "difficulty": 7
+  },
+  "P4741": {
+    "name": "[Wind Festival] Finding RhFe",
+    "difficulty": 5
+  },
+  "P4752": {
+    "name": "Divided Prime",
+    "difficulty": 4
+  },
+  "P4780": {
+    "name": "Phi 的反函数",
+    "difficulty": 5
+  },
+  "P4993": {
+    "name": "评分系统",
+    "difficulty": 7
+  },
+  "P5037": {
+    "name": "抓捕",
+    "difficulty": 7
+  },
+  "P5438": {
+    "name": "【XR-2】记忆",
+    "difficulty": 8
+  },
+  "P5440": {
+    "name": "【XR-2】奇迹",
+    "difficulty": 3
+  },
+  "P5493": {
+    "name": "质数前缀统计",
+    "difficulty": 7
+  },
+  "P5535": {
+    "name": "【XR-3】小道消息",
+    "difficulty": 3
+  },
+  "P1372": {
+    "name": "又是毕业季I",
+    "difficulty": 2
+  },
+  "P1414": {
+    "name": "又是毕业季II",
+    "difficulty": 4
+  },
+  "P2086": {
+    "name": "[NOI2012] 魔幻棋盘",
+    "difficulty": 7
+  },
+  "P2508": {
+    "name": "[HAOI2008] 圆上的整点",
+    "difficulty": 6
+  },
+  "P3213": {
+    "name": "[HNOI2011] 勾股定理",
+    "difficulty": 7
+  },
+  "B3634": {
+    "name": "最大公约数和最小公倍数",
+    "difficulty": 2
+  },
+  "B3736": {
+    "name": "[信息与未来 2018] 最大公约数",
+    "difficulty": 1
+  },
+  "P4057": {
+    "name": "[Code+#1] 晨跑",
+    "difficulty": 2
+  },
+  "P4411": {
+    "name": "[BJWC2010] 取数游戏",
+    "difficulty": 5
+  },
+  "P4773": {
+    "name": "红鲤鱼与绿鲤鱼",
+    "difficulty": 5
+  },
+  "P5436": {
+    "name": "【XR-2】缘分",
+    "difficulty": 2
+  },
+  "P6217": {
+    "name": "简单数论题",
+    "difficulty": 5
+  },
+  "P6523": {
+    "name": "「Wdoi-1」加密通信",
+    "difficulty": 4
+  },
+  "P6659": {
+    "name": "[POI 2019/2020 R1] Najmniejsza wspólna wielokrotność / 最小公倍数",
+    "difficulty": 4
+  },
+  "P7091": {
+    "name": "数上的树",
+    "difficulty": 5
+  },
+  "P7835": {
+    "name": "「Wdoi-3」夜雀 dreaming",
+    "difficulty": 2
+  },
+  "P7890": {
+    "name": "「MCOI-06」Lost Desire",
+    "difficulty": 8
+  },
+  "P8058": {
+    "name": "[BalkanOI 2003] Farey 序列",
+    "difficulty": 7
+  },
+  "P8255": {
+    "name": "[NOI Online 2022 入门组] 数学游戏",
+    "difficulty": 5
+  },
+  "P8380": {
+    "name": "Two Hypercubes",
+    "difficulty": 7
+  },
+  "P8421": {
+    "name": "[THUPC 2022 决赛] rsraogps",
+    "difficulty": 8
+  },
+  "P8469": {
+    "name": "[Aya Round 1 D] 文文的数学游戏",
+    "difficulty": 2
+  },
+  "P8926": {
+    "name": "「GMOI R1-T3」Number Pair",
+    "difficulty": 4
+  },
+  "P9484": {
+    "name": "「LAOI-1」GCD",
+    "difficulty": 2
+  },
+  "P9759": {
+    "name": "[COCI 2022/2023 #3] Bomboni",
+    "difficulty": 4
+  },
+  "P9849": {
+    "name": "[ICPC 2021 Nanjing R] Xingqiu's Joke",
+    "difficulty": 5
+  },
+  "P10031": {
+    "name": "「Cfz Round 3」Xor with Gcd",
+    "difficulty": 3
+  },
+  "P10183": {
+    "name": "[YDOI R1] Running",
+    "difficulty": 2
+  },
+  "P10269": {
+    "name": "实力派",
+    "difficulty": 7
+  },
+  "P10321": {
+    "name": "奉献（Dedication）",
+    "difficulty": 5
+  },
+  "P10426": {
+    "name": "[蓝桥杯 2024 省 B] 宝石组合",
+    "difficulty": 3
+  },
+  "P10443": {
+    "name": "「MYOI-R3」消消乐",
+    "difficulty": 3
+  },
+  "P10463": {
+    "name": "Interval GCD",
+    "difficulty": 5
+  },
+  "P10916": {
+    "name": "椰子",
+    "difficulty": 3
+  },
+  "P11373": {
+    "name": "「CZOI-R2」天平",
+    "difficulty": 6
+  },
+  "P11626": {
+    "name": "[迷宫寻路 Round 3] 七连击",
+    "difficulty": 5
+  },
+  "P11753": {
+    "name": "[COCI 2024/2025 #5] 塔楼 / Tornjevi",
+    "difficulty": 4
+  },
+  "P11818": {
+    "name": "[PA 2019 Final] 一安在？ / Gdzie jest jedynka? 2",
+    "difficulty": 5
+  },
+  "P11846": {
+    "name": "[USACO25FEB] Transforming Pairs P",
+    "difficulty": 8
+  },
+  "P12048": {
+    "name": "[USTCPC 2025] 多边形转动",
+    "difficulty": 3
+  },
+  "P12408": {
+    "name": "始终",
+    "difficulty": 2
+  },
+  "P12579": {
+    "name": "[UOI 2021] 哥萨克与 GCD",
+    "difficulty": 6
+  },
+  "P13635": {
+    "name": "[NWRRC 2021] Halfway There",
+    "difficulty": 3
+  },
+  "P14035": {
+    "name": "[PAIO 2025] GCD",
+    "difficulty": 6
+  },
+  "P14079": {
+    "name": "[GESP202509 八级] 最短距离",
+    "difficulty": 3
+  },
+  "P14138": {
+    "name": "「SFMOI Round II」Strange Reflex Game",
+    "difficulty": 3
+  },
+  "P14173": {
+    "name": "【MX-X23-T3】猜拳游戏",
+    "difficulty": 3
+  },
+  "P14628": {
+    "name": "[2018 KAIST RUN Fall] Fractions",
+    "difficulty": 3
+  },
+  "P14781": {
+    "name": "[COCI 2025/2026 #3] 尺子 / Ravnalo",
+    "difficulty": 3
+  },
+  "P15013": {
+    "name": "FUN!!",
+    "difficulty": 6
+  },
+  "P15032": {
+    "name": "[UOI 2021 II Stage] 棋子",
+    "difficulty": 2
+  },
+  "P1292": {
+    "name": "倒酒",
+    "difficulty": 4
+  },
+  "P2421": {
+    "name": "[NOI2002] 荒岛野人",
+    "difficulty": 5
+  },
+  "P3409": {
+    "name": "值日班长值周班长",
+    "difficulty": 5
+  },
+  "P4444": {
+    "name": "[COCI 2017/2018 #3] Sažetak",
+    "difficulty": 7
+  },
+  "P6299": {
+    "name": "差别",
+    "difficulty": 7
+  },
+  "P9788": {
+    "name": "[ROIR 2020] 区域规划 (Day2)",
+    "difficulty": 3
+  },
+  "P10660": {
+    "name": "BZOJ2759 一个动态树好题",
+    "difficulty": 7
+  },
+  "P10760": {
+    "name": "[BalticOI 2024] Portal",
+    "difficulty": 7
+  },
+  "P12952": {
+    "name": "[GCJ Farewell Round #2] Intruder Outsmarting",
+    "difficulty": 4
+  },
+  "P13403": {
+    "name": "[GCJ 2010 #3] De-RNG-ed",
+    "difficulty": 4
+  },
+  "B3754": {
+    "name": "[信息与未来 2019] 鸡兔同笼",
+    "difficulty": 2
+  },
+  "P4956": {
+    "name": "[COCI 2017/2018 #6] Davor",
+    "difficulty": 1
+  },
+  "P7779": {
+    "name": "『JROI-2 / Stoi2039』等你下课",
+    "difficulty": 7
+  },
+  "P11144": {
+    "name": "「SFMOI Round I」Strange Madoka Game",
+    "difficulty": 3
+  },
+  "P14551": {
+    "name": "【模板】Pell 方程",
+    "difficulty": 8
+  },
+  "P14978": {
+    "name": "[USACO26JAN1] Mooclear Reactor S",
+    "difficulty": 5
+  },
+  "P17070": {
+    "name": "[ICPC 2017 Shenyang R] Heron and His Triangle",
+    "difficulty": 6
+  },
+  "P14310": {
+    "name": "【MX-S8-T3】图排列",
+    "difficulty": 7
+  },
+  "P16784": {
+    "name": "[蓝桥杯 2026 国 A] 圆形灯环",
+    "difficulty": 5
+  },
+  "P17399": {
+    "name": "[ICPC 2018 Shenyang R] Rainbow Graph",
+    "difficulty": 8
+  },
+  "P17824": {
+    "name": "[COCI 2026/2027 #1] 有轨电车 / Tramvaj",
+    "difficulty": 8
+  },
+  "P1386": {
+    "name": "座位安排",
+    "difficulty": 5
+  },
+  "B2164": {
+    "name": "组合数问题",
+    "difficulty": 2
+  },
+  "P2181": {
+    "name": "对角线",
+    "difficulty": 3
+  },
+  "P2182": {
+    "name": "翻硬币",
+    "difficulty": 5
+  },
+  "P2476": {
+    "name": "[SCOI2008] 着色方案",
+    "difficulty": 3
+  },
+  "P2523": {
+    "name": "[HAOI2011] Problem c",
+    "difficulty": 5
+  },
+  "P2612": {
+    "name": "[ZJOI2012] 波浪",
+    "difficulty": 7
+  },
+  "P2791": {
+    "name": "幼儿园篮球题",
+    "difficulty": 8
+  },
+  "P3255": {
+    "name": "[JLOI2013] 地形生成",
+    "difficulty": 7
+  },
+  "P3330": {
+    "name": "[ZJOI2011] 看电影",
+    "difficulty": 7
+  },
+  "P3336": {
+    "name": "[ZJOI2013] 话旧",
+    "difficulty": 8
+  },
+  "P3414": {
+    "name": "SAC#1 - 组合数",
+    "difficulty": 2
+  },
+  "P3734": {
+    "name": "[HAOI2017] 方案数",
+    "difficulty": 7
+  },
+  "P3757": {
+    "name": "[CQOI2017] 老C的键盘",
+    "difficulty": 7
+  },
+  "P3862": {
+    "name": "数圈",
+    "difficulty": 5
+  },
+  "P3937": {
+    "name": "Changing",
+    "difficulty": 5
+  },
+  "P4104": {
+    "name": "[HEOI2014] 平衡",
+    "difficulty": 7
+  },
+  "P4222": {
+    "name": "[CQOI2012] 编号",
+    "difficulty": 5
+  },
+  "P4351": {
+    "name": "[CERC2015] Frightful Formula",
+    "difficulty": 7
+  },
+  "P4448": {
+    "name": "[AHOI2018初中组] 球球的排列",
+    "difficulty": 6
+  },
+  "B4460": {
+    "name": "[合肥市小学组 2025 T4] 器材分组",
+    "difficulty": 3
+  },
+  "P4609": {
+    "name": "[FJOI2016] 建筑师",
+    "difficulty": 7
+  },
+  "P4920": {
+    "name": "[WC2015] 未来程序",
+    "difficulty": 8
+  },
+  "P4921": {
+    "name": "[MtOI2018] 情侣？给我烧了！",
+    "difficulty": 5
+  },
+  "P5014": {
+    "name": "水の三角(修改版)",
+    "difficulty": 7
+  },
+  "P5127": {
+    "name": "子异和",
+    "difficulty": 6
+  },
+  "P5388": {
+    "name": "[Cnoi2019] 最终幻想",
+    "difficulty": 8
+  },
+  "P5390": {
+    "name": "[Cnoi2019] 数学作业",
+    "difficulty": 4
+  },
+  "P5441": {
+    "name": "【XR-2】伤痕",
+    "difficulty": 7
+  },
+  "P5481": {
+    "name": "[BJOI2015] 糖果",
+    "difficulty": 7
+  },
+  "P5505": {
+    "name": "[JSOI2011] 分特产",
+    "difficulty": 5
+  },
+  "P5547": {
+    "name": "[BJ United Round #3] 三色树",
+    "difficulty": 7
+  },
+  "P5684": {
+    "name": "[CSP-J 2019 江西] 非回文串",
+    "difficulty": 4
+  },
+  "P5689": {
+    "name": "[CSP-S 2019 江西] 多叉堆",
+    "difficulty": 4
+  },
+  "P1375": {
+    "name": "小猫",
+    "difficulty": 3
+  },
+  "P1754": {
+    "name": "球迷购票问题",
+    "difficulty": 3
+  },
+  "P1976": {
+    "name": "鸡蛋饼",
+    "difficulty": 3
+  },
+  "P2532": {
+    "name": "[AHOI2012] 树屋阶梯",
+    "difficulty": 4
+  },
+  "P4769": {
+    "name": "[NOI2018] 冒泡排序",
+    "difficulty": 8
+  },
+  "P8958": {
+    "name": "「CGOI-3」残暴圣所",
+    "difficulty": 7
+  },
+  "P10413": {
+    "name": "[蓝桥杯 2023 国 A] 圆上的连线",
+    "difficulty": 3
+  },
+  "P10896": {
+    "name": "移言丁真：Unavoided linyue",
+    "difficulty": 8
+  },
+  "P11539": {
+    "name": "[Code+#5] 方案计数",
+    "difficulty": 7
+  },
+  "P14973": {
+    "name": "『GTOI - 2D』木棍",
+    "difficulty": 6
+  },
+  "P15230": {
+    "name": "【LCOI R1 T2】Tree's Transform",
+    "difficulty": 5
+  },
+  "P16244": {
+    "name": "【MX-X27-T5】重叠",
+    "difficulty": 8
+  },
+  "P17861": {
+    "name": "「GLR-R5」寒露 / algor",
+    "difficulty": 8
+  },
+  "P17885": {
+    "name": "「IXOI R4」欸，云朵！？ （加强版）",
+    "difficulty": 8
+  },
+  "P12037": {
+    "name": "[USTCPC 2025] 数学分析",
+    "difficulty": 4
+  },
+  "P1427": {
+    "name": "小鱼的数字游戏",
+    "difficulty": 1
+  },
+  "P2017": {
+    "name": "[USACO09DEC] Dizzy Cows G",
+    "difficulty": 4
+  },
+  "B2165": {
+    "name": "括号匹配",
+    "difficulty": 2
+  },
+  "P2186": {
+    "name": "小 Z 的栈函数",
+    "difficulty": 3
+  },
+  "P2214": {
+    "name": "[USACO14MAR] Mooo Moo S",
+    "difficulty": 3
+  },
+  "P2229": {
+    "name": "[HNOI2002] 沙漠寻宝",
+    "difficulty": 7
+  },
+  "P2395": {
+    "name": "BBCode 转换 Markdown",
+    "difficulty": 4
+  },
+  "P2558": {
+    "name": "[AHOI2002] 网络传输",
+    "difficulty": 4
+  },
+  "P3015": {
+    "name": "[USACO11FEB] Best Parenthesis S",
+    "difficulty": 3
+  },
+  "P3056": {
+    "name": "[USACO12NOV] Clumsy Cows S",
+    "difficulty": 2
+  },
+  "P3460": {
+    "name": "[POI 2007] TET-Tetris Attack",
+    "difficulty": 5
+  },
+  "P3551": {
+    "name": "[POI 2013] USU-Take-out",
+    "difficulty": 4
+  },
+  "P3610": {
+    "name": "[USACO17JAN] Cow Navigation G",
+    "difficulty": 3
+  },
+  "B3614": {
+    "name": "【模板】栈",
+    "difficulty": 2
+  },
+  "P3668": {
+    "name": "[USACO17OPEN] Modern Art 2 G",
+    "difficulty": 4
+  },
+  "P3724": {
+    "name": "[AHOI2017/HNOI2017] 大佬",
+    "difficulty": 8
+  },
+  "B3758": {
+    "name": "[信息与未来 2021] 括号序列",
+    "difficulty": 2
+  },
+  "P3942": {
+    "name": "将军令",
+    "difficulty": 5
+  },
+  "P4425": {
+    "name": "[HNOI/AHOI2018] 转盘",
+    "difficulty": 8
+  },
+  "B4459": {
+    "name": "[合肥市小学组 2025 T3] 括号匹配",
+    "difficulty": 3
+  },
+  "P4908": {
+    "name": "小奔上课",
+    "difficulty": 7
+  },
+  "P4911": {
+    "name": "河童重工的计算机",
+    "difficulty": 7
+  },
+  "P4964": {
+    "name": "绫小路的特别考试",
+    "difficulty": 7
+  },
+  "P5240": {
+    "name": "Derivation",
+    "difficulty": 7
+  },
+  "P5587": {
+    "name": "打字练习",
+    "difficulty": 3
+  },
+  "P6099": {
+    "name": "[USACO19FEB] Dishwashing G",
+    "difficulty": 4
+  },
+  "P7326": {
+    "name": "「MCOI-07」Dream and Evaluation",
+    "difficulty": 5
+  },
+  "P3744": {
+    "name": "李彬的几何",
+    "difficulty": 5
+  },
+  "P4418": {
+    "name": "[COCI 2006/2007 #2] STRAZA",
+    "difficulty": 5
+  },
+  "P5428": {
+    "name": "[USACO19OPEN] Cow Steeplechase II S",
+    "difficulty": 5
+  },
+  "P6818": {
+    "name": "[PA 2013] Działka",
+    "difficulty": 8
+  },
+  "P7039": {
+    "name": "[NWRRC 2016] Integral Polygons",
+    "difficulty": 7
+  },
+  "P9658": {
+    "name": "[ICPC 2021 Macao R] Laser Trap",
+    "difficulty": 5
+  },
+  "P10859": {
+    "name": "[HBCPC2024] Nana Likes Polygons",
+    "difficulty": 3
+  },
+  "P15535": {
+    "name": "[CEOI 2005] Electric Fence",
+    "difficulty": 7
+  },
+  "P16931": {
+    "name": "星界碑针",
+    "difficulty": 8
+  },
+  "P18226": {
+    "name": "[JAG 2018 Summer Camp] Magic Triangles",
+    "difficulty": 7
+  },
+  "P18371": {
+    "name": "[WHFPC 2026] 展厅改建",
+    "difficulty": 5
+  },
+  "P1527": {
+    "name": "[国家集训队] 矩阵乘法",
+    "difficulty": 7
+  },
+  "P5473": {
+    "name": "[NOI2019] I 君的探险",
+    "difficulty": 8
+  },
+  "P6684": {
+    "name": "[BalticOI 2020] 小丑 (Day1)",
+    "difficulty": 7
+  },
+  "P7274": {
+    "name": "草地",
+    "difficulty": 8
+  },
+  "P8182": {
+    "name": "「EZEC-11」雪的魔法",
+    "difficulty": 8
+  },
+  "P8231": {
+    "name": "[AGM 2022 资格赛] 农场",
+    "difficulty": 7
+  },
+  "P8543": {
+    "name": "「Wdoi-2」纯粹的复仇女神",
+    "difficulty": 7
+  },
+  "P8955": {
+    "name": "「VUSC」Card Tricks",
+    "difficulty": 5
+  },
+  "P9175": {
+    "name": "[COCI 2022/2023 #4] Mreža",
+    "difficulty": 7
+  },
+  "P11295": {
+    "name": "[NOISG 2022 Qualification] Dragonfly",
+    "difficulty": 7
+  },
+  "P11355": {
+    "name": "[eJOI 2023] Teleporters",
+    "difficulty": 7
+  },
+  "P11428": {
+    "name": "[清华集训 2024] 前往何方",
+    "difficulty": 8
+  },
+  "P11570": {
+    "name": "「chaynOI R1 T3」镍铬合金机器人",
+    "difficulty": 5
+  },
+  "P14231": {
+    "name": "复读机 / repeat",
+    "difficulty": 8
+  },
+  "P15005": {
+    "name": "[UOI 2019 II Stage] 幸福值",
+    "difficulty": 7
+  },
+  "P15761": {
+    "name": "[JAG 2025 Summer Camp #1] Colored Tree and Path",
+    "difficulty": 7
+  },
+  "P7386": {
+    "name": "「EZEC-6」0-1 Trie",
+    "difficulty": 7
+  },
+  "P7488": {
+    "name": "「Stoi2031」黑色毛衣",
+    "difficulty": 7
+  },
+  "P10380": {
+    "name": "「ALFR Round 1」D 小山的元力",
+    "difficulty": 5
+  },
+  "P11613": {
+    "name": "[PA 2016] 覆盖 / Pokrycia",
+    "difficulty": 8
+  },
+  "P13473": {
+    "name": "[GCJ 2008 #3] Endless Knight",
+    "difficulty": 5
+  },
+  "P13688": {
+    "name": "【MX-X16-T6】「DLESS-3」XOR and Powerless Suffix Mode",
+    "difficulty": 7
+  },
+  "P14654": {
+    "name": "夤生月",
+    "difficulty": 6
+  },
+  "P16781": {
+    "name": "⌈Xzy OI R1 T3⌋ 穿穿表",
+    "difficulty": 5
+  },
+  "P17111": {
+    "name": "「FAOI-R13」addimnorsux II",
+    "difficulty": 8
+  },
+  "P17189": {
+    "name": "[ICPC 2017 Hong Kong R] Count the Even Integers",
+    "difficulty": 5
+  },
+  "P17478": {
+    "name": "乒乓训练",
+    "difficulty": 7
+  },
+  "P17487": {
+    "name": "狱符「狱炎灯笼迷宫」",
+    "difficulty": 7
+  },
+  "P17904": {
+    "name": "白沙的水族馆（normal version）",
+    "difficulty": 6
+  },
+  "P17905": {
+    "name": "白沙的水族馆（multi version）",
+    "difficulty": 7
+  },
+  "P5264": {
+    "name": "多项式三角函数",
+    "difficulty": 7
+  },
+  "P5265": {
+    "name": "多项式反三角函数",
+    "difficulty": 7
+  },
+  "P5808": {
+    "name": "【模板】常系数非齐次线性递推",
+    "difficulty": 8
+  },
+  "P5885": {
+    "name": "[CTSC2014] 随机数",
+    "difficulty": 8
+  },
+  "P6043": {
+    "name": "「ACOI2020」修学旅行",
+    "difficulty": 8
+  },
+  "P6300": {
+    "name": "悔改",
+    "difficulty": 7
+  },
+  "P6694": {
+    "name": "强迫症",
+    "difficulty": 7
+  },
+  "P7102": {
+    "name": "[W1] 算",
+    "difficulty": 8
+  },
+  "P7122": {
+    "name": "Chino 与线段树",
+    "difficulty": 7
+  },
+  "P7265": {
+    "name": "Look At The Sky",
+    "difficulty": 8
+  },
+  "P7364": {
+    "name": "有标号二分图计数",
+    "difficulty": 8
+  },
+  "P7423": {
+    "name": "「PMOI-2」简单构造题",
+    "difficulty": 7
+  },
+  "P7431": {
+    "name": "[THUPC 2017] 小 L 的计算题",
+    "difficulty": 7
+  },
+  "P7433": {
+    "name": "[THUPC 2017] 老司机",
+    "difficulty": 8
+  },
+  "P7445": {
+    "name": "「EZEC-7」线段树",
+    "difficulty": 8
+  },
+  "P7513": {
+    "name": "「Stoi2031」兰亭序 加强版",
+    "difficulty": 8
+  },
+  "P9501": {
+    "name": "「RiOI-2」likely",
+    "difficulty": 8
+  },
+  "P9551": {
+    "name": "「PHOI-1」斗之魂",
+    "difficulty": 7
+  },
+  "P9919": {
+    "name": "「RiOI-3」A Journey to the Moonlight",
+    "difficulty": 8
+  },
+  "P10006": {
+    "name": "[集训队互测 2023] 超现实树",
+    "difficulty": 8
+  },
+  "P10286": {
+    "name": "「RiOI-3」A Journey to the Moonlight（加强版）",
+    "difficulty": 8
+  },
+  "P10632": {
+    "name": "Normal",
+    "difficulty": 8
+  },
+  "P1366": {
+    "name": "有序表的合并",
+    "difficulty": 3
+  },
+  "P3089": {
+    "name": "[USACO13NOV] Pogo-Cow S",
+    "difficulty": 5
+  },
+  "P3143": {
+    "name": "[USACO16OPEN] Diamond Collector S",
+    "difficulty": 3
+  },
+  "P3173": {
+    "name": "[HAOI2009] 巧克力",
+    "difficulty": 4
+  },
+  "P3353": {
+    "name": "在你窗外闪耀的星星",
+    "difficulty": 2
+  },
+  "P3522": {
+    "name": "[POI 2011] TEM-Temperature",
+    "difficulty": 4
+  },
+  "P3580": {
+    "name": "[POI 2014] ZAL-Freight",
+    "difficulty": 7
+  },
+  "P3594": {
+    "name": "[POI 2015 R3] 狼坑 Trous de loup",
+    "difficulty": 5
+  },
+  "P3669": {
+    "name": "[USACO17OPEN] Paired Up S",
+    "difficulty": 2
+  },
+  "B3691": {
+    "name": "[语言月赛202212] 狠狠地切割(Easy Version)",
+    "difficulty": 2
+  },
+  "B3773": {
+    "name": "[信息与未来 2022] 完美字符串",
+    "difficulty": 3
+  },
+  "B3928": {
+    "name": "[GESP202312 四级] 田忌赛马",
+    "difficulty": 2
+  },
+  "B4006": {
+    "name": "[GESP202406 四级] 宝箱",
+    "difficulty": 2
+  },
+  "B4098": {
+    "name": "[CSP-X2022 山东] 动物园",
+    "difficulty": 3
+  },
+  "B4196": {
+    "name": "[海淀区小学组 2023] 赛车游戏",
+    "difficulty": 2
+  },
+  "B4228": {
+    "name": "[常州市赛 2024] 盒子",
+    "difficulty": 2
+  },
+  "B4240": {
+    "name": "[海淀区小学组 2024] 最短字符串",
+    "difficulty": 2
+  },
+  "B4519": {
+    "name": " [科大国创杯小学组 2026] 贪吃巧克力",
+    "difficulty": 3
+  },
+  "B4583": {
+    "name": "[合肥市小学组 2026 T3] 魔法水晶",
+    "difficulty": 3
+  },
+  "P4792": {
+    "name": "[BalticOI 2018] 火星人的 DNA",
+    "difficulty": 3
+  },
+  "P5745": {
+    "name": "【深基附B例】区间最大和",
+    "difficulty": 2
+  },
+  "P5800": {
+    "name": "[SEERC 2019] Life Transfer",
+    "difficulty": 4
+  },
+  "P5835": {
+    "name": "[USACO19DEC] Meetings S",
+    "difficulty": 5
+  },
+  "P5844": {
+    "name": "[IOI 2011] ricehub",
+    "difficulty": 4
+  },
+  "P5872": {
+    "name": "[SEERC 2018] Rabbit vs Turtle",
+    "difficulty": 4
+  },
+  "P5955": {
+    "name": "[POI 2018] Pionek",
+    "difficulty": 7
+  },
+  "P6169": {
+    "name": "[IOI 2016] molecules",
+    "difficulty": 5
+  },
+  "P6465": {
+    "name": "[传智杯 #2 决赛] 课程安排",
+    "difficulty": 4
+  },
+  "P6733": {
+    "name": "「Wdsr-2」间歇泉",
+    "difficulty": 4
+  },
+  "P7153": {
+    "name": "[USACO20DEC] Square Pasture G",
+    "difficulty": 7
+  },
+  "P7230": {
+    "name": "[COCI 2015/2016 #3] NEKAMELEONI",
+    "difficulty": 7
+  },
+  "P7298": {
+    "name": "[USACO21JAN] Dance Mooves G",
+    "difficulty": 6
+  },
+  "P7305": {
+    "name": "[COCI 2018/2019 #1] Cipele",
+    "difficulty": 3
+  },
+  "P7390": {
+    "name": "「EZEC-6」造树",
+    "difficulty": 8
+  },
+  "P7514": {
+    "name": "[省选联考 2021 A/B 卷] 卡牌游戏",
+    "difficulty": 5
+  },
+  "P7635": {
+    "name": "[COCI 2010/2011 #5] DVONIZ",
+    "difficulty": 4
+  },
+  "P7838": {
+    "name": "「Wdoi-3」夜雀 treating",
+    "difficulty": 7
+  },
+  "P7968": {
+    "name": "[COCI 2021/2022 #2] Osumnjičeni",
+    "difficulty": 5
+  },
+  "P8227": {
+    "name": "「Wdoi-5」建立与摧毁的结界",
+    "difficulty": 7
+  },
+  "P8434": {
+    "name": "「WHOI-2」D&D",
+    "difficulty": 7
+  },
+  "P8472": {
+    "name": "[Aya Round 1 G] 咕噜论坛（post）",
+    "difficulty": 4
+  },
+  "P8590": {
+    "name": "『JROI-8』这是新历的朝阳，也是旧历的残阳",
+    "difficulty": 4
+  },
+  "P8775": {
+    "name": "[蓝桥杯 2022 省 A] 青蛙过河",
+    "difficulty": 4
+  },
+  "P8783": {
+    "name": "[蓝桥杯 2022 省 B] 统计子矩阵",
+    "difficulty": 3
+  },
+  "P8792": {
+    "name": "[蓝桥杯 2022 国 A] 最大公约数",
+    "difficulty": 4
+  },
+  "P8858": {
+    "name": "折线",
+    "difficulty": 4
+  },
+  "P8889": {
+    "name": "[入门赛 #7] 狠狠地切割 (Hard Version)",
+    "difficulty": 2
+  },
+  "P8986": {
+    "name": "[北大集训 2021] 基因编辑",
+    "difficulty": 5
+  },
+  "P9244": {
+    "name": "[蓝桥杯 2023 省 B] 子串简写",
+    "difficulty": 2
+  },
+  "P9325": {
+    "name": "[CCC 2023 S2] Symmetric Mountains",
+    "difficulty": 3
+  },
+  "P9403": {
+    "name": "[POI 2020/2021 R3] Les Bitérables",
+    "difficulty": 5
+  },
+  "P9407": {
+    "name": "[POI 2020/2021 R3] 素数和 / Suma liczb pierwszych",
+    "difficulty": 7
+  },
+  "P9422": {
+    "name": "[蓝桥杯 2023 国 B] 合并数列",
+    "difficulty": 3
+  },
+  "P9474": {
+    "name": "[yLOI2022] 长安幻世绘",
+    "difficulty": 5
+  },
+  "P9521": {
+    "name": "[JOIST 2022] 京都观光 / Sightseeing in Kyoto",
+    "difficulty": 7
+  },
+  "P9530": {
+    "name": "[JOIST 2022] 鱼 2 / Fish 2",
+    "difficulty": 8
+  },
+  "B2001": {
+    "name": "入门测试题目",
+    "difficulty": 1
+  },
+  "B2002": {
+    "name": "Hello,World!",
+    "difficulty": 1
+  },
+  "B2003": {
+    "name": "输出第二个整数",
+    "difficulty": 1
+  },
+  "B2004": {
+    "name": "对齐输出",
+    "difficulty": 1
+  },
+  "B2005": {
+    "name": "字符三角形",
+    "difficulty": 1
+  },
+  "B2006": {
+    "name": "地球人口承载力估计",
+    "difficulty": 1
+  },
+  "B2007": {
+    "name": "A + B 问题",
+    "difficulty": 1
+  },
+  "B2008": {
+    "name": "计算 (a+b)×c 的值",
+    "difficulty": 1
+  },
+  "B2009": {
+    "name": "计算 (a+b)/c 的值",
+    "difficulty": 1
+  },
+  "B2010": {
+    "name": "带余除法",
+    "difficulty": 1
+  },
+  "B2011": {
+    "name": "计算分数的浮点数值",
+    "difficulty": 1
+  },
+  "B2012": {
+    "name": "甲流疫情死亡率",
+    "difficulty": 1
+  },
+  "B2013": {
+    "name": "温度表达转化",
+    "difficulty": 1
+  },
+  "B2014": {
+    "name": "与圆相关的计算",
+    "difficulty": 1
+  },
+  "B2015": {
+    "name": "计算并联电阻的阻值",
+    "difficulty": 1
+  },
+  "B2016": {
+    "name": "浮点数向零舍入",
+    "difficulty": 1
+  },
+  "B2017": {
+    "name": "打印 ASCII 码",
+    "difficulty": 1
+  },
+  "B2018": {
+    "name": "打印字符",
+    "difficulty": 1
+  },
+  "B2019": {
+    "name": "整型与布尔型的转换",
+    "difficulty": 1
+  },
+  "B2020": {
+    "name": "分糖果",
+    "difficulty": 1
+  },
+  "B2021": {
+    "name": "输出保留 3 位小数的浮点数",
+    "difficulty": 1
+  },
+  "B2022": {
+    "name": "输出保留 12 位小数的浮点数",
+    "difficulty": 1
+  },
+  "B2023": {
+    "name": "空格分隔输出",
+    "difficulty": 1
+  },
+  "B2024": {
+    "name": "输出浮点数",
+    "difficulty": 1
+  },
+  "B2025": {
+    "name": "输出字符菱形",
+    "difficulty": 1
+  },
+  "B2026": {
+    "name": "计算浮点数相除的余",
+    "difficulty": 1
+  },
+  "B2027": {
+    "name": "计算球的体积",
+    "difficulty": 1
+  },
+  "B2028": {
+    "name": "反向输出一个三位数",
+    "difficulty": 1
+  },
+  "B2029": {
+    "name": "大象喝水",
+    "difficulty": 1
+  },
+  "B2030": {
+    "name": "计算线段长度",
+    "difficulty": 1
+  },
+  "B2031": {
+    "name": "计算三角形面积",
+    "difficulty": 2
+  },
+  "B2032": {
+    "name": "等差数列末项计算",
+    "difficulty": 1
+  },
+  "B2033": {
+    "name": "A*B 问题",
+    "difficulty": 1
+  },
+  "B3638": {
+    "name": "T1 三角形面积",
+    "difficulty": 1
+  },
+  "B3648": {
+    "name": "[语言月赛202208] 你几岁了",
+    "difficulty": 1
+  },
+  "B3658": {
+    "name": "[语言月赛202209] 口算练习",
+    "difficulty": 1
+  },
+  "B3685": {
+    "name": "[语言月赛202212] 计算",
+    "difficulty": 1
+  },
+  "B3696": {
+    "name": "[语言月赛202301] Hello, 2023",
+    "difficulty": 1
+  },
+  "B3706": {
+    "name": "[语言月赛202302] 晚秋绝诗",
+    "difficulty": 1
+  },
+  "B3735": {
+    "name": "[信息与未来 2018] 圣诞树",
+    "difficulty": 1
+  },
+  "B3762": {
+    "name": "[语言月赛202305] 线性代数初步",
+    "difficulty": 1
+  },
+  "B3777": {
+    "name": "[语言月赛202306] 魔方",
+    "difficulty": 1
+  },
+  "B3792": {
+    "name": "[NICA #1] 年龄问题",
+    "difficulty": 1
+  },
+  "B3793": {
+    "name": "[NICA #1] 自动取款机",
+    "difficulty": 1
+  },
+  "B3794": {
+    "name": "[NICA #1] 图形",
+    "difficulty": 1
+  },
+  "B3804": {
+    "name": "[语言月赛 202307] 数字判断",
+    "difficulty": 1
+  },
+  "B3822": {
+    "name": "[NICA #2] GDP",
+    "difficulty": 1
+  },
+  "B3823": {
+    "name": "[NICA #2] 拉面馆",
+    "difficulty": 1
+  },
+  "B3838": {
+    "name": "[GESP202306 一级] 时间规划",
+    "difficulty": 1
+  },
+  "B3885": {
+    "name": "[语言月赛 202311] 食堂",
+    "difficulty": 1
+  },
+  "B3893": {
+    "name": "[NICA #3] 一键三连",
+    "difficulty": 1
+  },
+  "B3894": {
+    "name": "[NICA #3] 开车旅行",
+    "difficulty": 1
+  },
+  "B3905": {
+    "name": "[语言月赛 202312] 灵活控分",
+    "difficulty": 1
+  },
+  "B3921": {
+    "name": "[GESP202312 一级] 小杨的考试",
+    "difficulty": 1
+  },
+  "B3942": {
+    "name": "[语言月赛 202403] Qiu",
+    "difficulty": 1
+  },
+  "B3952": {
+    "name": "[GESP202403 一级] 小杨买书",
+    "difficulty": 1
+  },
+  "B3960": {
+    "name": "[语言月赛 202404] 疯狂大减价",
+    "difficulty": 1
+  },
+  "B3970": {
+    "name": "[语言月赛 202405] 数字取模",
+    "difficulty": 1
+  },
+  "B3984": {
+    "name": "[语言月赛 202406] 编程学习",
+    "difficulty": 1
+  },
+  "B4000": {
+    "name": "[GESP202406 一级] 休息时间",
+    "difficulty": 1
+  },
+  "B4008": {
+    "name": "[语言月赛 202407] true",
+    "difficulty": 1
+  },
+  "B4017": {
+    "name": "[语言月赛 202408] 相识于 2016",
+    "difficulty": 1
+  },
+  "B4034": {
+    "name": "[GESP202409 一级] 小杨购物",
+    "difficulty": 1
+  },
+  "B4042": {
+    "name": "[语言月赛 202410] 顺序结构",
+    "difficulty": 1
+  },
+  "B4052": {
+    "name": "[语言月赛 202411] Giants",
+    "difficulty": 1
+  },
+  "B4062": {
+    "name": "[GESP202412 一级] 温度转换",
+    "difficulty": 1
+  },
+  "B4072": {
+    "name": "[CSP-X 2018] 小明的照片",
+    "difficulty": 1
+  },
+  "B4108": {
+    "name": "[JOI2025 预选赛 R1H1] 铅笔 2",
+    "difficulty": 1
+  },
+  "B4112": {
+    "name": "[JOI2025 预选赛 R1H2] 徒步竞走",
+    "difficulty": 1
+  },
+  "B4113": {
+    "name": "[JOI2025 预选赛 R1H2] 铁路旅行 3",
+    "difficulty": 1
+  },
+  "B4116": {
+    "name": "[JOI2025 预选赛 R1H3] 现金",
+    "difficulty": 1
+  },
+  "B4120": {
+    "name": "[语言月赛 202501] 数字谜",
+    "difficulty": 1
+  },
+  "B4142": {
+    "name": "[语言月赛 202502] 蛋挞烤制",
+    "difficulty": 1
+  },
+  "B4230": {
+    "name": "[四川青少年 C++ 算法设计大赛 2024] 4-5 年级组第 1 题",
+    "difficulty": 1
+  },
+  "B4243": {
+    "name": "[语言月赛 202503] 长方形",
+    "difficulty": 1
+  },
+  "B4257": {
+    "name": "[GESP202503 一级] 图书馆里的老鼠",
+    "difficulty": 1
+  },
+  "B4265": {
+    "name": "[朝阳区小学组 2019] rectangle",
+    "difficulty": 1
+  },
+  "B4312": {
+    "name": "[语言月赛 202504] 炸鸡奶茶",
+    "difficulty": 1
+  },
+  "B4325": {
+    "name": "[语言月赛 202505] 翻书",
+    "difficulty": 1
+  },
+  "B4340": {
+    "name": "[语言月赛 202506] 车站时钟",
+    "difficulty": 1
+  },
+  "B4403": {
+    "name": "[语言月赛 202509] 朱猪时刻",
+    "difficulty": 1
+  },
+  "B4409": {
+    "name": "[GESP202509 一级] 商店折扣",
+    "difficulty": 1
+  },
+  "B4417": {
+    "name": "[语言月赛 202510] 小 K 的疑惑",
+    "difficulty": 1
+  },
+  "B4429": {
+    "name": "[语言月赛 202511] 曼波 No More",
+    "difficulty": 1
+  },
+  "B4447": {
+    "name": "[GESP202512 二级] 环保能量球",
+    "difficulty": 1
+  },
+  "B4487": {
+    "name": "[语言月赛 202602] 烤秋刀鱼",
+    "difficulty": 1
+  },
+  "B4503": {
+    "name": "[语言月赛 202603] 校园跑",
+    "difficulty": 1
+  },
+  "B4517": {
+    "name": " [科大国创杯小学组 2026] 分糖果",
+    "difficulty": 1
+  },
+  "B4521": {
+    "name": "[语言月赛 202604] 古希腊掌管节奏的神 II",
+    "difficulty": 1
+  },
+  "B4535": {
+    "name": "[语言月赛 202605] 汽车",
+    "difficulty": 1
+  },
+  "B4543": {
+    "name": "[语言月赛202606]早餐结账",
+    "difficulty": 1
+  },
+  "B4581": {
+    "name": "[合肥市小学组 2026 T1] 剩下的数",
+    "difficulty": 1
+  },
+  "B4597": {
+    "name": "[JOI 2027 一次预选] 笔记本 / Notebook",
+    "difficulty": 1
+  },
+  "B4603": {
+    "name": "[JOI 2027 一次预选] 歌牌 / Karuta",
+    "difficulty": 1
+  },
+  "B4609": {
+    "name": "[JOI 2026 一次预选] 面积 / Area",
+    "difficulty": 1
+  },
+  "B4613": {
+    "name": "[JOI 2026 一次预选] 作业 2 / Homework 2",
+    "difficulty": 1
+  },
+  "B4617": {
+    "name": "[JOI 2026 一次预选] 考试 / Test",
+    "difficulty": 1
+  },
+  "B2035": {
+    "name": "判断数正负",
+    "difficulty": 1
+  },
+  "B2036": {
+    "name": "输出绝对值",
+    "difficulty": 1
+  },
+  "B2037": {
+    "name": "奇偶数判断",
+    "difficulty": 1
+  },
+  "B2038": {
+    "name": "奇偶 ASCII 值判断",
+    "difficulty": 1
+  },
+  "B2039": {
+    "name": "整数大小比较",
+    "difficulty": 1
+  },
+  "B2040": {
+    "name": "判断是否为两位数",
+    "difficulty": 1
+  },
+  "B2041": {
+    "name": "收集瓶盖赢大奖",
+    "difficulty": 1
+  },
+  "B2042": {
+    "name": "判断一个数能否同时被 3 和 5 整除",
+    "difficulty": 1
+  },
+  "B2043": {
+    "name": "判断能否被 3，5，7 整除",
+    "difficulty": 1
+  },
+  "B2044": {
+    "name": "有一门课不及格的学生",
+    "difficulty": 1
+  },
+  "B2045": {
+    "name": "晶晶赴约会",
+    "difficulty": 1
+  },
+  "B2046": {
+    "name": "骑车与走路",
+    "difficulty": 1
+  },
+  "B2047": {
+    "name": "分段函数",
+    "difficulty": 1
+  },
+  "B2048": {
+    "name": "计算邮资",
+    "difficulty": 1
+  },
+  "B2049": {
+    "name": "最大数输出",
+    "difficulty": 1
+  },
+  "B2050": {
+    "name": "三角形判断",
+    "difficulty": 1
+  },
+  "B2051": {
+    "name": "点和正方形的关系",
+    "difficulty": 1
+  },
+  "B2052": {
+    "name": "简单计算器",
+    "difficulty": 1
+  },
+  "B2053": {
+    "name": "求一元二次方程",
+    "difficulty": 1
+  },
+  "B2130": {
+    "name": "简单算术表达式求值",
+    "difficulty": 1
+  },
+  "B2144": {
+    "name": "阿克曼（Ackermann）函数",
+    "difficulty": 1
+  },
+  "B2149": {
+    "name": "求三角形面积",
+    "difficulty": 1
+  },
+  "B2150": {
+    "name": "判断闰年",
+    "difficulty": 1
+  },
+  "B3649": {
+    "name": "[语言月赛202208] 大小比较",
+    "difficulty": 1
+  },
+  "B3657": {
+    "name": "[语言月赛202209] 公园门票",
+    "difficulty": 1
+  },
+  "B3659": {
+    "name": "[语言月赛202209] 课程QQ群",
+    "difficulty": 1
+  },
+  "B3668": {
+    "name": "[语言月赛202210] 应急食品",
+    "difficulty": 1
+  },
+  "B3669": {
+    "name": "[语言月赛 202210] 购物节",
+    "difficulty": 1
+  },
+  "B3676": {
+    "name": "[语言月赛202211] Winner",
+    "difficulty": 1
+  },
+  "B3677": {
+    "name": "[语言月赛202211] Fear",
+    "difficulty": 1
+  },
+  "B3684": {
+    "name": "[语言月赛202212] 不可以，总司令",
+    "difficulty": 1
+  },
+  "B3686": {
+    "name": "[语言月赛202212]  洛谷三角洲",
+    "difficulty": 1
+  },
+  "B3690": {
+    "name": "[语言月赛202212] 盒武器",
+    "difficulty": 2
+  },
+  "B3697": {
+    "name": "[语言月赛202301] 铺地毯",
+    "difficulty": 1
+  },
+  "B3707": {
+    "name": "[语言月赛202302] 风神瞳",
+    "difficulty": 1
+  },
+  "B3719": {
+    "name": "[语言月赛202303] Factorial B",
+    "difficulty": 1
+  },
+  "B3720": {
+    "name": "[语言月赛202303] Out for Dinner B",
+    "difficulty": 1
+  },
+  "B3741": {
+    "name": "[语言月赛202304] 排名",
+    "difficulty": 1
+  },
+  "B3742": {
+    "name": "[语言月赛202304] 冠军",
+    "difficulty": 1
+  },
+  "B3763": {
+    "name": "[语言月赛202305] 团体程序设计天梯赛",
+    "difficulty": 1
+  },
+  "B3778": {
+    "name": "[语言月赛202306] 教学楼",
+    "difficulty": 1
+  },
+  "B3795": {
+    "name": "[NICA #1] 成绩",
+    "difficulty": 1
+  },
+  "B3806": {
+    "name": "[语言月赛 202307] 枚举结构",
+    "difficulty": 1
+  },
+  "B3813": {
+    "name": "[语言月赛 202308] 四个人的排名加起来没有小粉兔高",
+    "difficulty": 1
+  },
+  "B3814": {
+    "name": "[语言月赛 202308] 小粉兔喜欢下象棋吗",
+    "difficulty": 1
+  },
+  "B3824": {
+    "name": "[NICA #2] 台式烤香肠",
+    "difficulty": 1
+  },
+  "B3825": {
+    "name": "[NICA #2] 降雨量",
+    "difficulty": 1
+  },
+  "B3834": {
+    "name": "[GESP202303 一级] 长方形面积",
+    "difficulty": 1
+  },
+  "B3835": {
+    "name": "[GESP202303 一级] 每月天数",
+    "difficulty": 1
+  },
+  "B3845": {
+    "name": "[GESP样题 二级] 勾股数",
+    "difficulty": 1
+  },
+  "B3847": {
+    "name": "[GESP样题 一级] 当天的第几秒",
+    "difficulty": 1
+  },
+  "B3853": {
+    "name": "[语言月赛 202309] 等式判断",
+    "difficulty": 1
+  },
+  "B3854": {
+    "name": "[语言月赛 202309] 数组与内存 EV",
+    "difficulty": 1
+  },
+  "B3863": {
+    "name": "[GESP202309 一级] 买文具",
+    "difficulty": 1
+  },
+  "B3864": {
+    "name": "[GESP202309 一级] 小明的幸运数",
+    "difficulty": 1
+  },
+  "B3886": {
+    "name": "[语言月赛 202311] 数学选择题",
+    "difficulty": 1
+  },
+  "B3887": {
+    "name": "[语言月赛 202311] 风球",
+    "difficulty": 1
+  },
+  "B3895": {
+    "name": "[NICA #3] CPU",
+    "difficulty": 1
+  },
+  "B3896": {
+    "name": "[NICA #3] 搬砖",
+    "difficulty": 2
+  },
+  "B3906": {
+    "name": "[语言月赛 202312] 禁止在 int 乘 int 时不开 long long",
+    "difficulty": 1
+  },
+  "B3913": {
+    "name": "[语言月赛 202401] 装满葡萄汁的酒杯",
+    "difficulty": 1
+  },
+  "B3914": {
+    "name": "[语言月赛 202401] 分饼干 I",
+    "difficulty": 1
+  },
+  "B3922": {
+    "name": "[GESP202312 一级] 小杨报数",
+    "difficulty": 1
+  },
+  "B3926": {
+    "name": "[GESP202312 三级] 单位转换",
+    "difficulty": 1
+  },
+  "B3931": {
+    "name": "[语言月赛 202402] 射箭",
+    "difficulty": 1
+  },
+  "B3932": {
+    "name": "[语言月赛 202402] 酒",
+    "difficulty": 1
+  },
+  "B3943": {
+    "name": "[语言月赛 202403] 雀？雀！",
+    "difficulty": 1
+  },
+  "B3953": {
+    "name": "[GESP202403 一级] 找因数",
+    "difficulty": 1
+  },
+  "B3961": {
+    "name": "[语言月赛 202404] ZngivaeL 的中考",
+    "difficulty": 1
+  },
+  "B3971": {
+    "name": "[语言月赛 202405] 闰年",
+    "difficulty": 1
+  },
+  "B3985": {
+    "name": "[语言月赛 202406] 气球",
+    "difficulty": 1
+  },
+  "B3993": {
+    "name": "[洛谷 202406GESP 模拟 一级] 明日复明日",
+    "difficulty": 1
+  },
+  "B4001": {
+    "name": "[GESP202406 一级] 立方数",
+    "difficulty": 1
+  },
+  "B4009": {
+    "name": "[语言月赛 202407] value",
+    "difficulty": 1
+  },
+  "B4018": {
+    "name": "[语言月赛 202408] 游戏与共同语言",
+    "difficulty": 1
+  },
+  "B4026": {
+    "name": "[语言月赛 202409] 灵感",
+    "difficulty": 1
+  },
+  "B4027": {
+    "name": "[语言月赛 202409] 重聚",
+    "difficulty": 1
+  },
+  "B4035": {
+    "name": "[GESP202409 一级] 美丽数字",
+    "difficulty": 1
+  },
+  "B4043": {
+    "name": "[语言月赛 202410] 刻度尺",
+    "difficulty": 1
+  },
+  "B4053": {
+    "name": "[语言月赛 202411] Legends Never Die",
+    "difficulty": 1
+  },
+  "B4063": {
+    "name": "[GESP202412 一级] 奇数和偶数",
+    "difficulty": 1
+  },
+  "B4065": {
+    "name": "[GESP202412 二级] 数位和",
+    "difficulty": 1
+  },
+  "B4067": {
+    "name": "[GESP202412 三级] 打印数字",
+    "difficulty": 2
+  },
+  "B4080": {
+    "name": "[语言月赛 202412] 聪明猪猪大赛",
+    "difficulty": 1
+  },
+  "B4081": {
+    "name": "[语言月赛 202412]  旗鼓相当的对手",
+    "difficulty": 1
+  },
+  "B4110": {
+    "name": "[JOI2025 预选赛 R1H1] OIJ",
+    "difficulty": 1
+  },
+  "B4114": {
+    "name": "[JOI2025 预选赛 R1H2] 猜拳",
+    "difficulty": 1
+  },
+  "B4117": {
+    "name": "[JOI2025 预选赛 R1H3] 黑桃 J",
+    "difficulty": 1
+  },
+  "B4121": {
+    "name": "[语言月赛 202501] 会场座位",
+    "difficulty": 1
+  },
+  "B4143": {
+    "name": "[语言月赛 202502] 地铁环线",
+    "difficulty": 1
+  },
+  "B2054": {
+    "name": "求平均年龄",
+    "difficulty": 1
+  },
+  "B2055": {
+    "name": "均值",
+    "difficulty": 1
+  },
+  "B2056": {
+    "name": "求整数的和与均值",
+    "difficulty": 1
+  },
+  "B2057": {
+    "name": "最高的分数",
+    "difficulty": 1
+  },
+  "B2058": {
+    "name": "奥运奖牌计数",
+    "difficulty": 1
+  },
+  "B2059": {
+    "name": "奇数求和",
+    "difficulty": 1
+  },
+  "B2060": {
+    "name": "满足条件的数累加",
+    "difficulty": 1
+  },
+  "B2061": {
+    "name": "整数的个数",
+    "difficulty": 1
+  },
+  "B2062": {
+    "name": "乘方计算",
+    "difficulty": 1
+  },
+  "B2063": {
+    "name": "人口增长问题",
+    "difficulty": 1
+  },
+  "B2064": {
+    "name": "斐波那契数列",
+    "difficulty": 1
+  },
+  "B2065": {
+    "name": "鸡尾酒疗法",
+    "difficulty": 1
+  },
+  "B2066": {
+    "name": "救援",
+    "difficulty": 1
+  },
+  "B2067": {
+    "name": "药房管理",
+    "difficulty": 1
+  },
+  "B2068": {
+    "name": "统计满足条件的 4 位数",
+    "difficulty": 1
+  },
+  "B2069": {
+    "name": "求分数序列和",
+    "difficulty": 1
+  },
+  "B2070": {
+    "name": "计算分数加减表达式的值",
+    "difficulty": 1
+  },
+  "B2071": {
+    "name": "余数相同问题",
+    "difficulty": 1
+  },
+  "B2072": {
+    "name": "分苹果",
+    "difficulty": 1
+  },
+  "B2073": {
+    "name": "求小数的某一位",
+    "difficulty": 1
+  },
+  "B2074": {
+    "name": "计算星期几",
+    "difficulty": 1
+  },
+  "B2075": {
+    "name": "幂的末尾",
+    "difficulty": 1
+  },
+  "B2076": {
+    "name": "球弹跳高度的计算",
+    "difficulty": 1
+  },
+  "B2077": {
+    "name": "角谷猜想",
+    "difficulty": 1
+  },
+  "B2078": {
+    "name": "含 k 个 3 的数",
+    "difficulty": 1
+  },
+  "B2079": {
+    "name": "求出 e 的值",
+    "difficulty": 1
+  },
+  "B2080": {
+    "name": "计算多项式的值",
+    "difficulty": 1
+  },
+  "B2081": {
+    "name": "与 7 无关的数",
+    "difficulty": 1
+  },
+  "B2082": {
+    "name": "数字统计",
+    "difficulty": 1
+  },
+  "B2083": {
+    "name": "画矩形",
+    "difficulty": 1
+  },
+  "B2084": {
+    "name": "质因数分解",
+    "difficulty": 2
+  },
+  "B2086": {
+    "name": "不定方程求解",
+    "difficulty": 1
+  },
+  "B2088": {
+    "name": "计算书费",
+    "difficulty": 1
+  },
+  "B2151": {
+    "name": "正常血压",
+    "difficulty": 1
+  },
+  "B2152": {
+    "name": "分离整数的各个数",
+    "difficulty": 1
+  },
+  "B2153": {
+    "name": "求阶乘的和",
+    "difficulty": 1
+  },
+  "B2154": {
+    "name": "数 1 的个数",
+    "difficulty": 1
+  },
+  "B2157": {
+    "name": "短信计费",
+    "difficulty": 1
+  },
+  "B3650": {
+    "name": "[语言月赛 202208] 求和",
+    "difficulty": 1
+  },
+  "B3651": {
+    "name": "[语言月赛202208] 数组调整",
+    "difficulty": 1
+  },
+  "B3660": {
+    "name": "[语言月赛202209] 集卡",
+    "difficulty": 1
+  },
+  "B3670": {
+    "name": "[语言月赛202210] 玉桂狗",
+    "difficulty": 1
+  },
+  "B3687": {
+    "name": "[语言月赛202212] 数字口袋",
+    "difficulty": 1
+  },
+  "B3689": {
+    "name": "[语言月赛 202212] 宇宙密码",
+    "difficulty": 2
+  },
+  "B3698": {
+    "name": "[语言月赛202301] 一次函数",
+    "difficulty": 1
+  },
+  "B3699": {
+    "name": "[语言月赛202301] 就要 62",
+    "difficulty": 1
+  },
+  "B3700": {
+    "name": "[语言月赛202301] 九九乘方表",
+    "difficulty": 1
+  },
+  "B3709": {
+    "name": "[语言月赛202302]  最澄澈的空与海",
+    "difficulty": 2
+  },
+  "B3710": {
+    "name": "[语言月赛202302] 破碎的历史",
+    "difficulty": 1
+  },
+  "B3721": {
+    "name": "[语言月赛202303] Stone Gambling S",
+    "difficulty": 1
+  },
+  "B3724": {
+    "name": "[语言月赛202303] Carrot Harvest G",
+    "difficulty": 1
+  },
+  "B3737": {
+    "name": "[信息与未来 2018] 双十一",
+    "difficulty": 2
+  },
+  "B3743": {
+    "name": "[语言月赛202304] 扶苏与 0",
+    "difficulty": 1
+  },
+  "B3744": {
+    "name": "[语言月赛202304] 移植柳树",
+    "difficulty": 1
+  },
+  "B3764": {
+    "name": "[语言月赛202305] 计算阶乘",
+    "difficulty": 1
+  },
+  "B3779": {
+    "name": "[语言月赛202306] 课桌",
+    "difficulty": 1
+  },
+  "B3780": {
+    "name": "[语言月赛202306] 教室",
+    "difficulty": 1
+  },
+  "B3781": {
+    "name": "[语言月赛202306] 信",
+    "difficulty": 1
+  },
+  "B3786": {
+    "name": "[信息与未来 2023] 幸运数字",
+    "difficulty": 1
+  },
+  "B3796": {
+    "name": "[NICA #1] 百货商场",
+    "difficulty": 1
+  },
+  "B3797": {
+    "name": "[NICA #1] 年金现值系数表",
+    "difficulty": 1
+  },
+  "B3805": {
+    "name": "[语言月赛 202307] 团伙首领",
+    "difficulty": 1
+  },
+  "B3815": {
+    "name": "[语言月赛 202308] 小粉兔做麻辣兔头",
+    "difficulty": 1
+  },
+  "B3816": {
+    "name": "[语言月赛 202308] 小粉兔的挂科与压力",
+    "difficulty": 1
+  },
+  "B3820": {
+    "name": "[语言月赛 202308] 小粉兔的元素反应",
+    "difficulty": 2
+  },
+  "B3826": {
+    "name": "[NICA #2] 音乐播放器",
+    "difficulty": 1
+  },
+  "B3828": {
+    "name": "[NICA #2] 优秀正整数",
+    "difficulty": 2
+  },
+  "B3836": {
+    "name": "[GESP202303 二级] 百鸡问题",
+    "difficulty": 2
+  },
+  "B3837": {
+    "name": "[GESP202303 二级] 画三角形",
+    "difficulty": 2
+  },
+  "B3839": {
+    "name": "[GESP202306 一级] 累计相加",
+    "difficulty": 1
+  },
+  "B3840": {
+    "name": "[GESP202306 二级] 找素数",
+    "difficulty": 2
+  },
+  "B3841": {
+    "name": "[GESP202306 二级] 自幂数判断",
+    "difficulty": 2
+  },
+  "B3844": {
+    "name": "[GESP样题 二级] 画正方形",
+    "difficulty": 1
+  },
+  "B3846": {
+    "name": "[GESP样题 一级] 闰年求和",
+    "difficulty": 1
+  },
+  "B3848": {
+    "name": "[GESP样题 三级] 逛商场",
+    "difficulty": 1
+  },
+  "B3855": {
+    "name": "[语言月赛 202309] 扶苏迭代",
+    "difficulty": 1
+  },
+  "B3856": {
+    "name": "[语言月赛 202309] 椰奶国",
+    "difficulty": 2
+  },
+  "B3865": {
+    "name": "[GESP202309 二级] 小杨的 X 字矩阵",
+    "difficulty": 1
+  },
+  "B3867": {
+    "name": "[GESP202309 三级] 小杨的储蓄",
+    "difficulty": 1
+  },
+  "B3888": {
+    "name": "[语言月赛 202311] 画图练习",
+    "difficulty": 1
+  },
+  "B3889": {
+    "name": "[语言月赛 202311] 式神考核",
+    "difficulty": 1
+  },
+  "B3897": {
+    "name": "[NICA #3] 放生鱼豆腐",
+    "difficulty": 1
+  },
+  "B3898": {
+    "name": "[NICA #3] 彩灯装饰",
+    "difficulty": 1
+  },
+  "B3907": {
+    "name": "[语言月赛 202312] NK",
+    "difficulty": 1
+  },
+  "B3909": {
+    "name": "[语言月赛 202312] 颜料覆盖",
+    "difficulty": 1
+  },
+  "B3915": {
+    "name": "[语言月赛 202401] 跳房子",
+    "difficulty": 1
+  },
+  "B3916": {
+    "name": "[语言月赛 202401] 区间函数最大值",
+    "difficulty": 1
+  },
+  "B2127": {
+    "name": "求正整数 2 和 n 之间的完全数",
+    "difficulty": 1
+  },
+  "B2128": {
+    "name": "素数个数",
+    "difficulty": 1
+  },
+  "B2129": {
+    "name": "最大数 max(x,y,z)",
+    "difficulty": 1
+  },
+  "B2131": {
+    "name": "甲流病人初筛",
+    "difficulty": 1
+  },
+  "B2132": {
+    "name": "素数对",
+    "difficulty": 1
+  },
+  "B2133": {
+    "name": "我家的门牌号",
+    "difficulty": 1
+  },
+  "B2134": {
+    "name": "质数的和与积",
+    "difficulty": 2
+  },
+  "B2135": {
+    "name": "单词替换",
+    "difficulty": 1
+  },
+  "B2136": {
+    "name": "素数回文数的个数",
+    "difficulty": 1
+  },
+  "B2138": {
+    "name": "最大质因子序列",
+    "difficulty": 1
+  },
+  "B2139": {
+    "name": "区间内的真素数",
+    "difficulty": 2
+  },
+  "B2140": {
+    "name": "二进制分类",
+    "difficulty": 1
+  },
+  "B2141": {
+    "name": "确定进制",
+    "difficulty": 2
+  },
+  "B2142": {
+    "name": "求 1+2+3+...+N 的值",
+    "difficulty": 1
+  },
+  "B2143": {
+    "name": "进制转换",
+    "difficulty": 2
+  },
+  "B2145": {
+    "name": "digit 函数",
+    "difficulty": 1
+  },
+  "B2146": {
+    "name": "Hermite 多项式",
+    "difficulty": 1
+  },
+  "B2147": {
+    "name": "求 f(x,n)",
+    "difficulty": 1
+  },
+  "B2148": {
+    "name": "再求 f(x,n)",
+    "difficulty": 1
+  },
+  "B3725": {
+    "name": "[语言月赛202303] M Function G",
+    "difficulty": 1
+  },
+  "B3767": {
+    "name": "[语言月赛202305] 你的牌太多了 2",
+    "difficulty": 3
+  },
+  "B3849": {
+    "name": "[GESP样题 三级] 进制转换",
+    "difficulty": 2
+  },
+  "B3850": {
+    "name": "[GESP202306 四级] 幸运数",
+    "difficulty": 2
+  },
+  "B3851": {
+    "name": "[GESP202306 四级] 图像压缩",
+    "difficulty": 3
+  },
+  "B3860": {
+    "name": "[语言月赛 202309] pip install",
+    "difficulty": 2
+  },
+  "B3948": {
+    "name": "[语言月赛 202403] 土块",
+    "difficulty": 2
+  },
+  "B3967": {
+    "name": "[语言月赛 202404] 非众数",
+    "difficulty": 2
+  },
+  "B4013": {
+    "name": "[语言月赛 202407] significance",
+    "difficulty": 2
+  },
+  "B4436": {
+    "name": "[语言月赛 202511] 彩云曼波",
+    "difficulty": 2
+  },
+  "P3837": {
+    "name": "[IOI 2017] Wiring",
+    "difficulty": 7
+  },
+  "P4217": {
+    "name": "[CTSC2010] 产品销售",
+    "difficulty": 8
+  },
+  "P6122": {
+    "name": "[NEERC 2016] Mole Tunnels",
+    "difficulty": 7
+  },
+  "P13331": {
+    "name": "[GCJ 2012 #3] Lost Password",
+    "difficulty": 8
+  },
+  "P15634": {
+    "name": "[2019 KAIST RUN Spring] Eat Economically",
+    "difficulty": 7
+  },
+  "P17546": {
+    "name": "[JAG 2026 Summer Camp #2] Vibe Coding",
+    "difficulty": 7
+  },
+  "P17851": {
+    "name": "「RiOI-(-2)」houran 和芒果 / [ROI 2026 Day1] 泰莫利亚的调查 加强版",
+    "difficulty": 8
+  },
+  "P3067": {
+    "name": "[USACO12OPEN] Balanced Cow Subsets G",
+    "difficulty": 5
+  },
+  "P3878": {
+    "name": "[TJOI2010] 分金币",
+    "difficulty": 5
+  },
+  "P5195": {
+    "name": "[USACO05DEC] Knights of Ni S",
+    "difficulty": 4
+  },
+  "P6871": {
+    "name": "[COCI 2013/2014 #6] HASH",
+    "difficulty": 4
+  },
+  "P7105": {
+    "name": "「C.E.L.U-01」门禁",
+    "difficulty": 7
+  },
+  "P8187": {
+    "name": "[USACO22FEB]  Robot Instructions S",
+    "difficulty": 5
+  },
+  "P8906": {
+    "name": "[USACO22DEC] Breakdown P",
+    "difficulty": 6
+  },
+  "P9234": {
+    "name": "[蓝桥杯 2023 省 A] 买瓜",
+    "difficulty": 4
+  },
+  "P10484": {
+    "name": "送礼物",
+    "difficulty": 4
+  },
+  "P10854": {
+    "name": "【MX-X2-T3】「Cfz Round 4」Ninelie",
+    "difficulty": 4
+  },
+  "P10884": {
+    "name": "[COCI 2017/2018 #2] San",
+    "difficulty": 5
+  },
+  "P11122": {
+    "name": "[ROIR 2024] 表格游戏 (Day 1)",
+    "difficulty": 5
+  },
+  "P11919": {
+    "name": "[PA 2025] 水族馆 / Akwarium",
+    "difficulty": 4
+  },
+  "P11934": {
+    "name": "[CrCPC 2024] 排序",
+    "difficulty": 5
+  },
+  "P12012": {
+    "name": "[Ynoi April Fool's Round 2025] 牢爱",
+    "difficulty": 6
+  },
+  "P12038": {
+    "name": "[USTCPC 2025] 送温暖",
+    "difficulty": 7
+  },
+  "P12371": {
+    "name": "【模板】最大团/最大独立集",
+    "difficulty": 6
+  },
+  "P12878": {
+    "name": "[蓝桥杯 2025 国 C] 拔河",
+    "difficulty": 3
+  },
+  "P12904": {
+    "name": "[NERC 2020] Equilibrium Point /\\/\\",
+    "difficulty": 7
+  },
+  "P13336": {
+    "name": "[GCJ 2012 Finals] Shifting Paths",
+    "difficulty": 8
+  },
+  "P13410": {
+    "name": "[GCJ 2010 Finals] Travel Plan",
+    "difficulty": 5
+  },
+  "P13673": {
+    "name": "[GCPC 2023] Highway Combinatorics",
+    "difficulty": 7
+  },
+  "P13725": {
+    "name": "[GCPC 2024] Jigsaw Present",
+    "difficulty": 7
+  },
+  "P15490": {
+    "name": "[IOI 2004] Polygon 多边形",
+    "difficulty": 7
+  },
+  "P15703": {
+    "name": "[2018 KAIST RUN Spring]  Xtreme NP-hard Problem?!",
+    "difficulty": 5
+  },
+  "P16068": {
+    "name": "[CSPro 32] 彩色路径",
+    "difficulty": 5
+  },
+  "P16519": {
+    "name": "[GKS 2015 #E] Robot Rock Band",
+    "difficulty": 3
+  },
+  "P16579": {
+    "name": "[GKS 2016 #A] Clash Royale",
+    "difficulty": 5
+  },
+  "P16743": {
+    "name": "[GKS 2019 #G] Shifts",
+    "difficulty": 4
+  },
+  "P17557": {
+    "name": "「WWOI R4」XOR and Number Theory Ⅱ",
+    "difficulty": 8
+  },
+  "P18270": {
+    "name": "[JAG 2020 Regional Mock] Yet Another Expression Mining",
+    "difficulty": 6
+  },
+  "P3772": {
+    "name": "[CTSC2017] 游戏",
+    "difficulty": 8
+  },
+  "P6666": {
+    "name": "[清华集训 2016] 数据交互",
+    "difficulty": 8
+  },
+  "P7402": {
+    "name": "[COCI 2020/2021 #5] Sjeckanje",
+    "difficulty": 7
+  },
+  "P9597": {
+    "name": "[JOI Open 2018] 猫或狗 / Cats or Dogs",
+    "difficulty": 7
+  },
+  "P9893": {
+    "name": "[ICPC 2018 Qingdao R] Soldier Game",
+    "difficulty": 7
+  },
+  "P10256": {
+    "name": "高仿的 Migos",
+    "difficulty": 7
+  },
+  "P10437": {
+    "name": "[JOIST 2024] JOI 之旅 / JOI Tour",
+    "difficulty": 7
+  },
+  "P11049": {
+    "name": "[IOI 2024] 尼罗河船运",
+    "difficulty": 6
+  },
+  "P11861": {
+    "name": "[CCC 2025 Senior] 写作业 / To-Do List",
+    "difficulty": 5
+  },
+  "P11928": {
+    "name": "[PA 2025] 子序列 / Podciągi",
+    "difficulty": 7
+  },
+  "P14251": {
+    "name": "[集训队互测 2025] Everlasting Friends?",
+    "difficulty": 8
+  },
+  "P14468": {
+    "name": "[COCI 2025/2026 #1] 和谐 / Harmonija",
+    "difficulty": 7
+  },
+  "P15324": {
+    "name": "【MX-X24-T5】「RiOI-7」ANDORXOR",
+    "difficulty": 7
+  },
+  "P15462": {
+    "name": "【MX-X25-T6】『FeOI-5』主席树题",
+    "difficulty": 8
+  },
+  "P16562": {
+    "name": "[ICPC 2026 APC] Christmas Tree Un-decoration",
+    "difficulty": 6
+  },
+  "P17909": {
+    "name": "「LXQOI R2 D」退潮",
+    "difficulty": 8
+  },
+  "P18107": {
+    "name": "[COCI 2026/2027 #2] 敌人 / Neprijatelji",
+    "difficulty": 7
+  },
+  "P6055": {
+    "name": "[RC-02] GCD",
+    "difficulty": 7
+  },
+  "P9511": {
+    "name": "『STA - R3』大豆",
+    "difficulty": 7
+  },
+  "P10186": {
+    "name": "[YDOI R1] Lattice",
+    "difficulty": 7
+  },
+  "P12477": {
+    "name": "[集训队互测 2024] 无限地狱",
+    "difficulty": 8
+  },
+  "P5617": {
+    "name": "[MtOI2019] 不可视境界线",
+    "difficulty": 8
+  },
+  "P11333": {
+    "name": "[NOISG 2020 Finals] Discharging",
+    "difficulty": 7
+  },
+  "P11847": {
+    "name": "[USACO25FEB] True or False Test P",
+    "difficulty": 7
+  },
+  "P15077": {
+    "name": "[ICPC 2024 Chengdu R] Double 11",
+    "difficulty": 8
+  },
+  "P15724": {
+    "name": "[JAG 2023 Summer Camp #3] Convex Polygon MST",
+    "difficulty": 8
+  },
+  "P16160": {
+    "name": "[ICPC 2016 NAIPC] Jewel Thief",
+    "difficulty": 7
+  },
+  "P17210": {
+    "name": "【模板】半在线决策单调性",
+    "difficulty": 7
+  },
+  "P17892": {
+    "name": "[ICPC 2026 Nanchang I] Critical Perfect",
+    "difficulty": 8
+  },
+  "P3405": {
+    "name": "[USACO16DEC] Cities and States S",
+    "difficulty": 2
+  },
+  "B4589": {
+    "name": "[合肥市初中组 2026 T1] 有序对",
+    "difficulty": 2
+  },
+  "P4875": {
+    "name": "[USACO14OPEN] Fair Photography G",
+    "difficulty": 5
+  },
+  "P6658": {
+    "name": "边三连通分量",
+    "difficulty": 7
+  },
+  "P9914": {
+    "name": "「RiOI-3」匀速相遇",
+    "difficulty": 3
+  },
+  "P11615": {
+    "name": "【模板】哈希表",
+    "difficulty": 3
+  },
+  "P12608": {
+    "name": "骷髅打金服",
+    "difficulty": 8
+  },
+  "P13308": {
+    "name": "故障",
+    "difficulty": 4
+  },
+  "P13718": {
+    "name": "[GCPC 2024] Copycat Catcher",
+    "difficulty": 4
+  },
+  "P13867": {
+    "name": "[SWERC 2020] Unique Activities",
+    "difficulty": 3
+  },
+  "P14894": {
+    "name": "[ICPC 2018 Yokohama R] Arithmetic Progressions",
+    "difficulty": 3
+  },
+  "P14941": {
+    "name": "「FAOI-R10」梦",
+    "difficulty": 8
+  },
+  "P15299": {
+    "name": "[ROI 2012 Day 2] theatre 剧院始于演员",
+    "difficulty": 4
+  },
+  "P15356": {
+    "name": "「LCOI R2 T2」The Ordeal",
+    "difficulty": 5
+  },
+  "P15698": {
+    "name": "[2018 KAIST RUN Spring] Segmentation",
+    "difficulty": 4
+  },
+  "P15742": {
+    "name": "[JAG 2024 Summer Camp #2] Noncoprime Subsequences",
+    "difficulty": 5
+  },
+  "P15799": {
+    "name": "[GESP202603 五级] 找数",
+    "difficulty": 2
+  },
+  "P16201": {
+    "name": "【MX-S13-T1】旋转工艺",
+    "difficulty": 3
+  },
+  "P16780": {
+    "name": "⌈Xzy OI R1 T2⌋ 成成边",
+    "difficulty": 5
+  },
+  "P16937": {
+    "name": "时间之书",
+    "difficulty": 5
+  },
+  "P16976": {
+    "name": "[NWERC 2017] 荷式英语 / Dunglish",
+    "difficulty": 2
+  },
+  "P17214": {
+    "name": "[ICPC 2017 Nanning R] Banned Patterns",
+    "difficulty": 7
+  },
+  "P17802": {
+    "name": "[CXOI2026] 想要变成鹰的鱼",
+    "difficulty": 8
+  },
+  "P17876": {
+    "name": "[FJCPC 2026] 夜空之猴",
+    "difficulty": 8
+  },
+  "P5334": {
+    "name": "[JSOI2019] 节日庆典",
+    "difficulty": 8
+  },
+  "P7114": {
+    "name": "[NOIP2020] 字符串匹配",
+    "difficulty": 6
+  },
+  "P8698": {
+    "name": "[蓝桥杯 2019 国 A] 逃出生天",
+    "difficulty": 6
+  },
+  "P9576": {
+    "name": "「TAOI-2」Ciallo～(∠・ω< )⌒★",
+    "difficulty": 7
+  },
+  "P12923": {
+    "name": "[POI 2021/2022 R3] 模板 2 / Szablon 2",
+    "difficulty": 7
+  },
+  "P13772": {
+    "name": "[CERC 2021] Repetitions",
+    "difficulty": 7
+  },
+  "P13790": {
+    "name": "「CZOI-R6」Border",
+    "difficulty": 5
+  },
+  "P15549": {
+    "name": "「Stoi2037」不能说的秘密",
+    "difficulty": 7
+  },
+  "P16315": {
+    "name": "[ICPC 2023 Jinan R] 基本子串结构",
+    "difficulty": 7
+  },
+  "P17556": {
+    "name": "「WWOI R4」WsW 的数字",
+    "difficulty": 6
+  },
+  "P17579": {
+    "name": "[JAG 2026 Summer Camp #3] Noise Cancelling",
+    "difficulty": 7
+  },
+  "B3716": {
+    "name": "分解质因子 3",
+    "difficulty": 3
+  },
+  "B3929": {
+    "name": "[GESP202312 五级] 小杨的幸运数",
+    "difficulty": 3
+  },
+  "B4158": {
+    "name": "[BCSP-X 2024 12 月小学高年级组] 质数补全",
+    "difficulty": 2
+  },
+  "P5771": {
+    "name": "[JSOI2016] 反质数序列",
+    "difficulty": 6
+  },
+  "P7884": {
+    "name": "【模板】Meissel-Lehmer",
+    "difficulty": 7
+  },
+  "P7960": {
+    "name": "[NOIP2021] 报数",
+    "difficulty": 3
+  },
+  "P12677": {
+    "name": "Brooklyn Round 1 & NNOI Round 1 A - Flying Flower",
+    "difficulty": 3
+  },
+  "P13360": {
+    "name": "[GDCPC 2024] 另一个计数问题",
+    "difficulty": 7
+  },
+  "P13541": {
+    "name": "[OOI 2022] Good arrays",
+    "difficulty": 5
+  },
+  "P13747": {
+    "name": "[NWERC 2024] It's a Kind of Magic",
+    "difficulty": 5
+  },
+  "P14073": {
+    "name": "[GESP202509 五级] 数字选取",
+    "difficulty": 2
+  },
+  "P15367": {
+    "name": "秋季限定生成树问题",
+    "difficulty": 8
+  },
+  "P16637": {
+    "name": "春季限定独立集问题",
+    "difficulty": 8
+  },
+  "P16800": {
+    "name": "[蓝桥杯 2026 国 B] 方和质数",
+    "difficulty": 3
+  },
+  "P17161": {
+    "name": "[入门赛 #50] 数论对称差",
+    "difficulty": 3
+  },
+  "P17312": {
+    "name": "[入门赛 #51] 千秋的质数定义比较不一般",
+    "difficulty": 3
+  },
+  "P17455": {
+    "name": "[GESP202609 五级] 哥德巴赫猜想",
+    "difficulty": 2
+  },
+  "P18103": {
+    "name": "[CCPC 2026 长春站] 余镜",
+    "difficulty": 4
+  },
+  "P18113": {
+    "name": "[入门赛 #54] 分装种子",
+    "difficulty": 3
+  },
+  "P18374": {
+    "name": "[WHFPC 2026] 灵魂契约",
+    "difficulty": 7
+  },
+  "P6164": {
+    "name": "【模板】后缀平衡树",
+    "difficulty": 7
   }
 }

@@ -1,6 +1,6 @@
 # AKIOI · 洛谷题单
 
-按算法编排的洛谷刷题站，分三块：**专项训练**（9 个 Part、2046 题）、**实用工具**、**真题模拟**。
+按算法编排的洛谷刷题站，分三块：**专项训练**（9 个 Part、1446 题）、**实用工具**、**真题模拟**。
 
 章节编号与 [Coders-Note](https://cuberxl.github.io/Coders-Note/) 的笔记一一对应（B 基础、P 提高），每个 Part 都能直接跳到对应笔记。
 
@@ -16,94 +16,63 @@
 
 | 编号 | 章 | 题数 | 难度跨度 | 笔记 |
 | :-: | :-- | :-: | :-- | :-- |
-| **0** | 前置能力 | 96 | 入门 → 省选/NOI− | — |
-| **1** | 基础算法 | 227 | 入门 → NOI/NOI+/CTSC | — |
-| **2** | 数据结构 | 402 | 入门 → NOI/NOI+/CTSC | — |
-| **3** | 搜索与图论 | 542 | 入门 → NOI/NOI+/CTSC | — |
-| **4** | 数学知识 | 239 | 普及 → NOI/NOI+/CTSC | — |
-| **5** | 动态规划 | 244 | 普及− → NOI/NOI+/CTSC | — |
-| **6** | 贪心 | 67 | 普及− → NOI/NOI+/CTSC | — |
-| **7** | 计算几何 | 108 | 普及 → NOI/NOI+/CTSC | — |
-| **8** | 高级搜索与基础专题 | 121 | 入门 → 省选/NOI− | — |
+| **0** | 前置能力 | 40 | 入门 → 普及− | — |
+| **1** | 基础算法 | 100 | 入门 → 提高 | — |
+| **2** | 数据结构 | 286 | 暂无评定 → 省选/NOI− | — |
+| **3** | 搜索与图论 | 397 | 暂无评定 → NOI/NOI+/CTSC | — |
+| **4** | 数学知识 | 220 | 普及 → NOI/NOI+/CTSC | — |
+| **5** | 动态规划 | 200 | 普及− → 省选/NOI− | — |
+| **6** | 贪心 | 40 | 普及 → 省选/NOI− | — |
+| **7** | 计算几何 | 98 | 普及+/提高− → NOI/NOI+/CTSC | — |
+| **8** | 高级搜索与基础专题 | 65 | 普及 → NOI/NOI+/CTSC | — |
 
 ## 难度分布
 
 | 难度 | 题数 | |
 | :-- | :-: | :-- |
-| 暂无评定 | 0 |  |
-| 入门 | 22 | █ |
-| 普及− | 197 | ██████ |
-| 普及 | 212 | ██████ |
-| 普及+/提高− | 418 | █████████████ |
-| 提高 | 473 | ██████████████ |
-| 提高+/省选− | 48 | █ |
-| 省选/NOI− | 660 | ████████████████████ |
-| NOI/NOI+/CTSC | 16 |  |
+| 暂无评定 | 2 |  |
+| 入门 | 40 | █ |
+| 普及− | 95 | ███ |
+| 普及 | 107 | ████ |
+| 普及+/提高− | 238 | ████████ |
+| 提高 | 302 | ██████████ |
+| 提高+/省选− | 40 | █ |
+| 省选/NOI− | 581 | ████████████████████ |
+| NOI/NOI+/CTSC | 41 | █ |
 
 ## 章节明细
 
-### 0 前置能力（96 题）
+### 0 前置能力（40 题）
 
 #### 前置
 
-**编程语言基础、STL、输入输出、调试**（16 题）
+**编程语言基础、STL、输入输出、调试**（10 题）
 
-- [P1059 [NOIP 2006 普及组] 明明的随机数](https://www.luogu.com.cn/problem/P1059) · 普及−
-- [P1102 A-B 数对](https://www.luogu.com.cn/problem/P1102) · 普及−
-- [P3613 【深基15.例2】寄包柜](https://www.luogu.com.cn/problem/P3613) · 普及−
-- [P3879 [TJOI2010] 阅读理解](https://www.luogu.com.cn/problem/P3879) · 普及−
-- [P1190 [NOIP 2010 普及组] 接水问题](https://www.luogu.com.cn/problem/P1190) · 普及−
-- [P1184 高手之在一起](https://www.luogu.com.cn/problem/P1184) · 普及−
-- [P1571 眼红的 Medusa](https://www.luogu.com.cn/problem/P1571) · 普及−
-- [P1918 保龄球](https://www.luogu.com.cn/problem/P1918) · 普及−
-- [B2166 查找不重复元素出现的位置](https://www.luogu.com.cn/problem/B2166) · 普及−
-- [B2167 查找最后一个出现的位置](https://www.luogu.com.cn/problem/B2167) · 普及−
-- [P3184 [USACO16DEC] Counting Haybales S](https://www.luogu.com.cn/problem/P3184) · 普及−
-- [B3613 图的存储与出边的排序](https://www.luogu.com.cn/problem/B3613) · 普及−
-- [P1168 中位数](https://www.luogu.com.cn/problem/P1168) · 普及
-- [P2580 于是他错误的点名开始了](https://www.luogu.com.cn/problem/P2580) · 普及
-- [P1379 八数码难题](https://www.luogu.com.cn/problem/P1379) · 普及+/提高−
-- [P1725 琪露诺](https://www.luogu.com.cn/problem/P1725) · 普及+/提高−
+- [B2001 入门测试题目](https://www.luogu.com.cn/problem/B2001) · 入门
+- [B2002 Hello,World!](https://www.luogu.com.cn/problem/B2002) · 入门
+- [B2003 输出第二个整数](https://www.luogu.com.cn/problem/B2003) · 入门
+- [B2004 对齐输出](https://www.luogu.com.cn/problem/B2004) · 入门
+- [B2005 字符三角形](https://www.luogu.com.cn/problem/B2005) · 入门
+- [B2006 地球人口承载力估计](https://www.luogu.com.cn/problem/B2006) · 入门
+- [B2007 A + B 问题](https://www.luogu.com.cn/problem/B2007) · 入门
+- [B2008 计算 (a+b)×c 的值](https://www.luogu.com.cn/problem/B2008) · 入门
+- [B2009 计算 (a+b)/c 的值](https://www.luogu.com.cn/problem/B2009) · 入门
+- [B2010 带余除法](https://www.luogu.com.cn/problem/B2010) · 入门
 
-**时间/空间复杂度分析、数据范围估算**（10 题）
+**递归与迭代**（10 题）
 
-- [P1059 [NOIP 2006 普及组] 明明的随机数](https://www.luogu.com.cn/problem/P1059) · 普及−
-- [P1102 A-B 数对](https://www.luogu.com.cn/problem/P1102) · 普及−
-- [P1184 高手之在一起](https://www.luogu.com.cn/problem/P1184) · 普及−
-- [P1190 [NOIP 2010 普及组] 接水问题](https://www.luogu.com.cn/problem/P1190) · 普及−
-- [P1571 眼红的 Medusa](https://www.luogu.com.cn/problem/P1571) · 普及−
-- [P1918 保龄球](https://www.luogu.com.cn/problem/P1918) · 普及−
-- [B2166 查找不重复元素出现的位置](https://www.luogu.com.cn/problem/B2166) · 普及−
-- [B2167 查找最后一个出现的位置](https://www.luogu.com.cn/problem/B2167) · 普及−
-- [P3184 [USACO16DEC] Counting Haybales S](https://www.luogu.com.cn/problem/P3184) · 普及−
-- [B3613 图的存储与出边的排序](https://www.luogu.com.cn/problem/B3613) · 普及−
+- [P2907 [USACO08OPEN] Roads Around The Farm S](https://www.luogu.com.cn/problem/P2907) · 入门
+- [B2127 求正整数 2 和 n 之间的完全数](https://www.luogu.com.cn/problem/B2127) · 入门
+- [B2128 素数个数](https://www.luogu.com.cn/problem/B2128) · 入门
+- [B2129 最大数 max(x,y,z)](https://www.luogu.com.cn/problem/B2129) · 入门
+- [B2130 简单算术表达式求值](https://www.luogu.com.cn/problem/B2130) · 入门
+- [B2131 甲流病人初筛](https://www.luogu.com.cn/problem/B2131) · 入门
+- [B2132 素数对](https://www.luogu.com.cn/problem/B2132) · 入门
+- [B2133 我家的门牌号](https://www.luogu.com.cn/problem/B2133) · 入门
+- [B2135 单词替换](https://www.luogu.com.cn/problem/B2135) · 入门
+- [B2136 素数回文数的个数](https://www.luogu.com.cn/problem/B2136) · 入门
 
-**递归与迭代**（22 题）
-
-- [P4924 [1007] 魔法少女小Scarlet](https://www.luogu.com.cn/problem/P4924) · 普及−
-- [P1706 全排列问题](https://www.luogu.com.cn/problem/P1706) · 普及−
-- [P2089 烤鸡](https://www.luogu.com.cn/problem/P2089) · 普及−
-- [P1028 [NOIP 2001 普及组] 数的计算](https://www.luogu.com.cn/problem/P1028) · 普及−
-- [P1030 [NOIP 2001 普及组] 求先序排列](https://www.luogu.com.cn/problem/P1030) · 普及−
-- [P1305 新二叉树](https://www.luogu.com.cn/problem/P1305) · 普及−
-- [P2392 kkksc03 考前临时抱佛脚](https://www.luogu.com.cn/problem/P2392) · 普及−
-- [P1049 [NOIP 2001 普及组] 装箱问题](https://www.luogu.com.cn/problem/P1049) · 普及−
-- [P1059 [NOIP 2006 普及组] 明明的随机数](https://www.luogu.com.cn/problem/P1059) · 普及−
-- [P1102 A-B 数对](https://www.luogu.com.cn/problem/P1102) · 普及−
-- [P1184 高手之在一起](https://www.luogu.com.cn/problem/P1184) · 普及−
-- [P1190 [NOIP 2010 普及组] 接水问题](https://www.luogu.com.cn/problem/P1190) · 普及−
-- [P1571 眼红的 Medusa](https://www.luogu.com.cn/problem/P1571) · 普及−
-- [P1918 保龄球](https://www.luogu.com.cn/problem/P1918) · 普及−
-- [B2166 查找不重复元素出现的位置](https://www.luogu.com.cn/problem/B2166) · 普及−
-- [B2167 查找最后一个出现的位置](https://www.luogu.com.cn/problem/B2167) · 普及−
-- [P3184 [USACO16DEC] Counting Haybales S](https://www.luogu.com.cn/problem/P3184) · 普及−
-- [B3613 图的存储与出边的排序](https://www.luogu.com.cn/problem/B3613) · 普及−
-- [P2239 [NOIP 2014 普及组] 螺旋矩阵](https://www.luogu.com.cn/problem/P2239) · 普及
-- [P1309 [NOIP 2011 普及组] 瑞士轮](https://www.luogu.com.cn/problem/P1309) · 普及
-- [P1259 黑白棋子的移动](https://www.luogu.com.cn/problem/P1259) · 普及
-- [P1541 [NOIP 2010 提高组] 乌龟棋](https://www.luogu.com.cn/problem/P1541) · 普及+/提高−
-
-**位运算基础**（13 题）
+**位运算基础**（10 题）
 
 - [B2034 计算 2 的幂](https://www.luogu.com.cn/problem/B2034) · 入门
 - [B3908 [语言月赛 202312] 异或构造题？](https://www.luogu.com.cn/problem/B3908) · 入门
@@ -115,137 +84,63 @@
 - [P1469 找筷子](https://www.luogu.com.cn/problem/P1469) · 普及−
 - [B3618 寻找团伙](https://www.luogu.com.cn/problem/B3618) · 普及−
 - [B3636 文字工作](https://www.luogu.com.cn/problem/B3636) · 普及−
-- [P2114 [NOI2014] 起床困难综合症](https://www.luogu.com.cn/problem/P2114) · 普及+/提高−
-- [P4310 绝世好题](https://www.luogu.com.cn/problem/P4310) · 普及+/提高−
-- [P17091 『lnOI-R1』三十四万一千七百九十九](https://www.luogu.com.cn/problem/P17091) · 省选/NOI−
 
-**数学基础：初等数论、集合、排列组合直觉**（35 题）
+**数学基础：初等数论、集合、排列组合直觉**（10 题）
 
+- [B4025 最大公约数](https://www.luogu.com.cn/problem/B4025) · 入门
 - [B4031 [语言月赛 202409] 始终](https://www.luogu.com.cn/problem/B4031) · 入门
-- [P1067 [NOIP 2009 普及组] 多项式输出](https://www.luogu.com.cn/problem/P1067) · 普及−
-- [P9748 [CSP-J 2023] 小苹果](https://www.luogu.com.cn/problem/P9748) · 普及−
-- [P2241 统计方形（数据加强版）](https://www.luogu.com.cn/problem/P2241) · 普及−
-- [P1157 组合的输出](https://www.luogu.com.cn/problem/P1157) · 普及−
-- [P1014 [NOIP 1999 普及组] Cantor 表](https://www.luogu.com.cn/problem/P1014) · 普及−
-- [P1029 [NOIP 2001 普及组] 最大公约数和最小公倍数问题](https://www.luogu.com.cn/problem/P1029) · 普及−
-- [P1072 [NOIP 2009 提高组] Hankson 的趣味题](https://www.luogu.com.cn/problem/P1072) · 普及−
-- [P1044 [NOIP 2003 普及组] 栈](https://www.luogu.com.cn/problem/P1044) · 普及−
-- [P2415 集合求和](https://www.luogu.com.cn/problem/P2415) · 普及−
-- [P1855 榨取kkksc03](https://www.luogu.com.cn/problem/P1855) · 普及−
-- [P1832 A+B Problem（再升级）](https://www.luogu.com.cn/problem/P1832) · 普及−
-- [P5514 [MtOI2019] 永夜的报应](https://www.luogu.com.cn/problem/P5514) · 普及−
+- [P1304 哥德巴赫猜想](https://www.luogu.com.cn/problem/P1304) · 入门
+- [B2085 第 n 小的质数](https://www.luogu.com.cn/problem/B2085) · 入门
+- [B2137 判决素数个数](https://www.luogu.com.cn/problem/B2137) · 入门
+- [P1888 三角函数](https://www.luogu.com.cn/problem/P1888) · 入门
+- [B3736 [信息与未来 2018] 最大公约数](https://www.luogu.com.cn/problem/B3736) · 入门
 - [P3383 【模板】线性筛素数](https://www.luogu.com.cn/problem/P3383) · 普及−
-- [P1075 [NOIP 2012 普及组] 质因数分解](https://www.luogu.com.cn/problem/P1075) · 普及−
-- [B4185 [中山市赛 2024/科大国创杯小学组 2023] 倍数子串/子串](https://www.luogu.com.cn/problem/B4185) · 普及−
-- [P1022 [NOIP 2000 普及组] 计算器的改良](https://www.luogu.com.cn/problem/P1022) · 普及
-- [P9750 [CSP-J 2023] 一元二次方程](https://www.luogu.com.cn/problem/P9750) · 普及
-- [P1023 [NOIP 2000 普及组] 税收与补贴问题](https://www.luogu.com.cn/problem/P1023) · 普及
-- [P2758 编辑距离](https://www.luogu.com.cn/problem/P2758) · 普及
-- [P2431 正妹吃月饼](https://www.luogu.com.cn/problem/P2431) · 普及
-- [P3811 【模板】模意义下的乘法逆元](https://www.luogu.com.cn/problem/P3811) · 普及
-- [P4549 【模板】裴蜀定理](https://www.luogu.com.cn/problem/P4549) · 普及
-- [P1313 [NOIP 2011 提高组] 计算系数](https://www.luogu.com.cn/problem/P1313) · 普及
-- [P1350 车的放置](https://www.luogu.com.cn/problem/P1350) · 普及
-- [P1680 奇怪的分组](https://www.luogu.com.cn/problem/P1680) · 普及
-- [B3901 [NICA #3] 星空（Easy Version）](https://www.luogu.com.cn/problem/B3901) · 普及
-- [P5239 回忆京都](https://www.luogu.com.cn/problem/P5239) · 普及
-- [P5520 [yLOI2019] 青原樱](https://www.luogu.com.cn/problem/P5520) · 普及
-- [P5691 [NOI2001] 方程的解数](https://www.luogu.com.cn/problem/P5691) · 普及+/提高−
-- [P1766 液体滴落](https://www.luogu.com.cn/problem/P1766) · 普及+/提高−
-- [P1082 [NOIP 2012 提高组] 同余方程](https://www.luogu.com.cn/problem/P1082) · 普及+/提高−
-- [P4071 [SDOI2016] 排列计数](https://www.luogu.com.cn/problem/P4071) · 普及+/提高−
-- [P2675 《瞿葩的数字游戏》T3-三角圣地](https://www.luogu.com.cn/problem/P2675) · 提高
-- [P3807 【模板】卢卡斯定理 / Lucas 定理](https://www.luogu.com.cn/problem/P3807) · 提高
+- [B3715 分解质因子 2](https://www.luogu.com.cn/problem/B3715) · 普及−
+- [B3871 [GESP202309 五级] 因数分解](https://www.luogu.com.cn/problem/B3871) · 普及−
 
-### 1 基础算法（227 题）
+### 1 基础算法（100 题）
 
-**排序：快排、归并排序、排序应用**（48 题）
+**排序：快排、归并排序、排序应用**（10 题）
 
 - [P1152 欢乐的跳](https://www.luogu.com.cn/problem/P1152) · 入门
-- [P7072 [CSP-J 2020] 直播获奖](https://www.luogu.com.cn/problem/P7072) · 普及−
-- [P14358 [CSP-J 2025] 座位](https://www.luogu.com.cn/problem/P14358) · 普及−
-- [P1088 [NOIP 2004 普及组] 火星人](https://www.luogu.com.cn/problem/P1088) · 普及−
-- [P1177 【模板】排序](https://www.luogu.com.cn/problem/P1177) · 普及−
+- [P1897 电梯里的尴尬](https://www.luogu.com.cn/problem/P1897) · 入门
+- [B2158 谁考了第 k 名](https://www.luogu.com.cn/problem/B2158) · 入门
+- [P1051 [NOIP 2005 提高组] 谁拿了最多奖学金](https://www.luogu.com.cn/problem/P1051) · 普及−
+- [P1059 [NOIP 2006 普及组] 明明的随机数](https://www.luogu.com.cn/problem/P1059) · 普及−
 - [P1068 [NOIP 2009 普及组] 分数线划定](https://www.luogu.com.cn/problem/P1068) · 普及−
+- [P1088 [NOIP 2004 普及组] 火星人](https://www.luogu.com.cn/problem/P1088) · 普及−
 - [P1093 [NOIP 2007 普及组] 奖学金](https://www.luogu.com.cn/problem/P1093) · 普及−
-- [P1104 生日](https://www.luogu.com.cn/problem/P1104) · 普及−
-- [P1271 【深基9.例1】选举学生会](https://www.luogu.com.cn/problem/P1271) · 普及−
-- [P2676 [USACO07DEC] Bookshelf B](https://www.luogu.com.cn/problem/P2676) · 普及−
-- [P1116 车厢重组](https://www.luogu.com.cn/problem/P1116) · 普及−
-- [P5143 攀爬者](https://www.luogu.com.cn/problem/P5143) · 普及−
-- [P1678 烦恼的高考志愿](https://www.luogu.com.cn/problem/P1678) · 普及−
-- [P2234 [HNOI2002] 营业额统计](https://www.luogu.com.cn/problem/P2234) · 普及−
-- [P1926 小书童——刷题大军](https://www.luogu.com.cn/problem/P1926) · 普及−
-- [P1223 排队接水](https://www.luogu.com.cn/problem/P1223) · 普及−
-- [P1803 凌乱的yyy / 线段覆盖](https://www.luogu.com.cn/problem/P1803) · 普及−
 - [P1094 [NOIP 2007 普及组] 纪念品分组](https://www.luogu.com.cn/problem/P1094) · 普及−
-- [P4995 跳跳！](https://www.luogu.com.cn/problem/P4995) · 普及−
-- [P2695 骑士的工作](https://www.luogu.com.cn/problem/P2695) · 普及−
-- [P1158 [NOIP 2010 普及组] 导弹拦截](https://www.luogu.com.cn/problem/P1158) · 普及
-- [P1056 [NOIP 2008 普及组] 排座椅](https://www.luogu.com.cn/problem/P1056) · 普及
-- [P1227 [JSOI2008] 完美的对称](https://www.luogu.com.cn/problem/P1227) · 普及
-- [P2434 [SDOI2005] 区间](https://www.luogu.com.cn/problem/P2434) · 普及
-- [P3871 [TJOI2010] 中位数](https://www.luogu.com.cn/problem/P3871) · 普及
-- [P5682 [CSP-J 2019 江西] 次大值](https://www.luogu.com.cn/problem/P5682) · 普及
-- [P7910 [CSP-J 2021] 插入排序](https://www.luogu.com.cn/problem/P7910) · 普及
-- [P2370 yyy2015c01 的 U 盘](https://www.luogu.com.cn/problem/P2370) · 普及
-- [P2920 [USACO08NOV] Time Management S](https://www.luogu.com.cn/problem/P2920) · 普及
-- [P1650 [ICPC 2004 Shanghai R] 田忌赛马](https://www.luogu.com.cn/problem/P1650) · 普及
-- [P11232 [CSP-S 2024] 超速检测](https://www.luogu.com.cn/problem/P11232) · 普及+/提高−
-- [P1012 [NOIP 1998 提高组] 拼数](https://www.luogu.com.cn/problem/P1012) · 普及+/提高−
-- [P4165 [SCOI2007] 组队](https://www.luogu.com.cn/problem/P4165) · 普及+/提高−
-- [P1631 序列合并](https://www.luogu.com.cn/problem/P1631) · 普及+/提高−
-- [P1417 烹调方案](https://www.luogu.com.cn/problem/P1417) · 普及+/提高−
-- [P3985 不开心的金明](https://www.luogu.com.cn/problem/P3985) · 普及+/提高−
-- [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
-- [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
-- [P1557 Kruscal的加法](https://www.luogu.com.cn/problem/P1557) · 普及+/提高−
-- [P1655 小朋友的球](https://www.luogu.com.cn/problem/P1655) · 普及+/提高−
-- [P1727 计算π](https://www.luogu.com.cn/problem/P1727) · 普及+/提高−
-- [P1729 计算e](https://www.luogu.com.cn/problem/P1729) · 普及+/提高−
-- [P1932 A+B  A-B  A*B  A/B A%B Problem](https://www.luogu.com.cn/problem/P1932) · 普及+/提高−
-- [P1945 无边的网格](https://www.luogu.com.cn/problem/P1945) · 普及+/提高−
-- [P1974 基因聚合](https://www.luogu.com.cn/problem/P1974) · 普及+/提高−
-- [P1982 [NOIP 2013 普及组] 小朋友的数字](https://www.luogu.com.cn/problem/P1982) · 普及+/提高−
-- [P2123 皇后游戏](https://www.luogu.com.cn/problem/P2123) · 提高
-- [P3619 魔法](https://www.luogu.com.cn/problem/P3619) · 提高
+- [P1097 [NOIP 2007 提高组] 统计数字](https://www.luogu.com.cn/problem/P1097) · 普及−
 
-**整数二分与浮点二分**（31 题）
+**整数二分与浮点二分**（10 题）
 
-- [P2249 【深基13.例1】查找](https://www.luogu.com.cn/problem/P2249) · 普及−
-- [P1873 [COCI 2011/2012 #5] EKO / 砍树](https://www.luogu.com.cn/problem/P1873) · 普及−
-- [P1258 小车问题](https://www.luogu.com.cn/problem/P1258) · 普及−
-- [P1824 [USACO05FEB] 进击的奶牛 Aggressive Cows G](https://www.luogu.com.cn/problem/P1824) · 普及−
+- [P1024 [NOIP 2001 提高组] 一元三次方程求解](https://www.luogu.com.cn/problem/P1024) · 普及−
+- [P1102 A-B 数对](https://www.luogu.com.cn/problem/P1102) · 普及−
+- [P1147 连续正整数和](https://www.luogu.com.cn/problem/P1147) · 普及−
 - [P1163 银行贷款](https://www.luogu.com.cn/problem/P1163) · 普及−
-- [P2678 [NOIP 2015 提高组] 跳石头](https://www.luogu.com.cn/problem/P2678) · 普及
-- [P2440 木材加工](https://www.luogu.com.cn/problem/P2440) · 普及
-- [P3743 小鸟的设备](https://www.luogu.com.cn/problem/P3743) · 普及
-- [P1281 [CERC1998] 书的复制](https://www.luogu.com.cn/problem/P1281) · 普及
-- [P1570 KC 喝咖啡](https://www.luogu.com.cn/problem/P1570) · 普及
-- [P1577 切绳子](https://www.luogu.com.cn/problem/P1577) · 普及
-- [P1843 奶牛晒衣服](https://www.luogu.com.cn/problem/P1843) · 普及
-- [P1883 【模板】三分 / 函数 / [ICPC 2010 Chengdu R] Error Curves](https://www.luogu.com.cn/problem/P1883) · 普及
-- [P2855 [USACO06DEC] River Hopscotch S](https://www.luogu.com.cn/problem/P2855) · 普及
-- [P4058 [Code+#1] 木材](https://www.luogu.com.cn/problem/P4058) · 普及
-- [P3853 [TJOI2007] 路标设置](https://www.luogu.com.cn/problem/P3853) · 普及
-- [P7075 [CSP-S 2020] 儒略日](https://www.luogu.com.cn/problem/P7075) · 普及+/提高−
-- [P4343 [SHOI2015] 自动刷题机](https://www.luogu.com.cn/problem/P4343) · 普及+/提高−
-- [P5815 [CQOI2010] 扑克牌](https://www.luogu.com.cn/problem/P5815) · 普及+/提高−
-- [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
-- [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
-- [P1557 Kruscal的加法](https://www.luogu.com.cn/problem/P1557) · 普及+/提高−
-- [P1655 小朋友的球](https://www.luogu.com.cn/problem/P1655) · 普及+/提高−
-- [P1727 计算π](https://www.luogu.com.cn/problem/P1727) · 普及+/提高−
-- [P1729 计算e](https://www.luogu.com.cn/problem/P1729) · 普及+/提高−
-- [P1932 A+B  A-B  A*B  A/B A%B Problem](https://www.luogu.com.cn/problem/P1932) · 普及+/提高−
-- [P1945 无边的网格](https://www.luogu.com.cn/problem/P1945) · 普及+/提高−
-- [P1974 基因聚合](https://www.luogu.com.cn/problem/P1974) · 普及+/提高−
-- [P1982 [NOIP 2013 普及组] 小朋友的数字](https://www.luogu.com.cn/problem/P1982) · 普及+/提高−
-- [CF912E Prime Gift](https://www.luogu.com.cn/problem/CF912E) · 省选/NOI−
-- [P3517 [POI 2011] WYK-Plot](https://www.luogu.com.cn/problem/P3517) · NOI/NOI+/CTSC
+- [P1258 小车问题](https://www.luogu.com.cn/problem/P1258) · 普及−
+- [P1296 奶牛的耳语](https://www.luogu.com.cn/problem/P1296) · 普及−
+- [P1571 眼红的 Medusa](https://www.luogu.com.cn/problem/P1571) · 普及−
+- [P1678 烦恼的高考志愿](https://www.luogu.com.cn/problem/P1678) · 普及−
+- [P1733 猜数（IO交互版）](https://www.luogu.com.cn/problem/P1733) · 普及−
+- [P1638 逛画展](https://www.luogu.com.cn/problem/P1638) · 普及
 
 **答案二分**（10 题）
 
+- [P1337 [JSOI2004] 平衡点 / 吊打XXX](https://www.luogu.com.cn/problem/P1337) · 提高
+- [P1486 [NOI2004] 郁闷的出纳员](https://www.luogu.com.cn/problem/P1486) · 提高
+- [P1528 切蛋糕【疑似错题】](https://www.luogu.com.cn/problem/P1528) · 提高
+- [P1533 可怜的狗狗](https://www.luogu.com.cn/problem/P1533) · 提高
+- [P1565 牛宫](https://www.luogu.com.cn/problem/P1565) · 提高
+- [P1574 超级数](https://www.luogu.com.cn/problem/P1574) · 提高
+- [P1642 规划](https://www.luogu.com.cn/problem/P1642) · 提高
+- [P1663 山](https://www.luogu.com.cn/problem/P1663) · 提高
+- [P1768 天路](https://www.luogu.com.cn/problem/P1768) · 提高
+- [P1783 海滩防御](https://www.luogu.com.cn/problem/P1783) · 提高
+
+**高精度加减乘除**（10 题）
+
 - [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
 - [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
 - [P1557 Kruscal的加法](https://www.luogu.com.cn/problem/P1557) · 普及+/提高−
@@ -257,99 +152,31 @@
 - [P1974 基因聚合](https://www.luogu.com.cn/problem/P1974) · 普及+/提高−
 - [P1982 [NOIP 2013 普及组] 小朋友的数字](https://www.luogu.com.cn/problem/P1982) · 普及+/提高−
 
-**高精度加减乘除**（33 题）
-
-- [P1781 宇宙总统](https://www.luogu.com.cn/problem/P1781) · 普及−
-- [P1255 数楼梯](https://www.luogu.com.cn/problem/P1255) · 普及−
-- [P1601 高精度加法](https://www.luogu.com.cn/problem/P1601) · 普及−
-- [P1303 A*B Problem](https://www.luogu.com.cn/problem/P1303) · 普及−
-- [P2142 高精度减法](https://www.luogu.com.cn/problem/P2142) · 普及−
-- [P1009 [NOIP 1998 普及组] 阶乘之和](https://www.luogu.com.cn/problem/P1009) · 普及−
-- [P1480 A/B Problem（高精度除法Ⅰ）](https://www.luogu.com.cn/problem/P1480) · 普及−
-- [P1591 阶乘数码](https://www.luogu.com.cn/problem/P1591) · 普及−
-- [P4282 [AHOI2008] 计算器](https://www.luogu.com.cn/problem/P4282) · 普及−
-- [P1015 [NOIP 1999 普及组] 回文数](https://www.luogu.com.cn/problem/P1015) · 普及−
-- [P2005 A/B Problem II](https://www.luogu.com.cn/problem/P2005) · 普及
-- [P1249 最大乘积](https://www.luogu.com.cn/problem/P1249) · 普及
-- [P1045 [NOIP 2003 普及组] 麦森数](https://www.luogu.com.cn/problem/P1045) · 普及
-- [P3182 [HAOI2016] 放棋子](https://www.luogu.com.cn/problem/P3182) · 普及
-- [P1096 [NOIP 2007 普及组] Hanoi 双塔问题](https://www.luogu.com.cn/problem/P1096) · 普及
-- [P2529 [SHOI2001] 击鼓传花](https://www.luogu.com.cn/problem/P2529) · 普及+/提高−
-- [P2557 [AHOI2002] 芝麻开门](https://www.luogu.com.cn/problem/P2557) · 普及+/提高−
-- [P1982 [NOIP 2013 普及组] 小朋友的数字](https://www.luogu.com.cn/problem/P1982) · 普及+/提高−
-- [P2312 [NOIP 2014 提高组] 解方程](https://www.luogu.com.cn/problem/P2312) · 普及+/提高−
-- [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
-- [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
-- [P1557 Kruscal的加法](https://www.luogu.com.cn/problem/P1557) · 普及+/提高−
-- [P1655 小朋友的球](https://www.luogu.com.cn/problem/P1655) · 普及+/提高−
-- [P1727 计算π](https://www.luogu.com.cn/problem/P1727) · 普及+/提高−
-- [P1729 计算e](https://www.luogu.com.cn/problem/P1729) · 普及+/提高−
-- [P1932 A+B  A-B  A*B  A/B A%B Problem](https://www.luogu.com.cn/problem/P1932) · 普及+/提高−
-- [P1945 无边的网格](https://www.luogu.com.cn/problem/P1945) · 普及+/提高−
-- [P1974 基因聚合](https://www.luogu.com.cn/problem/P1974) · 普及+/提高−
-- [P1050 [NOIP 2005 普及组] 循环](https://www.luogu.com.cn/problem/P1050) · 提高
-- [P2152 [SDOI2009] SuperGCD](https://www.luogu.com.cn/problem/P2152) · 提高
-- [P2609 [ZJOI2012] 数列](https://www.luogu.com.cn/problem/P2609) · 提高
-- [P1080 [NOIP 2012 提高组] 国王游戏](https://www.luogu.com.cn/problem/P1080) · 提高
-- [P2293 [HNOI2004] 高精度开根](https://www.luogu.com.cn/problem/P2293) · 省选/NOI−
-
-**前缀和与差分（一维/二维）**（42 题）
+**前缀和与差分（一维/二维）**（10 题）
 
 - [P1614 爱与愁的心痛](https://www.luogu.com.cn/problem/P1614) · 入门
 - [P3717 [AHOI2017初中组] cover](https://www.luogu.com.cn/problem/P3717) · 入门
-- [P3397 地毯](https://www.luogu.com.cn/problem/P3397) · 普及−
-- [P8218 【深进1.例1】求区间和](https://www.luogu.com.cn/problem/P8218) · 普及−
-- [P2367 语文成绩](https://www.luogu.com.cn/problem/P2367) · 普及−
-- [P2004 领地选择](https://www.luogu.com.cn/problem/P2004) · 普及−
 - [P1077 [NOIP 2012 普及组] 摆花](https://www.luogu.com.cn/problem/P1077) · 普及−
-- [P9749 [CSP-J 2023] 公路](https://www.luogu.com.cn/problem/P9749) · 普及−
 - [P1115 最大子段和](https://www.luogu.com.cn/problem/P1115) · 普及−
-- [P1147 连续正整数和](https://www.luogu.com.cn/problem/P1147) · 普及−
 - [P1387 最大正方形](https://www.luogu.com.cn/problem/P1387) · 普及−
 - [P1569 [USACO11FEB] Generic Cow Protests](https://www.luogu.com.cn/problem/P1569) · 普及−
+- [P2004 领地选择](https://www.luogu.com.cn/problem/P2004) · 普及−
 - [P1204 [USACO1.2] 挤牛奶 Milking Cows](https://www.luogu.com.cn/problem/P1204) · 普及−
 - [P1481 魔族密码](https://www.luogu.com.cn/problem/P1481) · 普及−
-- [P1627 [CQOI2009] 中位数](https://www.luogu.com.cn/problem/P1627) · 普及
-- [P1182 数列分段 Section II](https://www.luogu.com.cn/problem/P1182) · 普及
-- [P1083 [NOIP 2012 提高组] 借教室](https://www.luogu.com.cn/problem/P1083) · 普及
-- [P1314 [NOIP 2011 提高组] 聪明的质监员](https://www.luogu.com.cn/problem/P1314) · 普及
-- [P2390 地标访问](https://www.luogu.com.cn/problem/P2390) · 普及
-- [P6473 [NOI Online #2 入门组] 未了](https://www.luogu.com.cn/problem/P6473) · 普及
-- [P3406 海底高铁](https://www.luogu.com.cn/problem/P3406) · 普及
-- [P2879 [USACO07JAN] Tallest Cow S](https://www.luogu.com.cn/problem/P2879) · 普及
-- [P2280 [HNOI2003] 激光炸弹](https://www.luogu.com.cn/problem/P2280) · 普及
-- [P1719 最大加权矩形](https://www.luogu.com.cn/problem/P1719) · 普及
-- [P2904 [USACO08MAR] River Crossing S](https://www.luogu.com.cn/problem/P2904) · 普及
-- [P2513 [HAOI2009] 逆序对数列](https://www.luogu.com.cn/problem/P2513) · 普及
-- [P5019 [NOIP 2018 提高组] 铺设道路](https://www.luogu.com.cn/problem/P5019) · 普及
-- [P1865 A % B Problem](https://www.luogu.com.cn/problem/P1865) · 普及
-- [P2822 [NOIP 2016 提高组] 组合数问题](https://www.luogu.com.cn/problem/P2822) · 普及
-- [P2119 [NOIP 2016 普及组] 魔法阵](https://www.luogu.com.cn/problem/P2119) · 普及+/提高−
-- [P2671 [NOIP 2015 普及组] 求和](https://www.luogu.com.cn/problem/P2671) · 普及+/提高−
-- [P6069 『MdOI R1』Group](https://www.luogu.com.cn/problem/P6069) · 普及+/提高−
-- [P2882 [USACO07MAR] Face The Right Way G](https://www.luogu.com.cn/problem/P2882) · 普及+/提高−
-- [P3368 【模板】树状数组 2](https://www.luogu.com.cn/problem/P3368) · 普及+/提高−
-- [P4552 [Poetize6] IncDec Sequence](https://www.luogu.com.cn/problem/P4552) · 普及+/提高−
-- [P2679 [NOIP 2015 提高组] 子串](https://www.luogu.com.cn/problem/P2679) · 普及+/提高−
-- [P3017 [USACO11MAR] Brownie Slicing G](https://www.luogu.com.cn/problem/P3017) · 提高
-- [P4155 [SCOI2015] 国旗计划](https://www.luogu.com.cn/problem/P4155) · 提高
-- [P3694 邦邦的大合唱站队](https://www.luogu.com.cn/problem/P3694) · 提高
-- [P10453 七夕祭](https://www.luogu.com.cn/problem/P10453) · 提高
-- [P4484 [BJWC2018] 最长上升子序列](https://www.luogu.com.cn/problem/P4484) · 提高+/省选−
-- [P14537 [OII 2025] 双色金字塔 / Piramide bicolore](https://www.luogu.com.cn/problem/P14537) · 省选/NOI−
+- [P1496 火烧赤壁](https://www.luogu.com.cn/problem/P1496) · 普及−
 
 **双指针算法（同向/相向）**（10 题）
 
-- [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
-- [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
-- [P1557 Kruscal的加法](https://www.luogu.com.cn/problem/P1557) · 普及+/提高−
-- [P1655 小朋友的球](https://www.luogu.com.cn/problem/P1655) · 普及+/提高−
-- [P1727 计算π](https://www.luogu.com.cn/problem/P1727) · 普及+/提高−
-- [P1729 计算e](https://www.luogu.com.cn/problem/P1729) · 普及+/提高−
-- [P1932 A+B  A-B  A*B  A/B A%B Problem](https://www.luogu.com.cn/problem/P1932) · 普及+/提高−
-- [P1945 无边的网格](https://www.luogu.com.cn/problem/P1945) · 普及+/提高−
-- [P1974 基因聚合](https://www.luogu.com.cn/problem/P1974) · 普及+/提高−
-- [P1982 [NOIP 2013 普及组] 小朋友的数字](https://www.luogu.com.cn/problem/P1982) · 普及+/提高−
+- [P1381 单词背诵](https://www.luogu.com.cn/problem/P1381) · 普及+/提高−
+- [P1668 [USACO04DEC] Cleaning Shifts S](https://www.luogu.com.cn/problem/P1668) · 普及+/提高−
+- [P1736 创意吃鱼法](https://www.luogu.com.cn/problem/P1736) · 普及+/提高−
+- [P2564 [SCOI2009] 生日礼物](https://www.luogu.com.cn/problem/P2564) · 普及+/提高−
+- [P2652 同花顺](https://www.luogu.com.cn/problem/P2652) · 普及+/提高−
+- [P2698 [USACO12MAR] Flowerpot S](https://www.luogu.com.cn/problem/P2698) · 普及+/提高−
+- [P3069 [USACO13JAN] Cow Lineup G](https://www.luogu.com.cn/problem/P3069) · 普及+/提高−
+- [P3173 [HAOI2009] 巧克力](https://www.luogu.com.cn/problem/P3173) · 普及+/提高−
+- [P3522 [POI 2011] TEM-Temperature](https://www.luogu.com.cn/problem/P3522) · 普及+/提高−
+- [P4805 [CCC 2016] 合并饭团](https://www.luogu.com.cn/problem/P4805) · 普及+/提高−
 
 **位运算：lowbit 与状态压缩基础**（10 题）
 
@@ -364,18 +191,10 @@
 - [P4979 矿洞：坍塌](https://www.luogu.com.cn/problem/P4979) · 普及+/提高−
 - [P1074 [NOIP 2009 提高组] 靶形数独](https://www.luogu.com.cn/problem/P1074) · 提高
 
-**离散化**（23 题）
+**离散化**（10 题）
 
-- [P1496 火烧赤壁](https://www.luogu.com.cn/problem/P1496) · 普及−
-- [P1904 天际线](https://www.luogu.com.cn/problem/P1904) · 普及−
-- [P1774 最接近神的人](https://www.luogu.com.cn/problem/P1774) · 普及
-- [P3029 [USACO11NOV] Cow Lineup S](https://www.luogu.com.cn/problem/P3029) · 普及
-- [P2804 神秘数字](https://www.luogu.com.cn/problem/P2804) · 普及+/提高−
-- [P5937 [CEOI 1999] Parity Game](https://www.luogu.com.cn/problem/P5937) · 普及+/提高−
-- [P13825 【模板】线段树 1.5](https://www.luogu.com.cn/problem/P13825) · 普及+/提高−
-- [P1052 [NOIP 2005 提高组] 过河](https://www.luogu.com.cn/problem/P1052) · 普及+/提高−
-- [P10865 [HBCPC2024] Genshin Impact Startup Forbidden III](https://www.luogu.com.cn/problem/P10865) · 普及+/提高−
 - [P1020 [NOIP 1999 提高组] 导弹拦截](https://www.luogu.com.cn/problem/P1020) · 普及+/提高−
+- [P1052 [NOIP 2005 提高组] 过河](https://www.luogu.com.cn/problem/P1052) · 普及+/提高−
 - [P1637 三元上升子序列](https://www.luogu.com.cn/problem/P1637) · 普及+/提高−
 - [P1884 [USACO12FEB] Overplanting S](https://www.luogu.com.cn/problem/P1884) · 普及+/提高−
 - [P1955 [NOI2015] 程序自动分析](https://www.luogu.com.cn/problem/P1955) · 普及+/提高−
@@ -384,43 +203,38 @@
 - [P2205 [USACO13JAN] 刷墙 Painting the Fence S](https://www.luogu.com.cn/problem/P2205) · 普及+/提高−
 - [P2318 [HNOI2005] 虚拟内存](https://www.luogu.com.cn/problem/P2318) · 普及+/提高−
 - [P2343 宝石管理系统](https://www.luogu.com.cn/problem/P2343) · 普及+/提高−
-- [P4375 [USACO18OPEN] Out of Sorts G](https://www.luogu.com.cn/problem/P4375) · 提高
-- [P1966 [NOIP 2013 提高组] 火柴排队](https://www.luogu.com.cn/problem/P1966) · 提高
-- [P2127 序列排序](https://www.luogu.com.cn/problem/P2127) · 提高
-- [P7562 [JOISC 2021] イベント巡り 2 (Event Hopping 2) (Day4)](https://www.luogu.com.cn/problem/P7562) · 省选/NOI−
-- [P4168 [Violet] 蒲公英](https://www.luogu.com.cn/problem/P4168) · 省选/NOI−
 
 **区间合并**（10 题）
 
-- [P11265 【模板】静态区间半群查询](https://www.luogu.com.cn/problem/P11265) · 提高
-- [P6240 好吃的题目](https://www.luogu.com.cn/problem/P6240) · 提高+/省选−
-- [P7482 不条理狂诗曲](https://www.luogu.com.cn/problem/P7482) · 提高+/省选−
-- [P3246 [HNOI2016] 序列](https://www.luogu.com.cn/problem/P3246) · 省选/NOI−
-- [P6009 [USACO20JAN] Non-Decreasing Subsequences P](https://www.luogu.com.cn/problem/P6009) · 省选/NOI−
-- [P7811 [JRKSJ R2] 你的名字。](https://www.luogu.com.cn/problem/P7811) · 省选/NOI−
-- [P11348 [KTSC 2023 R2] 团队建设](https://www.luogu.com.cn/problem/P11348) · 省选/NOI−
-- [P11364 [NOIP2024] 树上查询](https://www.luogu.com.cn/problem/P11364) · 省选/NOI−
-- [P11406 [RMI 2020] 零和 / Sum Zero](https://www.luogu.com.cn/problem/P11406) · 省选/NOI−
-- [P11882 [RMI 2024] 彩虹糖 / Skittlez](https://www.luogu.com.cn/problem/P11882) · 省选/NOI−
+- [P1904 天际线](https://www.luogu.com.cn/problem/P1904) · 普及−
+- [P3028 [USACO10OCT] Soda Machine G](https://www.luogu.com.cn/problem/P3028) · 普及−
+- [P1193 洛谷团队训练 VS 传统团队训练](https://www.luogu.com.cn/problem/P1193) · 普及
+- [P1327 数列排序](https://www.luogu.com.cn/problem/P1327) · 普及
+- [P1360 [USACO07MAR] Gold Balanced Lineup G](https://www.luogu.com.cn/problem/P1360) · 普及
+- [P1774 最接近神的人](https://www.luogu.com.cn/problem/P1774) · 普及
+- [P1908 逆序对](https://www.luogu.com.cn/problem/P1908) · 普及
+- [P1975 [国家集训队] 排队](https://www.luogu.com.cn/problem/P1975) · 普及
+- [P2220 [HAOI2012] 容易题](https://www.luogu.com.cn/problem/P2220) · 普及
+- [P2286 [HNOI2004] 宠物收养场](https://www.luogu.com.cn/problem/P2286) · 普及
 
 **RMQ 区间最值查询**（10 题）
 
-- [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
-- [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
-- [P1557 Kruscal的加法](https://www.luogu.com.cn/problem/P1557) · 普及+/提高−
-- [P1655 小朋友的球](https://www.luogu.com.cn/problem/P1655) · 普及+/提高−
-- [P1727 计算π](https://www.luogu.com.cn/problem/P1727) · 普及+/提高−
-- [P1729 计算e](https://www.luogu.com.cn/problem/P1729) · 普及+/提高−
-- [P1932 A+B  A-B  A*B  A/B A%B Problem](https://www.luogu.com.cn/problem/P1932) · 普及+/提高−
-- [P1945 无边的网格](https://www.luogu.com.cn/problem/P1945) · 普及+/提高−
-- [P1974 基因聚合](https://www.luogu.com.cn/problem/P1974) · 普及+/提高−
-- [P1982 [NOIP 2013 普及组] 小朋友的数字](https://www.luogu.com.cn/problem/P1982) · 普及+/提高−
+- [P1198 [JSOI2008] 最大数](https://www.luogu.com.cn/problem/P1198) · 普及+/提高−
+- [P1725 琪露诺](https://www.luogu.com.cn/problem/P1725) · 普及+/提高−
+- [P1997 faebdc 的烦恼](https://www.luogu.com.cn/problem/P1997) · 普及+/提高−
+- [P2216 [HAOI2007] 理想的正方形](https://www.luogu.com.cn/problem/P2216) · 普及+/提高−
+- [P2219 [HAOI2007] 修筑绿化带](https://www.luogu.com.cn/problem/P2219) · 提高
+- [P2471 [SCOI2007] 降雨量](https://www.luogu.com.cn/problem/P2471) · 提高
+- [P3124 [USACO15OPEN] Trapped in the Haybales S](https://www.luogu.com.cn/problem/P3124) · 提高
+- [P3127 [USACO15OPEN] Trapped in the Haybales G](https://www.luogu.com.cn/problem/P3127) · 提高
+- [P3794 签到题IV](https://www.luogu.com.cn/problem/P3794) · 提高
+- [P5012 水の数列](https://www.luogu.com.cn/problem/P5012) · 提高
 
-### 2 数据结构（402 题）
+### 2 数据结构（286 题）
 
 #### 线性结构
 
-**链表与邻接表**（13 题）
+**链表与邻接表**（10 题）
 
 - [P1996 约瑟夫问题](https://www.luogu.com.cn/problem/P1996) · 普及−
 - [B3630 排队顺序](https://www.luogu.com.cn/problem/B3630) · 普及−
@@ -432,102 +246,64 @@
 - [P2776 [SDOI2007] 小组队列](https://www.luogu.com.cn/problem/P2776) · 普及
 - [B4324 【模板】双向链表](https://www.luogu.com.cn/problem/B4324) · 普及
 - [B4533 [信息与未来 2026] 旅行计划](https://www.luogu.com.cn/problem/B4533) · 普及
-- [P7912 [CSP-J 2021] 小熊的果篮](https://www.luogu.com.cn/problem/P7912) · 普及+/提高−
-- [P1792 [国家集训队] 种树](https://www.luogu.com.cn/problem/P1792) · 提高
-- [P1484 种树](https://www.luogu.com.cn/problem/P1484) · 提高
 
-**栈与队列**（20 题）
+**栈与队列**（10 题）
 
-- [P1897 电梯里的尴尬](https://www.luogu.com.cn/problem/P1897) · 入门
-- [P5661 [CSP-J 2019] 公交换乘](https://www.luogu.com.cn/problem/P5661) · 普及−
-- [P1540 [NOIP 2010 提高组] 机器翻译](https://www.luogu.com.cn/problem/P1540) · 普及−
-- [P4715 【深基16.例1】淘汰赛](https://www.luogu.com.cn/problem/P4715) · 普及−
-- [P1443 马的遍历](https://www.luogu.com.cn/problem/P1443) · 普及−
-- [P1162 填涂颜色](https://www.luogu.com.cn/problem/P1162) · 普及−
-- [P1296 奶牛的耳语](https://www.luogu.com.cn/problem/P1296) · 普及−
-- [P1588 [USACO07OPEN] Catch That Cow S](https://www.luogu.com.cn/problem/P1588) · 普及−
-- [P1746 离开中山路](https://www.luogu.com.cn/problem/P1746) · 普及−
-- [P1996 约瑟夫问题](https://www.luogu.com.cn/problem/P1996) · 普及−
-- [P2952 [USACO09OPEN] Cow Line S](https://www.luogu.com.cn/problem/P2952) · 普及−
-- [P2058 [NOIP 2016 普及组] 海港](https://www.luogu.com.cn/problem/P2058) · 普及
-- [P2278 [HNOI2003] 操作系统](https://www.luogu.com.cn/problem/P2278) · 普及
-- [P1629 邮递员送信](https://www.luogu.com.cn/problem/P1629) · 普及
-- [P4554 小明的游戏](https://www.luogu.com.cn/problem/P4554) · 普及
-- [P1141 01迷宫](https://www.luogu.com.cn/problem/P1141) · 普及
-- [P7913 [CSP-S 2021] 廊桥分配](https://www.luogu.com.cn/problem/P7913) · 普及+/提高−
-- [P6033 [NOIP 2004 提高组] 合并果子 加强版](https://www.luogu.com.cn/problem/P6033) · 普及+/提高−
-- [P3611 [USACO17JAN] Cow Dance Show S](https://www.luogu.com.cn/problem/P3611) · 普及+/提高−
-- [P2827 [NOIP 2016 提高组] 蚯蚓](https://www.luogu.com.cn/problem/P2827) · 提高
+- [P1573 栈的操作](https://www.luogu.com.cn/problem/P1573) · 暂无评定
+- [P1427 小鱼的数字游戏](https://www.luogu.com.cn/problem/P1427) · 入门
+- [P1739 表达式括号匹配](https://www.luogu.com.cn/problem/P1739) · 入门
+- [P2084 进制转换](https://www.luogu.com.cn/problem/P2084) · 入门
+- [P1165 日志分析](https://www.luogu.com.cn/problem/P1165) · 普及−
+- [P1241 括号序列](https://www.luogu.com.cn/problem/P1241) · 普及−
+- [P1449 后缀表达式](https://www.luogu.com.cn/problem/P1449) · 普及−
+- [P1981 [NOIP 2013 普及组] 表达式求值](https://www.luogu.com.cn/problem/P1981) · 普及−
+- [B2165 括号匹配](https://www.luogu.com.cn/problem/B2165) · 普及−
+- [P3056 [USACO12NOV] Clumsy Cows S](https://www.luogu.com.cn/problem/P3056) · 普及−
 
-**单调栈与单调队列**（24 题）
+**单调栈与单调队列**（10 题）
 
-- [P1638 逛画展](https://www.luogu.com.cn/problem/P1638) · 普及
-- [P1886 【模板】单调队列 / 滑动窗口](https://www.luogu.com.cn/problem/P1886) · 普及
-- [P1440 求m区间内的最小值](https://www.luogu.com.cn/problem/P1440) · 普及
-- [P5788 【模板】单调栈](https://www.luogu.com.cn/problem/P5788) · 普及
-- [P1901 发射站](https://www.luogu.com.cn/problem/P1901) · 普及
-- [P1714 切蛋糕](https://www.luogu.com.cn/problem/P1714) · 普及
-- [P7167 [eJOI 2020] Fountain (Day1)](https://www.luogu.com.cn/problem/P7167) · 普及+/提高−
-- [P1198 [JSOI2008] 最大数](https://www.luogu.com.cn/problem/P1198) · 普及+/提高−
-- [P2216 [HAOI2007] 理想的正方形](https://www.luogu.com.cn/problem/P2216) · 普及+/提高−
-- [P2564 [SCOI2009] 生日礼物](https://www.luogu.com.cn/problem/P2564) · 普及+/提高−
-- [P4147 玉蟾宫](https://www.luogu.com.cn/problem/P4147) · 普及+/提高−
-- [P1776 宝物筛选](https://www.luogu.com.cn/problem/P1776) · 普及+/提高−
-- [P3957 [NOIP 2017 普及组] 跳房子](https://www.luogu.com.cn/problem/P3957) · 提高
-- [P3509 [POI 2010] ZAB-Frog](https://www.luogu.com.cn/problem/P3509) · 提高
-- [P1099 [NOIP 2007 提高组] 树网的核](https://www.luogu.com.cn/problem/P1099) · 提高
-- [P1782 旅行商的背包](https://www.luogu.com.cn/problem/P1782) · 提高
-- [P1070 [NOIP 2009 普及组] 道路游戏](https://www.luogu.com.cn/problem/P1070) · 提高
 - [P1295 [TJOI2011] 书架](https://www.luogu.com.cn/problem/P1295) · 提高
-- [P1545 [USACO04DEC] Dividing the Path G](https://www.luogu.com.cn/problem/P1545) · 提高
-- [P2219 [HAOI2007] 修筑绿化带](https://www.luogu.com.cn/problem/P2219) · 提高
-- [P2254 [NOI2005] 瑰丽华尔兹](https://www.luogu.com.cn/problem/P2254) · 提高
-- [P2569 [SCOI2010] 股票交易](https://www.luogu.com.cn/problem/P2569) · 提高
-- [P2885 [USACO07NOV] Telephone Wire G](https://www.luogu.com.cn/problem/P2885) · 提高
-- [P2950 [USACO09OPEN] Bovine Embroidery G](https://www.luogu.com.cn/problem/P2950) · 提高
+- [P2209 [USACO13OPEN] Fuel Economy S](https://www.luogu.com.cn/problem/P2209) · 提高
+- [P2897 [USACO08JAN] Artificial Lake G](https://www.luogu.com.cn/problem/P2897) · 提高
+- [P3400 仓鼠窝](https://www.luogu.com.cn/problem/P3400) · 提高
+- [P3503 [POI 2010] KLO-Blocks](https://www.luogu.com.cn/problem/P3503) · 提高
+- [P5300 [GXOI/GZOI2019] 与或和](https://www.luogu.com.cn/problem/P5300) · 提高
+- [P5648 Mivik的神力](https://www.luogu.com.cn/problem/P5648) · 提高
+- [P5927 [JSOI2010] 下棋问题](https://www.luogu.com.cn/problem/P5927) · 提高
+- [P6198 [EER1] 单调栈](https://www.luogu.com.cn/problem/P6198) · 提高
+- [P6283 [USACO20OPEN] The Moo Particle S](https://www.luogu.com.cn/problem/P6283) · 提高
 
 **Hash 表**（10 题）
 
 - [P1225 [CEOI 1999] 黑白棋游戏](https://www.luogu.com.cn/problem/P1225) · 普及+/提高−
 - [P1333 瑞瑞的木棍](https://www.luogu.com.cn/problem/P1333) · 普及+/提高−
 - [P1379 八数码难题](https://www.luogu.com.cn/problem/P1379) · 普及+/提高−
-- [P1381 单词背诵](https://www.luogu.com.cn/problem/P1381) · 普及+/提高−
 - [P1470 [IOI 1996 / USACO2.3] 最长前缀 Longest Prefix](https://www.luogu.com.cn/problem/P1470) · 普及+/提高−
 - [P1688 新单词接龙问题](https://www.luogu.com.cn/problem/P1688) · 普及+/提高−
 - [P1872 回文串计数](https://www.luogu.com.cn/problem/P1872) · 普及+/提高−
 - [P1949 [NOI2001] 聪明的打字员](https://www.luogu.com.cn/problem/P1949) · 普及+/提高−
-- [P1955 [NOI2015] 程序自动分析](https://www.luogu.com.cn/problem/P1955) · 普及+/提高−
 - [P2312 [NOIP 2014 提高组] 解方程](https://www.luogu.com.cn/problem/P2312) · 普及+/提高−
+- [P2363 马农](https://www.luogu.com.cn/problem/P2363) · 普及+/提高−
+- [P2578 [ZJOI2005] 九数码游戏](https://www.luogu.com.cn/problem/P2578) · 普及+/提高−
 
 #### 字符串结构
 
-**KMP**（15 题）
+**KMP**（10 题）
 
-- [P3375 【模板】KMP](https://www.luogu.com.cn/problem/P3375) · 普及+/提高−
-- [P4391 [BalticOI 2009] Radio Transmission 无线传输](https://www.luogu.com.cn/problem/P4391) · 普及+/提高−
-- [P2375 [NOI2014] 动物园](https://www.luogu.com.cn/problem/P2375) · 提高
-- [P3435 [POI 2006] OKR-Periods of Words](https://www.luogu.com.cn/problem/P3435) · 提高
-- [CF25E Test](https://www.luogu.com.cn/problem/CF25E) · 提高
 - [P2353 背单词](https://www.luogu.com.cn/problem/P2353) · 提高
+- [P2375 [NOI2014] 动物园](https://www.luogu.com.cn/problem/P2375) · 提高
 - [P3082 [USACO13MAR] Necklace G](https://www.luogu.com.cn/problem/P3082) · 提高
+- [P3435 [POI 2006] OKR-Periods of Words](https://www.luogu.com.cn/problem/P3435) · 提高
 - [P3502 [POI 2010] CHO-Hamsters](https://www.luogu.com.cn/problem/P3502) · 提高
 - [P4824 [USACO15FEB] Censoring S](https://www.luogu.com.cn/problem/P4824) · 提高
 - [P5256 [JSOI2013] 编程作业](https://www.luogu.com.cn/problem/P5256) · 提高
 - [P5829 【模板】失配树](https://www.luogu.com.cn/problem/P5829) · 提高
 - [P8112 [Cnoi2021] 符文破译](https://www.luogu.com.cn/problem/P8112) · 提高
 - [P8142 [ICPC 2020 WF] Which Planet is This?!](https://www.luogu.com.cn/problem/P8142) · 提高
-- [P6216 回文匹配](https://www.luogu.com.cn/problem/P6216) · 提高+/省选−
-- [P3546 [POI 2012] PRE-Prefixuffix](https://www.luogu.com.cn/problem/P3546) · 省选/NOI−
 
-**Trie**（16 题）
+**Trie**（10 题）
 
-- [P1481 魔族密码](https://www.luogu.com.cn/problem/P1481) · 普及−
-- [P5149 会议座位](https://www.luogu.com.cn/problem/P5149) · 普及
-- [P8306 【模板】字典树 / Trie](https://www.luogu.com.cn/problem/P8306) · 普及
-- [P2922 [USACO08DEC] Secret Message G](https://www.luogu.com.cn/problem/P2922) · 普及+/提高−
-- [P6824 「EZEC-4」可乐](https://www.luogu.com.cn/problem/P6824) · 普及+/提高−
-- [P4551 最长异或路径](https://www.luogu.com.cn/problem/P4551) · 普及+/提高−
-- [P1333 瑞瑞的木棍](https://www.luogu.com.cn/problem/P1333) · 普及+/提高−
+- [P2237 [USACO14FEB] Auto-complete S](https://www.luogu.com.cn/problem/P2237) · 普及+/提高−
 - [P1666 前缀单词](https://www.luogu.com.cn/problem/P1666) · 提高
 - [P3065 [USACO12DEC] First! G](https://www.luogu.com.cn/problem/P3065) · 提高
 - [P4407 [JSOI2009] 电子字典](https://www.luogu.com.cn/problem/P4407) · 提高
@@ -538,59 +314,51 @@
 - [P6286 [COCI 2016/2017 #1] Cezar](https://www.luogu.com.cn/problem/P6286) · 提高
 - [P6587 超超的序列 加强](https://www.luogu.com.cn/problem/P6587) · 提高
 
-**AC 自动机**（13 题）
+**AC 自动机**（10 题）
 
-- [P1470 [IOI 1996 / USACO2.3] 最长前缀 Longest Prefix](https://www.luogu.com.cn/problem/P1470) · 普及+/提高−
-- [P3808 AC 自动机（简单版）](https://www.luogu.com.cn/problem/P3808) · 提高+/省选−
-- [P2444 [POI 2000 R1] 病毒](https://www.luogu.com.cn/problem/P2444) · 提高+/省选−
-- [P4045 [JSOI2009] 密码](https://www.luogu.com.cn/problem/P4045) · 省选/NOI−
 - [P2336 [SCOI2012] 喵星球上的点名](https://www.luogu.com.cn/problem/P2336) · 省选/NOI−
 - [P2414 [NOI2011] 阿狸的打字机](https://www.luogu.com.cn/problem/P2414) · 省选/NOI−
 - [P2603 [ZJOI2008] 无序运动](https://www.luogu.com.cn/problem/P2603) · 省选/NOI−
 - [P3715 [BJOI2017] 魔法咒语](https://www.luogu.com.cn/problem/P3715) · 省选/NOI−
 - [P3883 [JLOI2008] 棋局定式](https://www.luogu.com.cn/problem/P3883) · 省选/NOI−
+- [P4045 [JSOI2009] 密码](https://www.luogu.com.cn/problem/P4045) · 省选/NOI−
 - [P4569 [BJWC2011] 禁忌](https://www.luogu.com.cn/problem/P4569) · 省选/NOI−
 - [P4600 [HEOI2012] 旅行问题](https://www.luogu.com.cn/problem/P4600) · 省选/NOI−
 - [P5319 [BJOI2019] 奥术神杖](https://www.luogu.com.cn/problem/P5319) · 省选/NOI−
 - [P5840 [COCI 2014/2015 #5] Divljak](https://www.luogu.com.cn/problem/P5840) · 省选/NOI−
 
-**后缀数组**（11 题）
+**后缀数组**（10 题）
 
-- [P3809 【模板】后缀排序（SA）](https://www.luogu.com.cn/problem/P3809) · 提高+/省选−
 - [P1117 [NOI2016] 优秀的拆分](https://www.luogu.com.cn/problem/P1117) · 省选/NOI−
 - [P2178 [NOI2015] 品酒大会](https://www.luogu.com.cn/problem/P2178) · 省选/NOI−
-- [P2336 [SCOI2012] 喵星球上的点名](https://www.luogu.com.cn/problem/P2336) · 省选/NOI−
 - [P2463 [SDOI2008] Sandy 的卡片](https://www.luogu.com.cn/problem/P2463) · 省选/NOI−
 - [P3002 [USACO10DEC] Threatening Letter G](https://www.luogu.com.cn/problem/P3002) · 省选/NOI−
 - [P3181 [HAOI2016] 找相同字符](https://www.luogu.com.cn/problem/P3181) · 省选/NOI−
-- [P3649 [APIO2014] 回文串](https://www.luogu.com.cn/problem/P3649) · 省选/NOI−
-- [P3804 【模板】后缀自动机（SAM）](https://www.luogu.com.cn/problem/P3804) · 省选/NOI−
-- [P3975 [TJOI2015] 弦论](https://www.luogu.com.cn/problem/P3975) · 省选/NOI−
-- [P4070 [SDOI2016] 生成魔咒](https://www.luogu.com.cn/problem/P4070) · 省选/NOI−
-
-**后缀自动机**（10 题）
-
-- [P2336 [SCOI2012] 喵星球上的点名](https://www.luogu.com.cn/problem/P2336) · 省选/NOI−
-- [P2463 [SDOI2008] Sandy 的卡片](https://www.luogu.com.cn/problem/P2463) · 省选/NOI−
-- [P3002 [USACO10DEC] Threatening Letter G](https://www.luogu.com.cn/problem/P3002) · 省选/NOI−
-- [P3181 [HAOI2016] 找相同字符](https://www.luogu.com.cn/problem/P3181) · 省选/NOI−
-- [P3346 [ZJOI2015] 诸神眷顾的幻想乡](https://www.luogu.com.cn/problem/P3346) · 省选/NOI−
 - [P3649 [APIO2014] 回文串](https://www.luogu.com.cn/problem/P3649) · 省选/NOI−
 - [P3804 【模板】后缀自动机（SAM）](https://www.luogu.com.cn/problem/P3804) · 省选/NOI−
 - [P3975 [TJOI2015] 弦论](https://www.luogu.com.cn/problem/P3975) · 省选/NOI−
 - [P4070 [SDOI2016] 生成魔咒](https://www.luogu.com.cn/problem/P4070) · 省选/NOI−
 - [P4081 [USACO17DEC] Standing Out from the Herd P](https://www.luogu.com.cn/problem/P4081) · 省选/NOI−
 
+**后缀自动机**（10 题）
+
+- [P3346 [ZJOI2015] 诸神眷顾的幻想乡](https://www.luogu.com.cn/problem/P3346) · 省选/NOI−
+- [P4112 [HEOI2015] 最短不公共子串](https://www.luogu.com.cn/problem/P4112) · 省选/NOI−
+- [P4465 [国家集训队] JZPSTR](https://www.luogu.com.cn/problem/P4465) · 省选/NOI−
+- [P5212 SubString](https://www.luogu.com.cn/problem/P5212) · 省选/NOI−
+- [P5341 [TJOI2019] 甲苯先生和大中锋的字符串](https://www.luogu.com.cn/problem/P5341) · 省选/NOI−
+- [P5555 秩序魔咒](https://www.luogu.com.cn/problem/P5555) · 省选/NOI−
+- [P5685 [JSOI2013] 快乐的 JYY](https://www.luogu.com.cn/problem/P5685) · 省选/NOI−
+- [P6139 【模板】广义后缀自动机（广义 SAM）](https://www.luogu.com.cn/problem/P6139) · 省选/NOI−
+- [P6540 [COCI 2013/2014 #1] SLASTIČAR](https://www.luogu.com.cn/problem/P6540) · 省选/NOI−
+- [P6640 [BJOI2020] 封印](https://www.luogu.com.cn/problem/P6640) · 省选/NOI−
+
 #### 集合与优先结构
 
-**并查集（基础）**（21 题）
+**并查集（基础）**（10 题）
 
 - [P1536 村村通](https://www.luogu.com.cn/problem/P1536) · 普及−
 - [P2097 资料分发 1](https://www.luogu.com.cn/problem/P2097) · 普及−
-- [P3367 【模板】并查集](https://www.luogu.com.cn/problem/P3367) · 普及
-- [P1551 亲戚](https://www.luogu.com.cn/problem/P1551) · 普及
-- [P1455 搭配购买](https://www.luogu.com.cn/problem/P1455) · 普及
-- [P2170 选学霸](https://www.luogu.com.cn/problem/P2170) · 普及
 - [P1111 修复公路](https://www.luogu.com.cn/problem/P1111) · 普及
 - [P1141 01迷宫](https://www.luogu.com.cn/problem/P1141) · 普及
 - [P1195 口袋的天空](https://www.luogu.com.cn/problem/P1195) · 普及
@@ -598,67 +366,53 @@
 - [P1289 磁盘碎片整理](https://www.luogu.com.cn/problem/P1289) · 普及
 - [P1330 封锁阳光大学](https://www.luogu.com.cn/problem/P1330) · 普及
 - [P1396 营救](https://www.luogu.com.cn/problem/P1396) · 普及
-- [P7073 [CSP-J 2020] 表达式](https://www.luogu.com.cn/problem/P7073) · 普及+/提高−
-- [P2498 [SDOI2012] 拯救小云公主](https://www.luogu.com.cn/problem/P2498) · 普及+/提高−
-- [P2024 [NOI2001] 食物链](https://www.luogu.com.cn/problem/P2024) · 普及+/提高−
-- [P1197 [JSOI2008] 星球大战](https://www.luogu.com.cn/problem/P1197) · 普及+/提高−
-- [P1196 [NOI2002] 银河英雄传说](https://www.luogu.com.cn/problem/P1196) · 普及+/提高−
-- [P5092 [USACO04OPEN] Cube Stacking](https://www.luogu.com.cn/problem/P5092) · 普及+/提高−
-- [P6155 修改](https://www.luogu.com.cn/problem/P6155) · 普及+/提高−
-- [P4997 不围棋](https://www.luogu.com.cn/problem/P4997) · 省选/NOI−
+- [P1455 搭配购买](https://www.luogu.com.cn/problem/P1455) · 普及
 
 **并查集（扩展/带权）**（10 题）
 
 - [P1127 词链](https://www.luogu.com.cn/problem/P1127) · 普及+/提高−
 - [P1196 [NOI2002] 银河英雄传说](https://www.luogu.com.cn/problem/P1196) · 普及+/提高−
 - [P1197 [JSOI2008] 星球大战](https://www.luogu.com.cn/problem/P1197) · 普及+/提高−
-- [P1198 [JSOI2008] 最大数](https://www.luogu.com.cn/problem/P1198) · 普及+/提高−
-- [P1333 瑞瑞的木棍](https://www.luogu.com.cn/problem/P1333) · 普及+/提高−
+- [P1347 [ECNA 2001] 排序](https://www.luogu.com.cn/problem/P1347) · 普及+/提高−
+- [P1363 幻象迷宫](https://www.luogu.com.cn/problem/P1363) · 普及+/提高−
+- [P1525 [NOIP 2010 提高组] 关押罪犯](https://www.luogu.com.cn/problem/P1525) · 普及+/提高−
 - [P1524 十字绣](https://www.luogu.com.cn/problem/P1524) · 提高
-- [P1783 海滩防御](https://www.luogu.com.cn/problem/P1783) · 提高
 - [P1967 [NOIP 2013 提高组] 货车运输](https://www.luogu.com.cn/problem/P1967) · 提高
 - [P2127 序列排序](https://www.luogu.com.cn/problem/P2127) · 提高
 - [P2266 爱的供养](https://www.luogu.com.cn/problem/P2266) · 提高
 
 **堆（基础）**（10 题）
 
-- [P7337 『MdOI R4』Fun](https://www.luogu.com.cn/problem/P7337) · 入门
-- [P7869 「Wdoi-4」使用三个系统程度的能力](https://www.luogu.com.cn/problem/P7869) · 入门
-- [P8813 [CSP-J 2022] 乘方](https://www.luogu.com.cn/problem/P8813) · 入门
-- [P9022 [CCC 2021 J3] Secret Instructions](https://www.luogu.com.cn/problem/P9022) · 入门
-- [P7714 「EZEC-10」排列排序](https://www.luogu.com.cn/problem/P7714) · 普及−
-- [P9023 [CCC 2021 J5/S2] Modern Art](https://www.luogu.com.cn/problem/P9023) · 普及−
-- [P1975 [国家集训队] 排队](https://www.luogu.com.cn/problem/P1975) · 普及
-- [P10086 [ROIR 2022] 口算比赛 (Day 1)](https://www.luogu.com.cn/problem/P10086) · 普及
-- [P17289 [Algo Beat Contest 013 & MSOI R2] 有故事](https://www.luogu.com.cn/problem/P17289) · 普及
-- [P6577 【模板】二分图最大权完美匹配](https://www.luogu.com.cn/problem/P6577) · 省选/NOI−
+- [P1190 [NOIP 2010 普及组] 接水问题](https://www.luogu.com.cn/problem/P1190) · 普及−
+- [P1628 合并序列](https://www.luogu.com.cn/problem/P1628) · 普及−
+- [P2369 EXCEEDED WARNING A](https://www.luogu.com.cn/problem/P2369) · 普及−
+- [P9214 [入门赛 #11] 洛谷评测机模拟器 (Hard Version)](https://www.luogu.com.cn/problem/P9214) · 普及−
+- [P3887 [GDOI2014] 世界杯](https://www.luogu.com.cn/problem/P3887) · 普及−
+- [P1090 [NOIP 2004 提高组] 合并果子](https://www.luogu.com.cn/problem/P1090) · 普及
+- [P1110 [ZJOI2007] 报表统计](https://www.luogu.com.cn/problem/P1110) · 普及
+- [P1168 中位数](https://www.luogu.com.cn/problem/P1168) · 普及
+- [P1334 瑞瑞的木板](https://www.luogu.com.cn/problem/P1334) · 普及
+- [P1336 最佳课题选择](https://www.luogu.com.cn/problem/P1336) · 普及
 
 **堆（扩展应用）**（10 题）
 
-- [P1536 村村通](https://www.luogu.com.cn/problem/P1536) · 普及−
-- [P2097 资料分发 1](https://www.luogu.com.cn/problem/P2097) · 普及−
-- [P1111 修复公路](https://www.luogu.com.cn/problem/P1111) · 普及
-- [P1141 01迷宫](https://www.luogu.com.cn/problem/P1141) · 普及
-- [P1195 口袋的天空](https://www.luogu.com.cn/problem/P1195) · 普及
-- [P1230 智力大冲浪](https://www.luogu.com.cn/problem/P1230) · 普及
-- [P1289 磁盘碎片整理](https://www.luogu.com.cn/problem/P1289) · 普及
-- [P1330 封锁阳光大学](https://www.luogu.com.cn/problem/P1330) · 普及
-- [P1396 营救](https://www.luogu.com.cn/problem/P1396) · 普及
-- [P1455 搭配购买](https://www.luogu.com.cn/problem/P1455) · 普及
+- [P1456 Monkey King](https://www.luogu.com.cn/problem/P1456) · 提高
+- [P2713 罗马游戏](https://www.luogu.com.cn/problem/P2713) · 提高
+- [P3377 【模板】可并堆 1](https://www.luogu.com.cn/problem/P3377) · 提高
+- [P10641 BZOJ3252 攻略](https://www.luogu.com.cn/problem/P10641) · 提高
+- [P11266 【模板】可并堆 2](https://www.luogu.com.cn/problem/P11266) · 提高
+- [P1382 楼房](https://www.luogu.com.cn/problem/P1382) · 提高
+- [P1484 种树](https://www.luogu.com.cn/problem/P1484) · 提高
+- [P1491 集合位置](https://www.luogu.com.cn/problem/P1491) · 提高
+- [P1954 [NOI2010] 航空管制](https://www.luogu.com.cn/problem/P1954) · 提高
+- [P2168 [NOI2015] 荷马史诗](https://www.luogu.com.cn/problem/P2168) · 提高
 
 #### 树形与区间结构
 
-**树状数组**（17 题）
+**树状数组**（10 题）
 
-- [P1816 忠诚](https://www.luogu.com.cn/problem/P1816) · 普及
-- [P2880 [USACO07JAN] Balanced Lineup G](https://www.luogu.com.cn/problem/P2880) · 普及
-- [P3374 【模板】树状数组 1](https://www.luogu.com.cn/problem/P3374) · 普及+/提高−
+- [P1438 无聊的数列](https://www.luogu.com.cn/problem/P1438) · 普及+/提高−
 - [P1439 两个排列的最长公共子序列](https://www.luogu.com.cn/problem/P1439) · 普及+/提高−
-- [P1868 饥饿的奶牛](https://www.luogu.com.cn/problem/P1868) · 普及+/提高−
-- [P6186 [NOI Online #1 提高组] 冒泡排序](https://www.luogu.com.cn/problem/P6186) · 提高
-- [P2672 [NOIP 2015 普及组] 推销员](https://www.luogu.com.cn/problem/P2672) · 提高
-- [P1486 [NOI2004] 郁闷的出纳员](https://www.luogu.com.cn/problem/P1486) · 提高
-- [P1533 可怜的狗狗](https://www.luogu.com.cn/problem/P1533) · 提高
 - [P1728 [PA 2014] Parking](https://www.luogu.com.cn/problem/P1728) · 提高
 - [P1966 [NOIP 2013 提高组] 火柴排队](https://www.luogu.com.cn/problem/P1966) · 提高
 - [P1972 [SDOI2009] HH 的项链](https://www.luogu.com.cn/problem/P1972) · 提高
@@ -666,65 +420,49 @@
 - [P2263 命运的彼方](https://www.luogu.com.cn/problem/P2263) · 提高
 - [P2448 无尽的生命](https://www.luogu.com.cn/problem/P2448) · 提高
 - [P2667 [TJOI2012] 防御](https://www.luogu.com.cn/problem/P2667) · 提高
-- [P2048 [NOI2010] 超级钢琴](https://www.luogu.com.cn/problem/P2048) · 省选/NOI−
+- [P2672 [NOIP 2015 普及组] 推销员](https://www.luogu.com.cn/problem/P2672) · 提高
 
-**线段树（一维）**（17 题）
+**线段树（一维）**（10 题）
 
-- [P3372 【模板】线段树 1](https://www.luogu.com.cn/problem/P3372) · 普及+/提高−
-- [P3373 【模板】线段树 2](https://www.luogu.com.cn/problem/P3373) · 普及+/提高−
-- [P2023 [AHOI2009] 维护序列](https://www.luogu.com.cn/problem/P2023) · 普及+/提高−
-- [P2574 XOR 的艺术](https://www.luogu.com.cn/problem/P2574) · 普及+/提高−
-- [P2572 [SCOI2010] 序列操作](https://www.luogu.com.cn/problem/P2572) · 提高
-- [P2894 [USACO08FEB] Hotel G](https://www.luogu.com.cn/problem/P2894) · 提高
-- [P5889 跳树](https://www.luogu.com.cn/problem/P5889) · 提高
 - [P1186 玛丽卡](https://www.luogu.com.cn/problem/P1186) · 提高
-- [P1295 [TJOI2011] 书架](https://www.luogu.com.cn/problem/P1295) · 提高
-- [P1382 楼房](https://www.luogu.com.cn/problem/P1382) · 提高
 - [P1442 铁球落地](https://www.luogu.com.cn/problem/P1442) · 提高
 - [P1471 方差](https://www.luogu.com.cn/problem/P1471) · 提高
-- [P1486 [NOI2004] 郁闷的出纳员](https://www.luogu.com.cn/problem/P1486) · 提高
 - [P1502 窗口的星星](https://www.luogu.com.cn/problem/P1502) · 提高
-- [P1533 可怜的狗狗](https://www.luogu.com.cn/problem/P1533) · 提高
 - [P1545 [USACO04DEC] Dividing the Path G](https://www.luogu.com.cn/problem/P1545) · 提高
 - [P1607 [USACO09FEB] Fair Shuttle G](https://www.luogu.com.cn/problem/P1607) · 提高
+- [P1712 [NOI2016] 区间](https://www.luogu.com.cn/problem/P1712) · 提高
+- [P1856 [IOI 1998 / USACO5.5] 矩形周长 Picture](https://www.luogu.com.cn/problem/P1856) · 提高
+- [P1937 [USACO10MAR] Barn Allocation G](https://www.luogu.com.cn/problem/P1937) · 提高
+- [P2061 [USACO07OPEN] City Horizon S](https://www.luogu.com.cn/problem/P2061) · 提高
 
 **线段树（二维）**（10 题）
 
-- [P1186 玛丽卡](https://www.luogu.com.cn/problem/P1186) · 提高
-- [P1295 [TJOI2011] 书架](https://www.luogu.com.cn/problem/P1295) · 提高
-- [P1382 楼房](https://www.luogu.com.cn/problem/P1382) · 提高
-- [P1399 [NOI2013] 快餐店](https://www.luogu.com.cn/problem/P1399) · 提高+/省选−
-- [P1505 [国家集训队] 旅游](https://www.luogu.com.cn/problem/P1505) · 提高+/省选−
-- [P1552 [APIO2012] 派遣](https://www.luogu.com.cn/problem/P1552) · 提高+/省选−
-- [P1084 [NOIP 2012 提高组] 疫情控制](https://www.luogu.com.cn/problem/P1084) · 省选/NOI−
-- [P1600 [NOIP 2016 提高组] 天天爱跑步](https://www.luogu.com.cn/problem/P1600) · 省选/NOI−
-- [P1848 [USACO12OPEN] Bookshelf G](https://www.luogu.com.cn/problem/P1848) · 省选/NOI−
-- [P2056 [ZJOI2007] 捉迷藏](https://www.luogu.com.cn/problem/P2056) · 省选/NOI−
+- [P3242 [HNOI2015] 接水果](https://www.luogu.com.cn/problem/P3242) · 省选/NOI−
+- [P3248 [HNOI2016] 树](https://www.luogu.com.cn/problem/P3248) · 省选/NOI−
+- [P3578 [POI 2014] LAM-Solar lamps](https://www.luogu.com.cn/problem/P3578) · 省选/NOI−
+- [P3759 [TJOI2017] 不勤劳的图书管理员](https://www.luogu.com.cn/problem/P3759) · 省选/NOI−
+- [P4088 [USACO18FEB] Slingshot P](https://www.luogu.com.cn/problem/P4088) · 省选/NOI−
+- [P4093 [HEOI2016/TJOI2016] 序列](https://www.luogu.com.cn/problem/P4093) · 省选/NOI−
+- [P4175 [CTSC2008] 网络管理](https://www.luogu.com.cn/problem/P4175) · 省选/NOI−
+- [P4587 [FJOI2016] 神秘数](https://www.luogu.com.cn/problem/P4587) · 省选/NOI−
+- [P4592 [TJOI2018] 异或](https://www.luogu.com.cn/problem/P4592) · 省选/NOI−
+- [P4690 [Ynoi Easy Round 2016] 镜中的昆虫](https://www.luogu.com.cn/problem/P4690) · 省选/NOI−
 
-**可持久化数据结构**（12 题）
+**可持久化数据结构**（10 题）
 
-- [P3919 【模板】可持久化线段树 1（可持久化数组）](https://www.luogu.com.cn/problem/P3919) · 提高+/省选−
-- [P4768 [NOI2018] 归程](https://www.luogu.com.cn/problem/P4768) · 提高+/省选−
-- [P5283 [十二省联考 2019] 异或粽子](https://www.luogu.com.cn/problem/P5283) · 省选/NOI−
-- [P4735 最大异或和](https://www.luogu.com.cn/problem/P4735) · 省选/NOI−
 - [P3835 【模板】可持久化平衡树](https://www.luogu.com.cn/problem/P3835) · 省选/NOI−
 - [P4098 [HEOI2013] ALO](https://www.luogu.com.cn/problem/P4098) · 省选/NOI−
 - [P4319 变化的道路](https://www.luogu.com.cn/problem/P4319) · 省选/NOI−
-- [P4592 [TJOI2018] 异或](https://www.luogu.com.cn/problem/P4592) · 省选/NOI−
 - [P4602 [CTSC2018] 混合果汁](https://www.luogu.com.cn/problem/P4602) · 省选/NOI−
+- [P4735 最大异或和](https://www.luogu.com.cn/problem/P4735) · 省选/NOI−
 - [P5055 【模板】可持久化文艺平衡树](https://www.luogu.com.cn/problem/P5055) · 省选/NOI−
+- [P5283 [十二省联考 2019] 异或粽子](https://www.luogu.com.cn/problem/P5283) · 省选/NOI−
 - [P5346 【XR-1】柯南家族](https://www.luogu.com.cn/problem/P5346) · 省选/NOI−
 - [P5350 序列](https://www.luogu.com.cn/problem/P5350) · 省选/NOI−
+- [P5586 [P5350] 序列 (加强版)](https://www.luogu.com.cn/problem/P5586) · 省选/NOI−
 
-**平衡树（Treap / Splay）**（17 题）
+**平衡树（Treap / Splay）**（10 题）
 
-- [P5763 [NOI1999] 内存分配](https://www.luogu.com.cn/problem/P5763) · 普及+/提高−
-- [P5076 【深基16.例7】普通二叉树（简化版）](https://www.luogu.com.cn/problem/P5076) · 普及+/提高−
-- [P1503 鬼子进村](https://www.luogu.com.cn/problem/P1503) · 普及+/提高−
-- [P1486 [NOI2004] 郁闷的出纳员](https://www.luogu.com.cn/problem/P1486) · 提高
-- [P3369 【模板】普通平衡树](https://www.luogu.com.cn/problem/P3369) · 提高+/省选−
-- [P3391 【模板】文艺平衡树](https://www.luogu.com.cn/problem/P3391) · 提高+/省选−
-- [P13981 数列分块入门 6](https://www.luogu.com.cn/problem/P13981) · 提高+/省选−
 - [P1848 [USACO12OPEN] Bookshelf G](https://www.luogu.com.cn/problem/P1848) · 省选/NOI−
 - [P2042 [NOI2005] 维护数列](https://www.luogu.com.cn/problem/P2042) · 省选/NOI−
 - [P2087 GTY的人类基因组计划2](https://www.luogu.com.cn/problem/P2087) · 省选/NOI−
@@ -738,29 +476,19 @@
 
 **树套树**（10 题）
 
-- [P4592 [TJOI2018] 异或](https://www.luogu.com.cn/problem/P4592) · 省选/NOI−
-- [P3242 [HNOI2015] 接水果](https://www.luogu.com.cn/problem/P3242) · 省选/NOI−
-- [P3248 [HNOI2016] 树](https://www.luogu.com.cn/problem/P3248) · 省选/NOI−
-- [P3578 [POI 2014] LAM-Solar lamps](https://www.luogu.com.cn/problem/P3578) · 省选/NOI−
-- [P3759 [TJOI2017] 不勤劳的图书管理员](https://www.luogu.com.cn/problem/P3759) · 省选/NOI−
-- [P4088 [USACO18FEB] Slingshot P](https://www.luogu.com.cn/problem/P4088) · 省选/NOI−
-- [P4093 [HEOI2016/TJOI2016] 序列](https://www.luogu.com.cn/problem/P4093) · 省选/NOI−
-- [P4175 [CTSC2008] 网络管理](https://www.luogu.com.cn/problem/P4175) · 省选/NOI−
-- [P4587 [FJOI2016] 神秘数](https://www.luogu.com.cn/problem/P4587) · 省选/NOI−
-- [P4690 [Ynoi Easy Round 2016] 镜中的昆虫](https://www.luogu.com.cn/problem/P4690) · 省选/NOI−
+- [P5168 xtq玩魔塔](https://www.luogu.com.cn/problem/P5168) · 省选/NOI−
+- [P5445 [APIO2019] 路灯](https://www.luogu.com.cn/problem/P5445) · 省选/NOI−
+- [P7475 「C.E.L.U-02」简易输入法](https://www.luogu.com.cn/problem/P7475) · 省选/NOI−
+- [P7825 「RdOI R3」VSQ](https://www.luogu.com.cn/problem/P7825) · 省选/NOI−
+- [P8696 [蓝桥杯 2019 国 A] 分考场](https://www.luogu.com.cn/problem/P8696) · 省选/NOI−
+- [P10633 BZOJ2989 数列/BZOJ4170 极光](https://www.luogu.com.cn/problem/P10633) · 省选/NOI−
+- [P11348 [KTSC 2023 R2] 团队建设](https://www.luogu.com.cn/problem/P11348) · 省选/NOI−
+- [P12685 [国家集训队] 排队 加强版](https://www.luogu.com.cn/problem/P12685) · 省选/NOI−
+- [P13084 [NOISG 2017] I want to be the very best too! / 宝可梦大师](https://www.luogu.com.cn/problem/P13084) · 省选/NOI−
+- [P14676 [ICPC 2025 Seoul R] Mex Culpa](https://www.luogu.com.cn/problem/P14676) · 省选/NOI−
 
-**树链剖分**（20 题）
+**树链剖分**（10 题）
 
-- [P3128 [USACO15DEC] Max Flow P](https://www.luogu.com.cn/problem/P3128) · 普及+/提高−
-- [P3258 [JLOI2014] 松鼠的新家](https://www.luogu.com.cn/problem/P3258) · 普及+/提高−
-- [P4281 [AHOI2008] 紧急集合 / 聚会](https://www.luogu.com.cn/problem/P4281) · 普及+/提高−
-- [P4427 [BJOI2018] 求和](https://www.luogu.com.cn/problem/P4427) · 普及+/提高−
-- [P2680 [NOIP 2015 提高组] 运输计划](https://www.luogu.com.cn/problem/P2680) · 提高
-- [P1967 [NOIP 2013 提高组] 货车运输](https://www.luogu.com.cn/problem/P1967) · 提高
-- [P8025 [ONTAK2015] Związek Harcerstwa Bajtockiego](https://www.luogu.com.cn/problem/P8025) · 提高
-- [P3384 【模板】重链剖分 / 树链剖分](https://www.luogu.com.cn/problem/P3384) · 提高+/省选−
-- [P3178 [HAOI2015] 树上操作](https://www.luogu.com.cn/problem/P3178) · 提高+/省选−
-- [P4180 [BJWC2010] 严格次小生成树](https://www.luogu.com.cn/problem/P4180) · 提高+/省选−
 - [P1084 [NOIP 2012 提高组] 疫情控制](https://www.luogu.com.cn/problem/P1084) · 省选/NOI−
 - [P1600 [NOIP 2016 提高组] 天天爱跑步](https://www.luogu.com.cn/problem/P1600) · 省选/NOI−
 - [P2056 [ZJOI2007] 捉迷藏](https://www.luogu.com.cn/problem/P2056) · 省选/NOI−
@@ -772,128 +500,98 @@
 - [P3603 雪辉](https://www.luogu.com.cn/problem/P3603) · 省选/NOI−
 - [P3690 【模板】动态树（LCT）](https://www.luogu.com.cn/problem/P3690) · 省选/NOI−
 
-**动态树**（11 题）
+**动态树**（10 题）
 
-- [P2590 [ZJOI2008] 树的统计](https://www.luogu.com.cn/problem/P2590) · 提高+/省选−
 - [P1501 [国家集训队] Tree II](https://www.luogu.com.cn/problem/P1501) · 省选/NOI−
-- [P1600 [NOIP 2016 提高组] 天天爱跑步](https://www.luogu.com.cn/problem/P1600) · 省选/NOI−
-- [P2147 [SDOI2008] 洞穴勘测](https://www.luogu.com.cn/problem/P2147) · 省选/NOI−
-- [P2173 [ZJOI2012] 网络](https://www.luogu.com.cn/problem/P2173) · 省选/NOI−
 - [P2387 [NOI2014] 魔法森林](https://www.luogu.com.cn/problem/P2387) · 省选/NOI−
-- [P2542 [AHOI2005] 航线规划](https://www.luogu.com.cn/problem/P2542) · 省选/NOI−
 - [P3206 [HNOI2010] 城市建设](https://www.luogu.com.cn/problem/P3206) · 省选/NOI−
-- [P3241 [HNOI2015] 开店](https://www.luogu.com.cn/problem/P3241) · 省选/NOI−
 - [P3637 方程组](https://www.luogu.com.cn/problem/P3637) · 省选/NOI−
-- [P3690 【模板】动态树（LCT）](https://www.luogu.com.cn/problem/P3690) · 省选/NOI−
+- [P3703 [SDOI2017] 树点涂色](https://www.luogu.com.cn/problem/P3703) · 省选/NOI−
+- [P3721 [AHOI2017/HNOI2017] 单旋](https://www.luogu.com.cn/problem/P3721) · 省选/NOI−
+- [P3976 [TJOI2015] 旅游](https://www.luogu.com.cn/problem/P3976) · 省选/NOI−
+- [P3979 遥远的国度](https://www.luogu.com.cn/problem/P3979) · 省选/NOI−
+- [P4121 [WC2005] 双面棋盘](https://www.luogu.com.cn/problem/P4121) · 省选/NOI−
+- [P4172 [WC2006] 水管局长](https://www.luogu.com.cn/problem/P4172) · 省选/NOI−
 
 **左偏树**（10 题）
 
-- [P1486 [NOI2004] 郁闷的出纳员](https://www.luogu.com.cn/problem/P1486) · 提高
-- [P1533 可怜的狗狗](https://www.luogu.com.cn/problem/P1533) · 提高
-- [P1728 [PA 2014] Parking](https://www.luogu.com.cn/problem/P1728) · 提高
-- [P1966 [NOIP 2013 提高组] 火柴排队](https://www.luogu.com.cn/problem/P1966) · 提高
-- [P1972 [SDOI2009] HH 的项链](https://www.luogu.com.cn/problem/P1972) · 提高
-- [P2122 还教室](https://www.luogu.com.cn/problem/P2122) · 提高
-- [P2263 命运的彼方](https://www.luogu.com.cn/problem/P2263) · 提高
-- [P2448 无尽的生命](https://www.luogu.com.cn/problem/P2448) · 提高
-- [P2667 [TJOI2012] 防御](https://www.luogu.com.cn/problem/P2667) · 提高
-- [P2672 [NOIP 2015 普及组] 推销员](https://www.luogu.com.cn/problem/P2672) · 提高
+- [P3261 [JLOI2015] 城池攻占](https://www.luogu.com.cn/problem/P3261) · 省选/NOI−
+- [P3273 [SCOI2011] 棘手的操作](https://www.luogu.com.cn/problem/P3273) · 省选/NOI−
+- [P4331 [BalticOI 2004] Sequence (Day1)](https://www.luogu.com.cn/problem/P4331) · 省选/NOI−
+- [P4359 [CQOI2016] 伪光滑数](https://www.luogu.com.cn/problem/P4359) · 省选/NOI−
+- [P7130 「RdOI R1」平衡常数(balance)](https://www.luogu.com.cn/problem/P7130) · 省选/NOI−
+- [P8316 [CQOI2016] 伪光滑数 加强版](https://www.luogu.com.cn/problem/P8316) · 省选/NOI−
+- [P8393 [BalticOI 2022] Stranded Far From Home (Day2)](https://www.luogu.com.cn/problem/P8393) · 省选/NOI−
+- [P10283 [USACO24OPEN] Identity Theft P](https://www.luogu.com.cn/problem/P10283) · 省选/NOI−
+- [P10759 [BalticOI 2024] Jobs](https://www.luogu.com.cn/problem/P10759) · 省选/NOI−
+- [P11820 [PA 2015] 健身房 / Siłownia](https://www.luogu.com.cn/problem/P11820) · 省选/NOI−
 
-**点分治与点分树**（17 题）
+**点分治与点分树**（10 题）
 
-- [P1923 【深基9.例4】求第 k 小的数](https://www.luogu.com.cn/problem/P1923) · 普及−
-- [P1024 [NOIP 2001 提高组] 一元三次方程求解](https://www.luogu.com.cn/problem/P1024) · 普及−
-- [P1010 [NOIP 1998 普及组] 幂次方](https://www.luogu.com.cn/problem/P1010) · 普及−
-- [P1228 地毯填补问题](https://www.luogu.com.cn/problem/P1228) · 普及
-- [P4141 消失之物](https://www.luogu.com.cn/problem/P4141) · 普及
-- [P8815 [CSP-J 2022] 逻辑表达式](https://www.luogu.com.cn/problem/P8815) · 普及+/提高−
-- [P3806 【模板】点分治](https://www.luogu.com.cn/problem/P3806) · 提高+/省选−
-- [P2056 [ZJOI2007] 捉迷藏](https://www.luogu.com.cn/problem/P2056) · 省选/NOI−
 - [P2664 树上游戏](https://www.luogu.com.cn/problem/P2664) · 省选/NOI−
 - [P2993 [FJOI2014] 最短路径树问题](https://www.luogu.com.cn/problem/P2993) · 省选/NOI−
 - [P3060 [USACO12NOV] Balanced Trees G](https://www.luogu.com.cn/problem/P3060) · 省选/NOI−
 - [P3085 [USACO13OPEN] Yin and Yang G](https://www.luogu.com.cn/problem/P3085) · 省选/NOI−
-- [P3241 [HNOI2015] 开店](https://www.luogu.com.cn/problem/P3241) · 省选/NOI−
 - [P3292 [SCOI2016] 幸运数字](https://www.luogu.com.cn/problem/P3292) · 省选/NOI−
-- [P3345 [ZJOI2015] 幻想乡战略游戏](https://www.luogu.com.cn/problem/P3345) · 省选/NOI−
 - [P3714 [BJOI2017] 树的难题](https://www.luogu.com.cn/problem/P3714) · 省选/NOI−
 - [P3727 曼哈顿计划E](https://www.luogu.com.cn/problem/P3727) · 省选/NOI−
+- [P4075 [SDOI2016] 模式字符串](https://www.luogu.com.cn/problem/P4075) · 省选/NOI−
+- [P4115 Qtree4](https://www.luogu.com.cn/problem/P4115) · 省选/NOI−
+- [P4183 [USACO18JAN] Cow at Large P](https://www.luogu.com.cn/problem/P4183) · 省选/NOI−
 
 #### 分块与离线
 
-**分块、块状链表**（28 题）
+**分块、块状链表**（10 题）
 
-- [P13976 数列分块入门 1](https://www.luogu.com.cn/problem/P13976) · 普及
-- [P13979 数列分块入门 4](https://www.luogu.com.cn/problem/P13979) · 普及
-- [P1840 Color the Axis](https://www.luogu.com.cn/problem/P1840) · 普及
-- [P1890 gcd 区间](https://www.luogu.com.cn/problem/P1890) · 普及
-- [P2442 分数统计](https://www.luogu.com.cn/problem/P2442) · 普及
-- [P1438 无聊的数列](https://www.luogu.com.cn/problem/P1438) · 普及+/提高−
-- [P13982 数列分块入门 7](https://www.luogu.com.cn/problem/P13982) · 普及+/提高−
-- [P13983 数列分块入门 8](https://www.luogu.com.cn/problem/P13983) · 普及+/提高−
-- [P1531 I Hate It](https://www.luogu.com.cn/problem/P1531) · 普及+/提高−
-- [P2357 守墓人](https://www.luogu.com.cn/problem/P2357) · 普及+/提高−
-- [P4145 上帝造题的七分钟 2 / 花神游历各国](https://www.luogu.com.cn/problem/P4145) · 提高
-- [P1471 方差](https://www.luogu.com.cn/problem/P1471) · 提高
-- [P13977 数列分块入门 2](https://www.luogu.com.cn/problem/P13977) · 提高
-- [P13978 数列分块入门 3](https://www.luogu.com.cn/problem/P13978) · 提高
-- [P13980 数列分块入门 5](https://www.luogu.com.cn/problem/P13980) · 提高
-- [P4198 楼房重建](https://www.luogu.com.cn/problem/P4198) · 提高+/省选−
-- [P10590 磁力块](https://www.luogu.com.cn/problem/P10590) · 省选/NOI−
 - [P2137 Gty的妹子树](https://www.luogu.com.cn/problem/P2137) · 省选/NOI−
-- [P2147 [SDOI2008] 洞穴勘测](https://www.luogu.com.cn/problem/P2147) · 省选/NOI−
 - [P3247 [HNOI2016] 最小公倍数](https://www.luogu.com.cn/problem/P3247) · 省选/NOI−
-- [P3603 雪辉](https://www.luogu.com.cn/problem/P3603) · 省选/NOI−
 - [P3700 [CQOI2017] 小 Q 的表格](https://www.luogu.com.cn/problem/P3700) · 省选/NOI−
 - [P3707 [SDOI2017] 相关分析](https://www.luogu.com.cn/problem/P3707) · 省选/NOI−
 - [P3710 方方方的数据结构](https://www.luogu.com.cn/problem/P3710) · 省选/NOI−
 - [P3730 曼哈顿交易](https://www.luogu.com.cn/problem/P3730) · 省选/NOI−
 - [P3839 [IOI 2017] The Big Prize](https://www.luogu.com.cn/problem/P3839) · 省选/NOI−
 - [P3863 序列](https://www.luogu.com.cn/problem/P3863) · 省选/NOI−
-- [P2075 区间 LIS](https://www.luogu.com.cn/problem/P2075) · NOI/NOI+/CTSC
+- [P3327 [SDOI2015] 约数个数和](https://www.luogu.com.cn/problem/P3327) · 省选/NOI−
+- [P3768 简单的数学题](https://www.luogu.com.cn/problem/P3768) · 省选/NOI−
 
-**莫队（基础）**（12 题）
+**莫队（基础）**（10 题）
 
-- [P3834 【模板】可持久化线段树 2（静态区间第 k 小）](https://www.luogu.com.cn/problem/P3834) · 提高+/省选−
-- [P13984 数列分块入门 9](https://www.luogu.com.cn/problem/P13984) · 省选/NOI−
-- [P2336 [SCOI2012] 喵星球上的点名](https://www.luogu.com.cn/problem/P2336) · 省选/NOI−
 - [P3246 [HNOI2016] 序列](https://www.luogu.com.cn/problem/P3246) · 省选/NOI−
 - [P3604 美好的每一天](https://www.luogu.com.cn/problem/P3604) · 省选/NOI−
 - [P3674 小清新人渣的本愿](https://www.luogu.com.cn/problem/P3674) · 省选/NOI−
-- [P3730 曼哈顿交易](https://www.luogu.com.cn/problem/P3730) · 省选/NOI−
 - [P4074 [WC2013] 糖果公园](https://www.luogu.com.cn/problem/P4074) · 省选/NOI−
-- [P4175 [CTSC2008] 网络管理](https://www.luogu.com.cn/problem/P4175) · 省选/NOI−
 - [P4477 [BJWC2018] 基础匹配算法练习题](https://www.luogu.com.cn/problem/P4477) · 省选/NOI−
-- [P4587 [FJOI2016] 神秘数](https://www.luogu.com.cn/problem/P4587) · 省选/NOI−
 - [P4688 [Ynoi Easy Round 2016] 掉进兔子洞](https://www.luogu.com.cn/problem/P4688) · 省选/NOI−
+- [P4689 [Ynoi Easy Round 2016] 这是我自己的发明](https://www.luogu.com.cn/problem/P4689) · 省选/NOI−
+- [P4887 【模板】莫队二次离线 / 第十四分块(前体)](https://www.luogu.com.cn/problem/P4887) · 省选/NOI−
+- [P5047 [Ynoi2019 模拟赛] Yuno loves sqrt technology II](https://www.luogu.com.cn/problem/P5047) · 省选/NOI−
+- [P5071 [Ynoi Easy Round 2015] 此时此刻的光辉](https://www.luogu.com.cn/problem/P5071) · 省选/NOI−
 
 **莫队（带修改）**（10 题）
 
-- [P2336 [SCOI2012] 喵星球上的点名](https://www.luogu.com.cn/problem/P2336) · 省选/NOI−
-- [P3246 [HNOI2016] 序列](https://www.luogu.com.cn/problem/P3246) · 省选/NOI−
-- [P3604 美好的每一天](https://www.luogu.com.cn/problem/P3604) · 省选/NOI−
-- [P3674 小清新人渣的本愿](https://www.luogu.com.cn/problem/P3674) · 省选/NOI−
-- [P3730 曼哈顿交易](https://www.luogu.com.cn/problem/P3730) · 省选/NOI−
-- [P4074 [WC2013] 糖果公园](https://www.luogu.com.cn/problem/P4074) · 省选/NOI−
-- [P4175 [CTSC2008] 网络管理](https://www.luogu.com.cn/problem/P4175) · 省选/NOI−
-- [P4477 [BJWC2018] 基础匹配算法练习题](https://www.luogu.com.cn/problem/P4477) · 省选/NOI−
-- [P4587 [FJOI2016] 神秘数](https://www.luogu.com.cn/problem/P4587) · 省选/NOI−
-- [P4688 [Ynoi Easy Round 2016] 掉进兔子洞](https://www.luogu.com.cn/problem/P4688) · 省选/NOI−
+- [P1903 【模板】带修莫队 / [国家集训队] 数颜色 / 维护队列](https://www.luogu.com.cn/problem/P1903) · 提高+/省选−
+- [P2464 [SDOI2008] 郁闷的小 J](https://www.luogu.com.cn/problem/P2464) · 提高+/省选−
+- [P2590 [ZJOI2008] 树的统计](https://www.luogu.com.cn/problem/P2590) · 提高+/省选−
+- [P2617 Dynamic Rankings](https://www.luogu.com.cn/problem/P2617) · 提高+/省选−
+- [P3245 [HNOI2016] 大数](https://www.luogu.com.cn/problem/P3245) · 提高+/省选−
+- [P3567 [POI 2014] KUR-Couriers](https://www.luogu.com.cn/problem/P3567) · 提高+/省选−
+- [P5072 [Ynoi Easy Round 2015] 盼君勿忘](https://www.luogu.com.cn/problem/P5072) · 省选/NOI−
+- [P5112 FZOUTSY](https://www.luogu.com.cn/problem/P5112) · 省选/NOI−
+- [P5355 [Ynoi Easy Round 2017] 由乃的玉米田](https://www.luogu.com.cn/problem/P5355) · 省选/NOI−
+- [P5501 [LnOI2019] 来者不拒，去者不追](https://www.luogu.com.cn/problem/P5501) · 省选/NOI−
 
-**CDQ 分治**（12 题）
+**CDQ 分治**（10 题）
 
-- [P3431 [POI 2005] AUT-The Bus](https://www.luogu.com.cn/problem/P3431) · 提高
-- [P3287 [SCOI2014] 方伯伯的玉米田](https://www.luogu.com.cn/problem/P3287) · 提高+/省选−
 - [P2487 [SDOI2011] 拦截导弹](https://www.luogu.com.cn/problem/P2487) · 省选/NOI−
 - [P2877 [USACO07JAN] Cow School G](https://www.luogu.com.cn/problem/P2877) · 省选/NOI−
 - [P3122 [USACO15FEB] Fencing the Herd G](https://www.luogu.com.cn/problem/P3122) · 省选/NOI−
-- [P3206 [HNOI2010] 城市建设](https://www.luogu.com.cn/problem/P3206) · 省选/NOI−
 - [P3350 [ZJOI2016] 旅行者](https://www.luogu.com.cn/problem/P3350) · 省选/NOI−
 - [P3364 Cool loves touli](https://www.luogu.com.cn/problem/P3364) · 省选/NOI−
-- [P3759 [TJOI2017] 不勤劳的图书管理员](https://www.luogu.com.cn/problem/P3759) · 省选/NOI−
 - [P3769 [CH弱省胡策R2] TATT](https://www.luogu.com.cn/problem/P3769) · 省选/NOI−
 - [P4027 [NOI2007] 货币兑换](https://www.luogu.com.cn/problem/P4027) · 省选/NOI−
-- [P4093 [HEOI2016/TJOI2016] 序列](https://www.luogu.com.cn/problem/P4093) · 省选/NOI−
+- [P4488 [BJWC2018] Kreuzsummen](https://www.luogu.com.cn/problem/P4488) · 省选/NOI−
+- [P4849 寻找宝藏](https://www.luogu.com.cn/problem/P4849) · 省选/NOI−
+- [P5621 [DBOI2019] 德丽莎世界第一可爱](https://www.luogu.com.cn/problem/P5621) · 省选/NOI−
 
 #### 其他高级结构
 
@@ -901,8 +599,8 @@
 
 - [P1784 数独](https://www.luogu.com.cn/problem/P1784) · 普及
 - [P10481 [SEERC 2005] Sudoku](https://www.luogu.com.cn/problem/P10481) · 普及+/提高−
-- [P1074 [NOIP 2009 提高组] 靶形数独](https://www.luogu.com.cn/problem/P1074) · 提高
 - [P10482 Sudoku 2](https://www.luogu.com.cn/problem/P10482) · 提高
+- [P1074 [NOIP 2009 提高组] 靶形数独](https://www.luogu.com.cn/problem/P1074) · 提高
 - [P4205 [NOI2005] 智慧珠游戏](https://www.luogu.com.cn/problem/P4205) · 省选/NOI−
 - [P4929 【模板】舞蹈链（DLX）](https://www.luogu.com.cn/problem/P4929) · 省选/NOI−
 
@@ -919,259 +617,180 @@
 - [P12902 [NERC 2020] Cactus Not Enough](https://www.luogu.com.cn/problem/P12902) · 省选/NOI−
 - [P16596 【四川省集】仙人掌最小值查询](https://www.luogu.com.cn/problem/P16596) · 省选/NOI−
 
-### 3 搜索与图论（542 题）
+### 3 搜索与图论（397 题）
 
 #### 搜索
 
 **BFS：Flood Fill**（10 题）
 
-- [P1027 [NOIP 2001 提高组] Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) · 普及+/提高−
-- [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
-- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
-- [P1133 教主的花园](https://www.luogu.com.cn/problem/P1133) · 普及+/提高−
-- [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
-- [P1354 [ICPC 1996 Mid-Central R] 房间最短路问题](https://www.luogu.com.cn/problem/P1354) · 普及+/提高−
-- [P1462 通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) · 普及+/提高−
-- [P1522 [USACO2.4] 牛的旅行 Cow Tours](https://www.luogu.com.cn/problem/P1522) · 普及+/提高−
-- [P1606 [USACO07FEB] Lilypad Pond G](https://www.luogu.com.cn/problem/P1606) · 普及+/提高−
-
-**BFS：最短路模型**（33 题）
-
+- [P1037 [NOIP 2002 普及组] 产生数](https://www.luogu.com.cn/problem/P1037) · 普及
 - [P1135 奇怪的电梯](https://www.luogu.com.cn/problem/P1135) · 普及
-- [P1825 [USACO11OPEN] Corn Maze S](https://www.luogu.com.cn/problem/P1825) · 普及
-- [P3371 【模板】单源最短路径（弱化版）](https://www.luogu.com.cn/problem/P3371) · 普及
-- [P4779 【模板】单源最短路径（标准版）](https://www.luogu.com.cn/problem/P4779) · 普及
-- [P2648 赚钱](https://www.luogu.com.cn/problem/P2648) · 普及
-- [P5651 基础最短路练习题](https://www.luogu.com.cn/problem/P5651) · 普及
-- [P2285 [HNOI2004] 打鼹鼠](https://www.luogu.com.cn/problem/P2285) · 普及
-- [P2622 关灯问题 II](https://www.luogu.com.cn/problem/P2622) · 普及
-- [P1462 通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) · 普及+/提高−
-- [P1608 路径统计](https://www.luogu.com.cn/problem/P1608) · 普及+/提高−
-- [P4568 [JLOI2011] 飞行路线](https://www.luogu.com.cn/problem/P4568) · 普及+/提高−
-- [P5837 [USACO19DEC] Milk Pumping G](https://www.luogu.com.cn/problem/P5837) · 普及+/提高−
-- [P3393 逃离僵尸岛](https://www.luogu.com.cn/problem/P3393) · 普及+/提高−
-- [P1875 佳佳的魔法药水【数据有误】](https://www.luogu.com.cn/problem/P1875) · 普及+/提高−
-- [P1948 [USACO08JAN] Telephone Lines S](https://www.luogu.com.cn/problem/P1948) · 普及+/提高−
-- [P9751 [CSP-J 2023] 旅游巴士](https://www.luogu.com.cn/problem/P9751) · 普及+/提高−
-- [P2761 软件补丁问题](https://www.luogu.com.cn/problem/P2761) · 普及+/提高−
-- [P1027 [NOIP 2001 提高组] Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) · 普及+/提高−
-- [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
-- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
-- [P1133 教主的花园](https://www.luogu.com.cn/problem/P1133) · 普及+/提高−
+- [P1189 [COI 2001] SEARCH](https://www.luogu.com.cn/problem/P1189) · 普及
+- [P1032 [NOIP 2002 提高组] 字串变换（疑似错题）](https://www.luogu.com.cn/problem/P1032) · 普及+/提高−
+- [P1126 [CERC1996] 机器人搬重物](https://www.luogu.com.cn/problem/P1126) · 普及+/提高−
 - [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
-- [P1354 [ICPC 1996 Mid-Central R] 房间最短路问题](https://www.luogu.com.cn/problem/P1354) · 普及+/提高−
-- [P1522 [USACO2.4] 牛的旅行 Cow Tours](https://www.luogu.com.cn/problem/P1522) · 普及+/提高−
 - [P1606 [USACO07FEB] Lilypad Pond G](https://www.luogu.com.cn/problem/P1606) · 普及+/提高−
-- [P5304 [GXOI/GZOI2019] 旅行者](https://www.luogu.com.cn/problem/P5304) · 提高
-- [P2446 [SDOI2010] 大陆争霸](https://www.luogu.com.cn/problem/P2446) · 提高
-- [P3489 [POI 2009] WIE-Hexer](https://www.luogu.com.cn/problem/P3489) · 提高
-- [P6096 [JSOI2015] 地铁线路](https://www.luogu.com.cn/problem/P6096) · 提高
-- [P2865 [USACO06NOV] Roadblocks G](https://www.luogu.com.cn/problem/P2865) · 提高
-- [P3403 跳楼机](https://www.luogu.com.cn/problem/P3403) · 提高
-- [P3632 [APIO2011] 寻路](https://www.luogu.com.cn/problem/P3632) · 省选/NOI−
+- [P1613 跑路](https://www.luogu.com.cn/problem/P1613) · 普及+/提高−
+- [P1849 [USACO12MAR] Tractor S](https://www.luogu.com.cn/problem/P1849) · 普及+/提高−
+- [P1948 [USACO08JAN] Telephone Lines S](https://www.luogu.com.cn/problem/P1948) · 普及+/提高−
+
+**BFS：最短路模型**（10 题）
+
+- [P1256 [POI 1999 R2] 显示图像](https://www.luogu.com.cn/problem/P1256) · 普及
+- [P1332 血色先锋队](https://www.luogu.com.cn/problem/P1332) · 普及
+- [P1346 [CHCI 2002 Regional Competition Juniors] 电车](https://www.luogu.com.cn/problem/P1346) · 普及
+- [P1364 医院设置](https://www.luogu.com.cn/problem/P1364) · 普及
+- [P1395 会议](https://www.luogu.com.cn/problem/P1395) · 普及
+- [P1649 [USACO07OCT] Obstacle Course S](https://www.luogu.com.cn/problem/P1649) · 普及
+- [P1673 [USACO05FEB] Part Acquisition S](https://www.luogu.com.cn/problem/P1673) · 普及
+- [P1735 字母迷宫](https://www.luogu.com.cn/problem/P1735) · 普及
+- [P1514 [NOIP 2010 提高组] 引水入城](https://www.luogu.com.cn/problem/P1514) · 提高
+- [P1710 地铁涨价](https://www.luogu.com.cn/problem/P1710) · 提高
 
 **BFS：多源 BFS**（10 题）
 
+- [P1747 好奇怪的游戏](https://www.luogu.com.cn/problem/P1747) · 普及
+- [P1807 最长路](https://www.luogu.com.cn/problem/P1807) · 普及
+- [P1811 最短路](https://www.luogu.com.cn/problem/P1811) · 普及
+- [P1825 [USACO11OPEN] Corn Maze S](https://www.luogu.com.cn/problem/P1825) · 普及
+- [P1845 影像之结构化特征](https://www.luogu.com.cn/problem/P1845) · 普及
+- [P1902 刺杀大使](https://www.luogu.com.cn/problem/P1902) · 普及
+- [P1822 魔法指纹](https://www.luogu.com.cn/problem/P1822) · 提高
+- [P1930 [USACO3.3] 亚瑟王的宫殿](https://www.luogu.com.cn/problem/P1930) · 提高
+- [P1979 [NOIP 2013 提高组] 华容道](https://www.luogu.com.cn/problem/P1979) · 提高+/省选−
+- [P1232 [NOI2013] 树的计数](https://www.luogu.com.cn/problem/P1232) · 省选/NOI−
+
+**BFS：最小步数模型**（10 题）
+
+- [P1162 填涂颜色](https://www.luogu.com.cn/problem/P1162) · 普及−
+- [P1331 海战](https://www.luogu.com.cn/problem/P1331) · 普及−
+- [P1443 马的遍历](https://www.luogu.com.cn/problem/P1443) · 普及−
+- [P1451 求细胞数量](https://www.luogu.com.cn/problem/P1451) · 普及−
+- [P1460 [USACO2.1] 健康的荷斯坦奶牛 Healthy Holsteins](https://www.luogu.com.cn/problem/P1460) · 普及−
+- [P1506 拯救 oibh 总部](https://www.luogu.com.cn/problem/P1506) · 普及−
+- [P1588 [USACO07OPEN] Catch That Cow S](https://www.luogu.com.cn/problem/P1588) · 普及−
+- [P1596 [USACO10OCT] Lake Counting S](https://www.luogu.com.cn/problem/P1596) · 普及−
+- [P1699 [USACO19OPEN] Bucket Brigade B](https://www.luogu.com.cn/problem/P1699) · 普及−
+- [P1929 迷之阶梯](https://www.luogu.com.cn/problem/P1929) · 普及
+
+**BFS：双端队列广搜**（10 题）
+
+- [P1700 [USACO19OPEN] Milk Factory B](https://www.luogu.com.cn/problem/P1700) · 普及−
+- [P1746 离开中山路](https://www.luogu.com.cn/problem/P1746) · 普及−
 - [P1032 [NOIP 2002 提高组] 字串变换（疑似错题）](https://www.luogu.com.cn/problem/P1032) · 普及+/提高−
 - [P1126 [CERC1996] 机器人搬重物](https://www.luogu.com.cn/problem/P1126) · 普及+/提高−
 - [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
 - [P1225 [CEOI 1999] 黑白棋游戏](https://www.luogu.com.cn/problem/P1225) · 普及+/提高−
-- [P1363 幻象迷宫](https://www.luogu.com.cn/problem/P1363) · 普及+/提高−
-- [P1379 八数码难题](https://www.luogu.com.cn/problem/P1379) · 普及+/提高−
 - [P1514 [NOIP 2010 提高组] 引水入城](https://www.luogu.com.cn/problem/P1514) · 提高
 - [P1710 地铁涨价](https://www.luogu.com.cn/problem/P1710) · 提高
 - [P1822 魔法指纹](https://www.luogu.com.cn/problem/P1822) · 提高
 - [P1930 [USACO3.3] 亚瑟王的宫殿](https://www.luogu.com.cn/problem/P1930) · 提高
 
-**BFS：最小步数模型**（10 题）
-
-- [P1027 [NOIP 2001 提高组] Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) · 普及+/提高−
-- [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
-- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
-- [P1133 教主的花园](https://www.luogu.com.cn/problem/P1133) · 普及+/提高−
-- [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
-- [P1354 [ICPC 1996 Mid-Central R] 房间最短路问题](https://www.luogu.com.cn/problem/P1354) · 普及+/提高−
-- [P1462 通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) · 普及+/提高−
-- [P1522 [USACO2.4] 牛的旅行 Cow Tours](https://www.luogu.com.cn/problem/P1522) · 普及+/提高−
-- [P1606 [USACO07FEB] Lilypad Pond G](https://www.luogu.com.cn/problem/P1606) · 普及+/提高−
-
-**BFS：双端队列广搜**（10 题）
-
-- [P1126 [CERC1996] 机器人搬重物](https://www.luogu.com.cn/problem/P1126) · 普及+/提高−
-- [P1491 集合位置](https://www.luogu.com.cn/problem/P1491) · 提高
-- [P2219 [HAOI2007] 修筑绿化带](https://www.luogu.com.cn/problem/P2219) · 提高
-- [P2254 [NOI2005] 瑰丽华尔兹](https://www.luogu.com.cn/problem/P2254) · 提高
-- [P2569 [SCOI2010] 股票交易](https://www.luogu.com.cn/problem/P2569) · 提高
-- [P2738 [USACO4.1] 篱笆回路 Fence Loops](https://www.luogu.com.cn/problem/P2738) · 提高
-- [P2827 [NOIP 2016 提高组] 蚯蚓](https://www.luogu.com.cn/problem/P2827) · 提高
-- [P2923 [USACO08DEC] Winning Checkers G](https://www.luogu.com.cn/problem/P2923) · 提高
-- [P3071 [USACO13JAN] Seating G](https://www.luogu.com.cn/problem/P3071) · 提高
-- [P3419 [POI 2005] SAM-Toy Cars](https://www.luogu.com.cn/problem/P3419) · 提高
-
 **BFS：双向广搜**（10 题）
 
-- [P1027 [NOIP 2001 提高组] Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) · 普及+/提高−
-- [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
-- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
-- [P1133 教主的花园](https://www.luogu.com.cn/problem/P1133) · 普及+/提高−
+- [P1032 [NOIP 2002 提高组] 字串变换（疑似错题）](https://www.luogu.com.cn/problem/P1032) · 普及+/提高−
+- [P1126 [CERC1996] 机器人搬重物](https://www.luogu.com.cn/problem/P1126) · 普及+/提高−
 - [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
-- [P1354 [ICPC 1996 Mid-Central R] 房间最短路问题](https://www.luogu.com.cn/problem/P1354) · 普及+/提高−
-- [P1462 通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) · 普及+/提高−
-- [P1522 [USACO2.4] 牛的旅行 Cow Tours](https://www.luogu.com.cn/problem/P1522) · 普及+/提高−
-- [P1606 [USACO07FEB] Lilypad Pond G](https://www.luogu.com.cn/problem/P1606) · 普及+/提高−
+- [P1225 [CEOI 1999] 黑白棋游戏](https://www.luogu.com.cn/problem/P1225) · 普及+/提高−
+- [P1514 [NOIP 2010 提高组] 引水入城](https://www.luogu.com.cn/problem/P1514) · 提高
+- [P1710 地铁涨价](https://www.luogu.com.cn/problem/P1710) · 提高
+- [P1822 魔法指纹](https://www.luogu.com.cn/problem/P1822) · 提高
+- [P1930 [USACO3.3] 亚瑟王的宫殿](https://www.luogu.com.cn/problem/P1930) · 提高
+- [P1979 [NOIP 2013 提高组] 华容道](https://www.luogu.com.cn/problem/P1979) · 提高+/省选−
+- [P1232 [NOI2013] 树的计数](https://www.luogu.com.cn/problem/P1232) · 省选/NOI−
 
 **BFS：A***（10 题）
 
-- [P1027 [NOIP 2001 提高组] Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) · 普及+/提高−
-- [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
-- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
-- [P1133 教主的花园](https://www.luogu.com.cn/problem/P1133) · 普及+/提高−
-- [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
-- [P1354 [ICPC 1996 Mid-Central R] 房间最短路问题](https://www.luogu.com.cn/problem/P1354) · 普及+/提高−
-- [P1462 通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) · 普及+/提高−
-- [P1522 [USACO2.4] 牛的旅行 Cow Tours](https://www.luogu.com.cn/problem/P1522) · 普及+/提高−
-- [P1606 [USACO07FEB] Lilypad Pond G](https://www.luogu.com.cn/problem/P1606) · 普及+/提高−
+- [P1139 单向双轨道](https://www.luogu.com.cn/problem/P1139) · 提高
+- [P2324 [SCOI2005] 骑士精神](https://www.luogu.com.cn/problem/P2324) · 提高
+- [P2534 [AHOI2012] 铁盘整理](https://www.luogu.com.cn/problem/P2534) · 提高
+- [P2901 [USACO08MAR] Cow Jogging G](https://www.luogu.com.cn/problem/P2901) · 提高
+- [P3032 [USACO11NOV] Binary Sudoku G](https://www.luogu.com.cn/problem/P3032) · 提高
+- [P1120 [CERC 1995] 小木棍](https://www.luogu.com.cn/problem/P1120) · 提高
+- [P1266 [BalticOI 2002] 速度限制](https://www.luogu.com.cn/problem/P1266) · 提高
+- [P1526 [NOI2003] 智破连环阵](https://www.luogu.com.cn/problem/P1526) · NOI/NOI+/CTSC
+- [P16188 [ZJOI2014] 2048](https://www.luogu.com.cn/problem/P16188) · NOI/NOI+/CTSC
+- [P7558 [JOISC 2021] 曲芸飛行 (Day1)](https://www.luogu.com.cn/problem/P7558) · NOI/NOI+/CTSC
 
 **DFS：连通性模型**（10 题）
 
-- [P1027 [NOIP 2001 提高组] Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) · 普及+/提高−
-- [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
-- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
-- [P1133 教主的花园](https://www.luogu.com.cn/problem/P1133) · 普及+/提高−
-- [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
-- [P1354 [ICPC 1996 Mid-Central R] 房间最短路问题](https://www.luogu.com.cn/problem/P1354) · 普及+/提高−
-- [P1462 通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) · 普及+/提高−
-- [P1522 [USACO2.4] 牛的旅行 Cow Tours](https://www.luogu.com.cn/problem/P1522) · 普及+/提高−
-- [P1606 [USACO07FEB] Lilypad Pond G](https://www.luogu.com.cn/problem/P1606) · 普及+/提高−
-
-**DFS：搜索顺序**（37 题）
-
-- [P2670 [NOIP 2015 普及组] 扫雷游戏](https://www.luogu.com.cn/problem/P2670) · 入门
-- [P1149 [NOIP 2008 提高组] 火柴棒等式](https://www.luogu.com.cn/problem/P1149) · 普及−
-- [P2036 [COCI 2008/2009 #2] PERKET](https://www.luogu.com.cn/problem/P2036) · 普及−
-- [P4913 【深基16.例3】二叉树深度](https://www.luogu.com.cn/problem/P4913) · 普及−
-- [P1605 迷宫](https://www.luogu.com.cn/problem/P1605) · 普及−
-- [P1596 [USACO10OCT] Lake Counting S](https://www.luogu.com.cn/problem/P1596) · 普及−
-- [P1101 单词方阵](https://www.luogu.com.cn/problem/P1101) · 普及−
-- [P2404 自然数的拆分问题](https://www.luogu.com.cn/problem/P2404) · 普及−
-- [P1679 神奇的四次方数](https://www.luogu.com.cn/problem/P1679) · 普及−
-- [P1061 [NOIP 2006 普及组] Jam 的计数法](https://www.luogu.com.cn/problem/P1061) · 普及
-- [P1219 [USACO1.5] 八皇后 Checker Challenge](https://www.luogu.com.cn/problem/P1219) · 普及
-- [P1019 [NOIP 2000 提高组] 单词接龙（疑似错题）](https://www.luogu.com.cn/problem/P1019) · 普及
-- [P2895 [USACO08FEB] Meteor Shower S](https://www.luogu.com.cn/problem/P2895) · 普及
-- [P1238 走迷宫](https://www.luogu.com.cn/problem/P1238) · 普及
-- [P2960 [USACO09OCT] Invasion of the Milkweed G](https://www.luogu.com.cn/problem/P2960) · 普及
-- [SP4580 ABCDEF](https://www.luogu.com.cn/problem/SP4580) · 普及
-- [P1874 快速求和](https://www.luogu.com.cn/problem/P1874) · 普及
-- [P1013 [NOIP 1998 提高组] 进制位](https://www.luogu.com.cn/problem/P1013) · 普及+/提高−
-- [P4799 [CEOI 2015] 世界冰球锦标赛 (Day2)](https://www.luogu.com.cn/problem/P4799) · 普及+/提高−
-- [SP7579 YOKOF - Power Calculus](https://www.luogu.com.cn/problem/SP7579) · 普及+/提高−
-- [P1441 砝码称重](https://www.luogu.com.cn/problem/P1441) · 普及+/提高−
-- [P1027 [NOIP 2001 提高组] Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) · 普及+/提高−
-- [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
-- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
-- [P1133 教主的花园](https://www.luogu.com.cn/problem/P1133) · 普及+/提高−
-- [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
-- [P1354 [ICPC 1996 Mid-Central R] 房间最短路问题](https://www.luogu.com.cn/problem/P1354) · 普及+/提高−
-- [P1462 通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) · 普及+/提高−
-- [P1522 [USACO2.4] 牛的旅行 Cow Tours](https://www.luogu.com.cn/problem/P1522) · 普及+/提高−
-- [P1606 [USACO07FEB] Lilypad Pond G](https://www.luogu.com.cn/problem/P1606) · 普及+/提高−
-- [P2668 [NOIP 2015 提高组] 斗地主](https://www.luogu.com.cn/problem/P2668) · 提高
-- [P2324 [SCOI2005] 骑士精神](https://www.luogu.com.cn/problem/P2324) · 提高
-- [P5507 机关](https://www.luogu.com.cn/problem/P5507) · 提高
-- [P2831 [NOIP 2016 提高组] 愤怒的小鸟](https://www.luogu.com.cn/problem/P2831) · 提高
-- [P4127 [AHOI2009] 同类分布](https://www.luogu.com.cn/problem/P4127) · 提高
-- [P1514 [NOIP 2010 提高组] 引水入城](https://www.luogu.com.cn/problem/P1514) · 提高
-
-**DFS：剪枝与优化**（21 题）
-
+- [P1030 [NOIP 2001 普及组] 求先序排列](https://www.luogu.com.cn/problem/P1030) · 普及−
 - [P1036 [NOIP 2002 普及组] 选数](https://www.luogu.com.cn/problem/P1036) · 普及−
-- [P2003 [CRCI2007-2008] PLATFORME 平板](https://www.luogu.com.cn/problem/P2003) · 普及−
-- [P1025 [NOIP 2001 提高组] 数的划分](https://www.luogu.com.cn/problem/P1025) · 普及
-- [P2340 [USACO03FALL] Cow Exhibition G](https://www.luogu.com.cn/problem/P2340) · 普及
-- [P3956 [NOIP 2017 普及组] 棋盘](https://www.luogu.com.cn/problem/P3956) · 普及+/提高−
-- [P1032 [NOIP 2002 提高组] 字串变换（疑似错题）](https://www.luogu.com.cn/problem/P1032) · 普及+/提高−
-- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
-- [P1731 [NOI1999] 生日蛋糕](https://www.luogu.com.cn/problem/P1731) · 普及+/提高−
+- [P1049 [NOIP 2001 普及组] 装箱问题](https://www.luogu.com.cn/problem/P1049) · 普及−
+- [P1157 组合的输出](https://www.luogu.com.cn/problem/P1157) · 普及−
+- [P1218 [USACO1.5] 特殊的质数肋骨 Superprime Rib](https://www.luogu.com.cn/problem/P1218) · 普及−
+- [P1252 马拉松接力赛](https://www.luogu.com.cn/problem/P1252) · 普及−
+- [P1294 高手去散步](https://www.luogu.com.cn/problem/P1294) · 普及−
+- [P1644 跳马问题](https://www.luogu.com.cn/problem/P1644) · 普及−
+- [B3625 迷宫寻路](https://www.luogu.com.cn/problem/B3625) · 普及−
+- [B4292 [蓝桥杯青少年组省赛 2022] 路线](https://www.luogu.com.cn/problem/B4292) · 普及−
+
+**DFS：搜索顺序**（10 题）
+
 - [P1004 [NOIP 2000 提高组] 方格取数](https://www.luogu.com.cn/problem/P1004) · 普及+/提高−
-- [P1120 [CERC 1995] 小木棍](https://www.luogu.com.cn/problem/P1120) · 提高
-- [CF525E Anya and Cubes](https://www.luogu.com.cn/problem/CF525E) · 提高
-- [P1312 [NOIP 2011 提高组] Mayan 游戏](https://www.luogu.com.cn/problem/P1312) · 提高
-- [P1528 切蛋糕【疑似错题】](https://www.luogu.com.cn/problem/P1528) · 提高
-- [P1463 [POI 2001 R1 / ZJOI2006 / HAOI2007] 反素数](https://www.luogu.com.cn/problem/P1463) · 提高
-- [P1074 [NOIP 2009 提高组] 靶形数独](https://www.luogu.com.cn/problem/P1074) · 提高
+- [P1043 [NOIP 2003 普及组] 数字游戏](https://www.luogu.com.cn/problem/P1043) · 普及+/提高−
+- [P1239 计数器](https://www.luogu.com.cn/problem/P1239) · 普及+/提高−
 - [P1092 [NOIP 2004 提高组] 虫食算](https://www.luogu.com.cn/problem/P1092) · 提高
-- [P1283 [ICPC 1999 Tehran R] 平板涂色](https://www.luogu.com.cn/problem/P1283) · 提高
-- [P1491 集合位置](https://www.luogu.com.cn/problem/P1491) · 提高
-- [P1559 运动员最佳匹配问题](https://www.luogu.com.cn/problem/P1559) · 提高
-- [P1585 魔法阵](https://www.luogu.com.cn/problem/P1585) · 提高
-- [P1763 埃及分数](https://www.luogu.com.cn/problem/P1763) · 提高+/省选−
-
-**DFS：迭代加深**（10 题）
-
-- [P1027 [NOIP 2001 提高组] Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) · 普及+/提高−
-- [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
-- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
-- [P1133 教主的花园](https://www.luogu.com.cn/problem/P1133) · 普及+/提高−
-- [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
-- [P1354 [ICPC 1996 Mid-Central R] 房间最短路问题](https://www.luogu.com.cn/problem/P1354) · 普及+/提高−
-- [P1462 通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) · 普及+/提高−
-- [P1522 [USACO2.4] 牛的旅行 Cow Tours](https://www.luogu.com.cn/problem/P1522) · 普及+/提高−
-- [P1606 [USACO07FEB] Lilypad Pond G](https://www.luogu.com.cn/problem/P1606) · 普及+/提高−
-
-**DFS：双向 DFS**（10 题）
-
-- [P1092 [NOIP 2004 提高组] 虫食算](https://www.luogu.com.cn/problem/P1092) · 提高
-- [P1120 [CERC 1995] 小木棍](https://www.luogu.com.cn/problem/P1120) · 提高
 - [P1128 [HNOI2001] 求正整数](https://www.luogu.com.cn/problem/P1128) · 提高
 - [P1245 电话号码](https://www.luogu.com.cn/problem/P1245) · 提高
 - [P1283 [ICPC 1999 Tehran R] 平板涂色](https://www.luogu.com.cn/problem/P1283) · 提高
 - [P1312 [NOIP 2011 提高组] Mayan 游戏](https://www.luogu.com.cn/problem/P1312) · 提高
 - [P1463 [POI 2001 R1 / ZJOI2006 / HAOI2007] 反素数](https://www.luogu.com.cn/problem/P1463) · 提高
 - [P1477 [NOI2008] 假面舞会](https://www.luogu.com.cn/problem/P1477) · 提高
-- [P1399 [NOI2013] 快餐店](https://www.luogu.com.cn/problem/P1399) · 提高+/省选−
-- [P1232 [NOI2013] 树的计数](https://www.luogu.com.cn/problem/P1232) · 省选/NOI−
+
+**DFS：剪枝与优化**（10 题）
+
+- [P1559 运动员最佳匹配问题](https://www.luogu.com.cn/problem/P1559) · 提高
+- [P1585 魔法阵](https://www.luogu.com.cn/problem/P1585) · 提高
+- [P2236 [HNOI2002] 彩票](https://www.luogu.com.cn/problem/P2236) · 提高
+- [P2258 [NOIP 2014 普及组] 子矩阵](https://www.luogu.com.cn/problem/P2258) · 提高
+- [P2396 yyy loves Maths VII](https://www.luogu.com.cn/problem/P2396) · 提高
+- [P2567 [SCOI2010] 幸运数字](https://www.luogu.com.cn/problem/P2567) · 提高
+- [P3053 [USACO12OPEN] Unlocking Blocks S](https://www.luogu.com.cn/problem/P3053) · 提高
+- [P3154 [CQOI2009] 循环赛](https://www.luogu.com.cn/problem/P3154) · 提高
+- [B3791 [信息与未来 2023] 电路布线](https://www.luogu.com.cn/problem/B3791) · 提高
+- [P3947 肝活动](https://www.luogu.com.cn/problem/P3947) · 提高
+
+**DFS：迭代加深**（7 题）
+
+- [P1374 进攻幽暗城](https://www.luogu.com.cn/problem/P1374) · 普及+/提高−
+- [P2346 四子连棋](https://www.luogu.com.cn/problem/P2346) · 普及+/提高−
+- [P10489 [IOI 1994] The Buses](https://www.luogu.com.cn/problem/P10489) · 普及+/提高−
+- [P10494 [USACO02FEB] Power Hungry Cows](https://www.luogu.com.cn/problem/P10494) · 提高
+- [P12431 [BalticOI 2025] Gingerbread](https://www.luogu.com.cn/problem/P12431) · 提高
+- [P1763 埃及分数](https://www.luogu.com.cn/problem/P1763) · 提高+/省选−
+- [P16188 [ZJOI2014] 2048](https://www.luogu.com.cn/problem/P16188) · NOI/NOI+/CTSC
+
+**DFS：双向 DFS**（10 题）
+
+- [P8906 [USACO22DEC] Breakdown P](https://www.luogu.com.cn/problem/P8906) · 提高+/省选−
+- [P7105 「C.E.L.U-01」门禁](https://www.luogu.com.cn/problem/P7105) · 省选/NOI−
+- [P12038 [USTCPC 2025] 送温暖](https://www.luogu.com.cn/problem/P12038) · 省选/NOI−
+- [P12904 [NERC 2020] Equilibrium Point /\/\](https://www.luogu.com.cn/problem/P12904) · 省选/NOI−
+- [P13673 [GCPC 2023] Highway Combinatorics](https://www.luogu.com.cn/problem/P13673) · 省选/NOI−
+- [P13725 [GCPC 2024] Jigsaw Present](https://www.luogu.com.cn/problem/P13725) · 省选/NOI−
+- [P15490 [IOI 2004] Polygon 多边形](https://www.luogu.com.cn/problem/P15490) · 省选/NOI−
+- [B4299 [蓝桥杯青少年组国赛 2022] 路线](https://www.luogu.com.cn/problem/B4299) · NOI/NOI+/CTSC
+- [P5972 [PA 2019] Desant](https://www.luogu.com.cn/problem/P5972) · NOI/NOI+/CTSC
+- [P6962 [NEERC 2017] Knapsack Cryptosystem](https://www.luogu.com.cn/problem/P6962) · NOI/NOI+/CTSC
 
 **DFS：IDA***（10 题）
 
-- [P1027 [NOIP 2001 提高组] Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) · 普及+/提高−
-- [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
-- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
-- [P1133 教主的花园](https://www.luogu.com.cn/problem/P1133) · 普及+/提高−
-- [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
-- [P1354 [ICPC 1996 Mid-Central R] 房间最短路问题](https://www.luogu.com.cn/problem/P1354) · 普及+/提高−
-- [P1462 通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) · 普及+/提高−
-- [P1522 [USACO2.4] 牛的旅行 Cow Tours](https://www.luogu.com.cn/problem/P1522) · 普及+/提高−
-- [P1606 [USACO07FEB] Lilypad Pond G](https://www.luogu.com.cn/problem/P1606) · 普及+/提高−
+- [P2775 机器人路径规划问题（疑似错题）](https://www.luogu.com.cn/problem/P2775) · 暂无评定
+- [P3030 [USACO11NOV] Tile Exchanging S](https://www.luogu.com.cn/problem/P3030) · 普及
+- [P10488 [BAPC 2006 资格赛] Booksort](https://www.luogu.com.cn/problem/P10488) · 普及+/提高−
+- [P5507 机关](https://www.luogu.com.cn/problem/P5507) · 提高
+- [P7271 [BalticOI 2002] Speed Limits (Day1)](https://www.luogu.com.cn/problem/P7271) · 提高
+- [P1139 单向双轨道](https://www.luogu.com.cn/problem/P1139) · 提高
+- [P2324 [SCOI2005] 骑士精神](https://www.luogu.com.cn/problem/P2324) · 提高
+- [P2540 [NOIP 2015 提高组] 斗地主 加强版](https://www.luogu.com.cn/problem/P2540) · 省选/NOI−
+- [P16188 [ZJOI2014] 2048](https://www.luogu.com.cn/problem/P16188) · NOI/NOI+/CTSC
+- [P7558 [JOISC 2021] 曲芸飛行 (Day1)](https://www.luogu.com.cn/problem/P7558) · NOI/NOI+/CTSC
 
 #### 图基础
 
 **树与图存储（邻接表）**（10 题）
 
-- [B3625 迷宫寻路](https://www.luogu.com.cn/problem/B3625) · 普及−
-- [B4292 [蓝桥杯青少年组省赛 2022] 路线](https://www.luogu.com.cn/problem/B4292) · 普及−
-- [P5318 【深基18.例3】查找文献](https://www.luogu.com.cn/problem/P5318) · 普及−
-- [P10109 [GESP202312 六级] 工作沟通](https://www.luogu.com.cn/problem/P10109) · 普及−
-- [P10477 [NWERC 2003] Subway tree systems](https://www.luogu.com.cn/problem/P10477) · 普及
-- [P10722 [GESP202406 六级] 二叉树](https://www.luogu.com.cn/problem/P10722) · 普及
-- [P11280 「GFOI Round 2」Jom & Terry](https://www.luogu.com.cn/problem/P11280) · 普及
-- [P14552 [ROI 2013 Day1] 乌拉尔冰球赛](https://www.luogu.com.cn/problem/P14552) · 普及
-- [P17014 [GESP202606 七级] 染色](https://www.luogu.com.cn/problem/P17014) · 普及
-- [P17459 [GESP202609 七级] 必经之路](https://www.luogu.com.cn/problem/P17459) · 普及
-
-**树与图遍历**（11 题）
-
-- [B3625 迷宫寻路](https://www.luogu.com.cn/problem/B3625) · 普及−
-- [B4292 [蓝桥杯青少年组省赛 2022] 路线](https://www.luogu.com.cn/problem/B4292) · 普及−
 - [P5318 【深基18.例3】查找文献](https://www.luogu.com.cn/problem/P5318) · 普及−
 - [P10109 [GESP202312 六级] 工作沟通](https://www.luogu.com.cn/problem/P10109) · 普及−
 - [P10477 [NWERC 2003] Subway tree systems](https://www.luogu.com.cn/problem/P10477) · 普及
@@ -1181,254 +800,200 @@
 - [P17014 [GESP202606 七级] 染色](https://www.luogu.com.cn/problem/P17014) · 普及
 - [P17459 [GESP202609 七级] 必经之路](https://www.luogu.com.cn/problem/P17459) · 普及
 - [P1892 [BalticOI 2003] 团伙 (Day 2)](https://www.luogu.com.cn/problem/P1892) · 普及+/提高−
+- [P5543 [USACO19FEB] The Great Revegetation S](https://www.luogu.com.cn/problem/P5543) · 普及+/提高−
 
-**拓扑排序**（18 题）
+**树与图遍历**（10 题）
 
-- [P7113 [NOIP2020] 排水系统](https://www.luogu.com.cn/problem/P7113) · 普及
-- [P4017 最大食物链计数](https://www.luogu.com.cn/problem/P4017) · 普及
-- [P1113 [USACO02FEB] 杂务](https://www.luogu.com.cn/problem/P1113) · 普及
-- [P1807 最长路](https://www.luogu.com.cn/problem/P1807) · 普及
-- [P3243 [HNOI2015] 菜肴制作](https://www.luogu.com.cn/problem/P3243) · 普及+/提高−
-- [P1144 最短路计数](https://www.luogu.com.cn/problem/P1144) · 普及+/提高−
-- [P1983 [NOIP 2013 普及组] 车站分级](https://www.luogu.com.cn/problem/P1983) · 普及+/提高−
+- [B2169 树的深度优先遍历序列](https://www.luogu.com.cn/problem/B2169) · 普及−
+- [B2170 树上结点深度](https://www.luogu.com.cn/problem/B2170) · 普及−
+- [B2171 结点子树大小](https://www.luogu.com.cn/problem/B2171) · 普及−
+- [B2172 树的广度优先遍历序列](https://www.luogu.com.cn/problem/B2172) · 普及−
+- [B3642 二叉树的遍历](https://www.luogu.com.cn/problem/B3642) · 普及−
+- [B4562 [合肥市小学组 2024 T4] 量子网络](https://www.luogu.com.cn/problem/B4562) · 普及−
+- [P5908 猫猫和企鹅](https://www.luogu.com.cn/problem/P5908) · 普及−
+- [P9872 [EC Final 2021] DFS Order](https://www.luogu.com.cn/problem/P9872) · 普及−
+- [P11962 [GESP202503 六级] 树上漫步](https://www.luogu.com.cn/problem/P11962) · 普及−
+- [P12343 [蓝桥杯 2025 省 AB/Python B 第二场] 树上寻宝](https://www.luogu.com.cn/problem/P12343) · 普及−
+
+**拓扑排序**（10 题）
+
 - [P1038 [NOIP 2003 提高组] 神经网络](https://www.luogu.com.cn/problem/P1038) · 普及+/提高−
 - [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P1347 [ECNA 2001] 排序](https://www.luogu.com.cn/problem/P1347) · 普及+/提高−
 - [P1685 游览](https://www.luogu.com.cn/problem/P1685) · 普及+/提高−
+- [P1983 [NOIP 2013 普及组] 车站分级](https://www.luogu.com.cn/problem/P1983) · 普及+/提高−
 - [P2169 正则表达式](https://www.luogu.com.cn/problem/P2169) · 普及+/提高−
 - [P2656 采蘑菇](https://www.luogu.com.cn/problem/P2656) · 普及+/提高−
 - [P2881 [USACO07MAR]      Ranking      the      Cows      G](https://www.luogu.com.cn/problem/P2881) · 普及+/提高−
 - [P2899 [USACO08JAN] Cell Phone Network G](https://www.luogu.com.cn/problem/P2899) · 普及+/提高−
-- [P3008 [USACO11JAN] Roads and Planes G](https://www.luogu.com.cn/problem/P3008) · 提高
-- [P3953 [NOIP 2017 提高组] 逛公园](https://www.luogu.com.cn/problem/P3953) · 提高+/省选−
-- [P7077 [CSP-S 2020] 函数调用](https://www.luogu.com.cn/problem/P7077) · 提高+/省选−
+- [P3116 [USACO15JAN] Meeting Time S](https://www.luogu.com.cn/problem/P3116) · 普及+/提高−
+- [P3243 [HNOI2015] 菜肴制作](https://www.luogu.com.cn/problem/P3243) · 普及+/提高−
 
 #### 最短路
 
 **单源最短路：建图方式**（10 题）
 
+- [P1027 [NOIP 2001 提高组] Car 的旅行路线](https://www.luogu.com.cn/problem/P1027) · 普及+/提高−
+- [P1078 [NOIP 2012 普及组] 文化之旅（疑似错题）](https://www.luogu.com.cn/problem/P1078) · 普及+/提高−
+- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
+- [P1133 教主的花园](https://www.luogu.com.cn/problem/P1133) · 普及+/提高−
+- [P1354 [ICPC 1996 Mid-Central R] 房间最短路问题](https://www.luogu.com.cn/problem/P1354) · 普及+/提高−
+- [P1462 通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) · 普及+/提高−
 - [P1099 [NOIP 2007 提高组] 树网的核](https://www.luogu.com.cn/problem/P1099) · 提高
-- [P1186 玛丽卡](https://www.luogu.com.cn/problem/P1186) · 提高
-- [P1266 [BalticOI 2002] 速度限制](https://www.luogu.com.cn/problem/P1266) · 提高
-- [P1442 铁球落地](https://www.luogu.com.cn/problem/P1442) · 提高
-- [P1491 集合位置](https://www.luogu.com.cn/problem/P1491) · 提高
 - [P1772 [ZJOI2006] 物流运输](https://www.luogu.com.cn/problem/P1772) · 提高
-- [P1783 海滩防御](https://www.luogu.com.cn/problem/P1783) · 提高
 - [P1813 拯救小 tim](https://www.luogu.com.cn/problem/P1813) · 提高
 - [P1841 [JSOI2007] 重要的城市](https://www.luogu.com.cn/problem/P1841) · 提高
-- [P1930 [USACO3.3] 亚瑟王的宫殿](https://www.luogu.com.cn/problem/P1930) · 提高
 
 **单源最短路：综合应用**（10 题）
 
-- [P1099 [NOIP 2007 提高组] 树网的核](https://www.luogu.com.cn/problem/P1099) · 提高
-- [P1186 玛丽卡](https://www.luogu.com.cn/problem/P1186) · 提高
-- [P1266 [BalticOI 2002] 速度限制](https://www.luogu.com.cn/problem/P1266) · 提高
-- [P1442 铁球落地](https://www.luogu.com.cn/problem/P1442) · 提高
-- [P1491 集合位置](https://www.luogu.com.cn/problem/P1491) · 提高
-- [P1772 [ZJOI2006] 物流运输](https://www.luogu.com.cn/problem/P1772) · 提高
-- [P1783 海滩防御](https://www.luogu.com.cn/problem/P1783) · 提高
-- [P1813 拯救小 tim](https://www.luogu.com.cn/problem/P1813) · 提高
-- [P1841 [JSOI2007] 重要的城市](https://www.luogu.com.cn/problem/P1841) · 提高
-- [P1930 [USACO3.3] 亚瑟王的宫殿](https://www.luogu.com.cn/problem/P1930) · 提高
+- [P1280 [CHCI 2002 National Competition #2 Juniors] 尼克的任务](https://www.luogu.com.cn/problem/P1280) · 普及
+- [P1339 [USACO09OCT] Heat Wave G](https://www.luogu.com.cn/problem/P1339) · 普及
+- [P1342 [CERC1998] 请柬](https://www.luogu.com.cn/problem/P1342) · 普及
+- [P1529 [USACO2.4] 回家 Bessie Come Home](https://www.luogu.com.cn/problem/P1529) · 普及
+- [P1576 最小花费](https://www.luogu.com.cn/problem/P1576) · 普及
+- [P1629 邮递员送信](https://www.luogu.com.cn/problem/P1629) · 普及
+- [P1522 [USACO2.4] 牛的旅行 Cow Tours](https://www.luogu.com.cn/problem/P1522) · 普及+/提高−
+- [P1608 路径统计](https://www.luogu.com.cn/problem/P1608) · 普及+/提高−
+- [P1875 佳佳的魔法药水【数据有误】](https://www.luogu.com.cn/problem/P1875) · 普及+/提高−
+- [P1261 [CERC2002] 服务器储存信息问题](https://www.luogu.com.cn/problem/P1261) · 省选/NOI−
 
 **单源最短路：扩展应用**（10 题）
 
+- [P1359 租用游艇](https://www.luogu.com.cn/problem/P1359) · 普及−
+- [P1796 汤姆斯的天堂梦](https://www.luogu.com.cn/problem/P1796) · 普及−
+- [P1656 炸铁路](https://www.luogu.com.cn/problem/P1656) · 普及
+- [P1690 贪婪的 Copy](https://www.luogu.com.cn/problem/P1690) · 普及
+- [P1744 采购特价商品](https://www.luogu.com.cn/problem/P1744) · 普及
+- [P1821 [USACO07FEB] Cow Party S](https://www.luogu.com.cn/problem/P1821) · 普及
+- [P1828 [USACO3.2] 香甜的黄油 Sweet Butter](https://www.luogu.com.cn/problem/P1828) · 普及
+- [P1938 [USACO09NOV] Job Hunt S](https://www.luogu.com.cn/problem/P1938) · 普及
 - [P1099 [NOIP 2007 提高组] 树网的核](https://www.luogu.com.cn/problem/P1099) · 提高
-- [P1186 玛丽卡](https://www.luogu.com.cn/problem/P1186) · 提高
-- [P1266 [BalticOI 2002] 速度限制](https://www.luogu.com.cn/problem/P1266) · 提高
-- [P1442 铁球落地](https://www.luogu.com.cn/problem/P1442) · 提高
-- [P1491 集合位置](https://www.luogu.com.cn/problem/P1491) · 提高
-- [P1772 [ZJOI2006] 物流运输](https://www.luogu.com.cn/problem/P1772) · 提高
-- [P1783 海滩防御](https://www.luogu.com.cn/problem/P1783) · 提高
-- [P1813 拯救小 tim](https://www.luogu.com.cn/problem/P1813) · 提高
-- [P1841 [JSOI2007] 重要的城市](https://www.luogu.com.cn/problem/P1841) · 提高
 - [P1261 [CERC2002] 服务器储存信息问题](https://www.luogu.com.cn/problem/P1261) · 省选/NOI−
 
-**Floyd 算法及变形**（23 题）
+**Floyd 算法及变形**（10 题）
 
-- [P1037 [NOIP 2002 普及组] 产生数](https://www.luogu.com.cn/problem/P1037) · 普及
-- [P2910 [USACO08OPEN] Clear And Present Danger S](https://www.luogu.com.cn/problem/P2910) · 普及
-- [P3905 道路重建](https://www.luogu.com.cn/problem/P3905) · 普及
-- [P1744 采购特价商品](https://www.luogu.com.cn/problem/P1744) · 普及
-- [P2888 [USACO07NOV] Cow Hurdles S](https://www.luogu.com.cn/problem/P2888) · 普及
-- [P6175 无向图的最小环问题](https://www.luogu.com.cn/problem/P6175) · 普及
-- [B3611 【模板】传递闭包](https://www.luogu.com.cn/problem/B3611) · 普及
-- [P2419 [USACO08JAN] Cow Contest S](https://www.luogu.com.cn/problem/P2419) · 普及
-- [P10944 Going from u to v or from v to u?](https://www.luogu.com.cn/problem/P10944) · 普及
-- [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) · 普及+/提高−
 - [P2047 [NOI2007] 社交网络](https://www.luogu.com.cn/problem/P2047) · 普及+/提高−
-- [P6464 [传智杯 #2 决赛] 传送门](https://www.luogu.com.cn/problem/P6464) · 普及+/提高−
-- [P1613 跑路](https://www.luogu.com.cn/problem/P1613) · 普及+/提高−
-- [P2966 [USACO09DEC] Cow Toll Paths G](https://www.luogu.com.cn/problem/P2966) · 提高
-- [P10927 [CEOI 1999] Sightseeing trip](https://www.luogu.com.cn/problem/P10927) · 提高
-- [P1099 [NOIP 2007 提高组] 树网的核](https://www.luogu.com.cn/problem/P1099) · 提高
-- [P1266 [BalticOI 2002] 速度限制](https://www.luogu.com.cn/problem/P1266) · 提高
-- [P1841 [JSOI2007] 重要的城市](https://www.luogu.com.cn/problem/P1841) · 提高
+- [P2835 刻录光盘](https://www.luogu.com.cn/problem/P2835) · 普及+/提高−
+- [P2886 [USACO07NOV] Cow Relays G](https://www.luogu.com.cn/problem/P2886) · 普及+/提高−
+- [P5096 [USACO04OPEN] Cave Cows 1](https://www.luogu.com.cn/problem/P5096) · 普及+/提高−
 - [P1850 [NOIP 2016 提高组] 换教室](https://www.luogu.com.cn/problem/P1850) · 提高
+- [P2966 [USACO09DEC] Cow Toll Paths G](https://www.luogu.com.cn/problem/P2966) · 提高
 - [P5839 [USACO19DEC] Moortal Cowmbat G](https://www.luogu.com.cn/problem/P5839) · 提高
-- [P7271 [BalticOI 2002] Speed Limits (Day1)](https://www.luogu.com.cn/problem/P7271) · 提高
 - [P10339 [THUSC 2019] 补给计划](https://www.luogu.com.cn/problem/P10339) · 提高
-- [P7516 [省选联考 2021 A/B 卷] 图函数](https://www.luogu.com.cn/problem/P7516) · 省选/NOI−
+- [P10927 [CEOI 1999] Sightseeing trip](https://www.luogu.com.cn/problem/P10927) · 提高
+- [P3530 [POI 2012] FES-Festival](https://www.luogu.com.cn/problem/P3530) · 提高+/省选−
 
 **SPFA 求负环**（10 题）
 
-- [P1099 [NOIP 2007 提高组] 树网的核](https://www.luogu.com.cn/problem/P1099) · 提高
-- [P1186 玛丽卡](https://www.luogu.com.cn/problem/P1186) · 提高
-- [P1266 [BalticOI 2002] 速度限制](https://www.luogu.com.cn/problem/P1266) · 提高
-- [P1442 铁球落地](https://www.luogu.com.cn/problem/P1442) · 提高
-- [P1491 集合位置](https://www.luogu.com.cn/problem/P1491) · 提高
-- [P1772 [ZJOI2006] 物流运输](https://www.luogu.com.cn/problem/P1772) · 提高
-- [P1783 海滩防御](https://www.luogu.com.cn/problem/P1783) · 提高
-- [P1813 拯救小 tim](https://www.luogu.com.cn/problem/P1813) · 提高
-- [P1841 [JSOI2007] 重要的城市](https://www.luogu.com.cn/problem/P1841) · 提高
-- [P1930 [USACO3.3] 亚瑟王的宫殿](https://www.luogu.com.cn/problem/P1930) · 提高
+- [P2850 [USACO06DEC] Wormholes G](https://www.luogu.com.cn/problem/P2850) · 普及
+- [P3385 【模板】负环](https://www.luogu.com.cn/problem/P3385) · 普及
+- [P6175 无向图的最小环问题](https://www.luogu.com.cn/problem/P6175) · 普及
+- [P2136 拉近距离](https://www.luogu.com.cn/problem/P2136) · 普及+/提高−
+- [P2868 [USACO07DEC] Sightseeing Cows G](https://www.luogu.com.cn/problem/P2868) · 提高
+- [P14038 [PAIO 2025] Adventure Plan](https://www.luogu.com.cn/problem/P14038) · 提高
+- [P7624 [AHOI2021初中组] 地铁](https://www.luogu.com.cn/problem/P7624) · 提高+/省选−
+- [P3288 [SCOI2014] 方伯伯运椰子](https://www.luogu.com.cn/problem/P3288) · 省选/NOI−
+- [P10044 [CCPC 2023 北京市赛] 最小环](https://www.luogu.com.cn/problem/P10044) · 省选/NOI−
+- [P3208 [HNOI2010] 矩阵](https://www.luogu.com.cn/problem/P3208) · NOI/NOI+/CTSC
 
-**差分约束**（13 题）
+**差分约束**（10 题）
 
-- [P1993 小 K 的农场](https://www.luogu.com.cn/problem/P1993) · 普及+/提高−
-- [P5960 【模板】差分约束](https://www.luogu.com.cn/problem/P5960) · 普及+/提高−
 - [P3275 [SCOI2011] 糖果](https://www.luogu.com.cn/problem/P3275) · 提高
+- [P4578 [FJOI2018] 所罗门王的宝藏](https://www.luogu.com.cn/problem/P4578) · 提高
+- [P4926 [1007] 倍杀测量者](https://www.luogu.com.cn/problem/P4926) · 提高+/省选−
+- [P12976 受力分析 Force](https://www.luogu.com.cn/problem/P12976) · 提高+/省选−
 - [P2474 [SCOI2008] 天平](https://www.luogu.com.cn/problem/P2474) · 省选/NOI−
 - [P3084 [USACO13OPEN] Photo G](https://www.luogu.com.cn/problem/P3084) · 省选/NOI−
 - [P5532 [CCO 2019] Sirtet](https://www.luogu.com.cn/problem/P5532) · 省选/NOI−
 - [P7515 [省选联考 2021 A 卷] 矩阵游戏](https://www.luogu.com.cn/problem/P7515) · 省选/NOI−
 - [P11427 [清华集训 2024] 绝顶之战](https://www.luogu.com.cn/problem/P11427) · 省选/NOI−
 - [P17588 UTVPI](https://www.luogu.com.cn/problem/P17588) · 省选/NOI−
-- [P1117 [NOI2016] 优秀的拆分](https://www.luogu.com.cn/problem/P1117) · 省选/NOI−
-- [P1600 [NOIP 2016 提高组] 天天爱跑步](https://www.luogu.com.cn/problem/P1600) · 省选/NOI−
-- [P2463 [SDOI2008] Sandy 的卡片](https://www.luogu.com.cn/problem/P2463) · 省选/NOI−
-- [P3228 [HNOI2013] 数列](https://www.luogu.com.cn/problem/P3228) · 省选/NOI−
 
 #### 最小生成树
 
-**最小生成树：典型应用**（26 题）
+**最小生成树：典型应用**（10 题）
 
-- [P1902 刺杀大使](https://www.luogu.com.cn/problem/P1902) · 普及
-- [P1396 营救](https://www.luogu.com.cn/problem/P1396) · 普及
-- [P1661 扩散](https://www.luogu.com.cn/problem/P1661) · 普及
-- [P1111 修复公路](https://www.luogu.com.cn/problem/P1111) · 普及
-- [P3366 【模板】最小生成树](https://www.luogu.com.cn/problem/P3366) · 普及
-- [P2330 [SCOI2005] 繁忙的都市](https://www.luogu.com.cn/problem/P2330) · 普及
-- [P1547 [USACO05MAR] Out of Hay S](https://www.luogu.com.cn/problem/P1547) · 普及
-- [P1194 买礼物](https://www.luogu.com.cn/problem/P1194) · 普及
-- [P1195 口袋的天空](https://www.luogu.com.cn/problem/P1195) · 普及
-- [P1550 [USACO08OCT] Watering Hole G](https://www.luogu.com.cn/problem/P1550) · 普及
-- [P2323 [HNOI2006] 公路修建问题](https://www.luogu.com.cn/problem/P2323) · 普及+/提高−
-- [P4047 [JSOI2010] 部落划分](https://www.luogu.com.cn/problem/P4047) · 普及+/提高−
-- [CF1245D Shichikuji and Power Grid](https://www.luogu.com.cn/problem/CF1245D) · 普及+/提高−
-- [P3623 [APIO2008] 免费道路](https://www.luogu.com.cn/problem/P3623) · 普及+/提高−
-- [P1265 公路修建](https://www.luogu.com.cn/problem/P1265) · 普及+/提高−
-- [P1340 [IOI 2003] 兽径管理](https://www.luogu.com.cn/problem/P1340) · 普及+/提高−
-- [P1783 海滩防御](https://www.luogu.com.cn/problem/P1783) · 提高
-- [P14362 [CSP-S 2025] 道路修复](https://www.luogu.com.cn/problem/P14362) · 提高
 - [P1370 Charlie 的云笔记序列](https://www.luogu.com.cn/problem/P1370) · 提高
-- [P1967 [NOIP 2013 提高组] 货车运输](https://www.luogu.com.cn/problem/P1967) · 提高
-- [P2266 爱的供养](https://www.luogu.com.cn/problem/P2266) · 提高
 - [P2573 [SCOI2012] 滑雪](https://www.luogu.com.cn/problem/P2573) · 提高
 - [P2632 Explorer](https://www.luogu.com.cn/problem/P2632) · 提高
 - [P3104 [USACO14MAR] Counting Friends G](https://www.luogu.com.cn/problem/P3104) · 提高
 - [P3141 [USACO16FEB] Fenced In P](https://www.luogu.com.cn/problem/P3141) · 提高
-- [CF1120D Power Tree](https://www.luogu.com.cn/problem/CF1120D) · 省选/NOI−
+- [P2245 星际导航](https://www.luogu.com.cn/problem/P2245) · 提高
+- [P3101 [USACO14JAN] Ski Course Rating G](https://www.luogu.com.cn/problem/P3101) · 提高
+- [P4616 [COCI 2017/2018 #5] Pictionary](https://www.luogu.com.cn/problem/P4616) · 提高
+- [P9235 [蓝桥杯 2023 省 A] 网络稳定性](https://www.luogu.com.cn/problem/P9235) · 提高
+- [P9638 「yyOI R1」youyou 的军训](https://www.luogu.com.cn/problem/P9638) · 提高
 
 **最小生成树：扩展应用**（10 题）
 
+- [P2619 [国家集训队] Tree I](https://www.luogu.com.cn/problem/P2619) · 提高+/省选−
 - [P2076 曼哈顿距离最小生成树](https://www.luogu.com.cn/problem/P2076) · 省选/NOI−
-- [P2387 [NOI2014] 魔法森林](https://www.luogu.com.cn/problem/P2387) · 省选/NOI−
 - [P2792 [JSOI2008] 小店购物](https://www.luogu.com.cn/problem/P2792) · 省选/NOI−
-- [P2906 [USACO08OPEN] Cow Neighborhoods G](https://www.luogu.com.cn/problem/P2906) · 省选/NOI−
 - [P3037 [USACO11DEC] Simplifying the Farm G](https://www.luogu.com.cn/problem/P3037) · 省选/NOI−
-- [P3206 [HNOI2010] 城市建设](https://www.luogu.com.cn/problem/P3206) · 省选/NOI−
 - [P3249 [HNOI2016] 矿区](https://www.luogu.com.cn/problem/P3249) · 省选/NOI−
 - [P3264 [JLOI2015] 管道连接](https://www.luogu.com.cn/problem/P3264) · 省选/NOI−
 - [P3280 [SCOI2013] 摩托车交易](https://www.luogu.com.cn/problem/P3280) · 省选/NOI−
 - [P3317 [SDOI2014] 重建](https://www.luogu.com.cn/problem/P3317) · 省选/NOI−
+- [P3639 [APIO2013] 道路费用](https://www.luogu.com.cn/problem/P3639) · 省选/NOI−
+- [P3665 [USACO17OPEN] Switch Grass P](https://www.luogu.com.cn/problem/P3665) · 省选/NOI−
 
 #### 二分图
 
 **染色法**（10 题）
 
-- [P1263 [CEOI 2002] Royal guards](https://www.luogu.com.cn/problem/P1263) · 省选/NOI−
-- [P1402 酒店之王](https://www.luogu.com.cn/problem/P1402) · 省选/NOI−
-- [P1963 [NOI2009] 变换序列](https://www.luogu.com.cn/problem/P1963) · 省选/NOI−
-- [P2172 [国家集训队] 部落战争](https://www.luogu.com.cn/problem/P2172) · 省选/NOI−
-- [P2175 小Z的游戏分队](https://www.luogu.com.cn/problem/P2175) · 省选/NOI−
-- [P2423 [HEOI2012] 朋友圈](https://www.luogu.com.cn/problem/P2423) · 省选/NOI−
-- [P2445 [SDOI2005] 动物园](https://www.luogu.com.cn/problem/P2445) · 省选/NOI−
-- [P2499 [SDOI2012] 象棋](https://www.luogu.com.cn/problem/P2499) · 省选/NOI−
-- [P2764 最小路径覆盖问题](https://www.luogu.com.cn/problem/P2764) · 省选/NOI−
-- [P2774 方格取数问题](https://www.luogu.com.cn/problem/P2774) · 省选/NOI−
+- [P1407 [国家集训队] 稳定婚姻](https://www.luogu.com.cn/problem/P1407) · 提高
+- [P2055 [ZJOI2009] 假期的宿舍](https://www.luogu.com.cn/problem/P2055) · 提高
+- [P2417 [SEERC 2000] 课程](https://www.luogu.com.cn/problem/P2417) · 提高
+- [P2457 [SDOI2006] 仓库管理员的烦恼](https://www.luogu.com.cn/problem/P2457) · 提高
+- [P2526 [SHOI2001] 小狗散步](https://www.luogu.com.cn/problem/P2526) · 提高
+- [P2825 [HEOI2016/TJOI2016] 游戏](https://www.luogu.com.cn/problem/P2825) · 提高
+- [P3033 [USACO11NOV] Cow Steeplechase G](https://www.luogu.com.cn/problem/P3033) · 提高
+- [P1129 [ZJOI2007] 矩阵游戏](https://www.luogu.com.cn/problem/P1129) · 提高+/省选−
+- [P1155 [NOIP 2008 提高组] 双栈排序](https://www.luogu.com.cn/problem/P1155) · 提高+/省选−
+- [P1285 [NEERC 2001] 队员分组](https://www.luogu.com.cn/problem/P1285) · 提高+/省选−
 
 **匈牙利算法**（10 题）
 
-- [P1263 [CEOI 2002] Royal guards](https://www.luogu.com.cn/problem/P1263) · 省选/NOI−
-- [P1402 酒店之王](https://www.luogu.com.cn/problem/P1402) · 省选/NOI−
-- [P1963 [NOI2009] 变换序列](https://www.luogu.com.cn/problem/P1963) · 省选/NOI−
-- [P2172 [国家集训队] 部落战争](https://www.luogu.com.cn/problem/P2172) · 省选/NOI−
-- [P2175 小Z的游戏分队](https://www.luogu.com.cn/problem/P2175) · 省选/NOI−
-- [P2423 [HEOI2012] 朋友圈](https://www.luogu.com.cn/problem/P2423) · 省选/NOI−
-- [P2445 [SDOI2005] 动物园](https://www.luogu.com.cn/problem/P2445) · 省选/NOI−
-- [P2499 [SDOI2012] 象棋](https://www.luogu.com.cn/problem/P2499) · 省选/NOI−
-- [P2764 最小路径覆盖问题](https://www.luogu.com.cn/problem/P2764) · 省选/NOI−
-- [P2774 方格取数问题](https://www.luogu.com.cn/problem/P2774) · 省选/NOI−
-
-**二分图匹配**（15 题）
-
-- [P1330 封锁阳光大学](https://www.luogu.com.cn/problem/P1330) · 普及
-- [P1525 [NOIP 2010 提高组] 关押罪犯](https://www.luogu.com.cn/problem/P1525) · 普及+/提高−
-- [P3386 【模板】二分图最大匹配](https://www.luogu.com.cn/problem/P3386) · 普及+/提高−
+- [P1640 [SCOI2010] 连续攻击游戏](https://www.luogu.com.cn/problem/P1640) · 普及+/提高−
+- [P1894 [USACO4.2] 完美的牛栏The Perfect Stall](https://www.luogu.com.cn/problem/P1894) · 普及+/提高−
+- [P2071 座位安排](https://www.luogu.com.cn/problem/P2071) · 普及+/提高−
+- [P2319 [HNOI2006] 超级英雄](https://www.luogu.com.cn/problem/P2319) · 普及+/提高−
 - [P2756 飞行员配对方案问题](https://www.luogu.com.cn/problem/P2756) · 普及+/提高−
-- [P1407 [国家集训队] 稳定婚姻](https://www.luogu.com.cn/problem/P1407) · 提高
-- [P1402 酒店之王](https://www.luogu.com.cn/problem/P1402) · 省选/NOI−
-- [P2764 最小路径覆盖问题](https://www.luogu.com.cn/problem/P2764) · 省选/NOI−
+- [P3386 【模板】二分图最大匹配](https://www.luogu.com.cn/problem/P3386) · 普及+/提高−
+- [B3605 [图论与代数结构 401] 二分图匹配](https://www.luogu.com.cn/problem/B3605) · 普及+/提高−
+- [P2065 [TJOI2011] 卡片](https://www.luogu.com.cn/problem/P2065) · 提高+/省选−
+- [P2763 试题库问题](https://www.luogu.com.cn/problem/P2763) · 提高+/省选−
+- [P3355 骑士共存问题](https://www.luogu.com.cn/problem/P3355) · 提高+/省选−
+
+**二分图匹配**（10 题）
+
+- [P4258 [WC2016] 挑战NPC](https://www.luogu.com.cn/problem/P4258) · 省选/NOI−
+- [P6113 【模板】一般图最大匹配](https://www.luogu.com.cn/problem/P6113) · 省选/NOI−
 - [P1263 [CEOI 2002] Royal guards](https://www.luogu.com.cn/problem/P1263) · 省选/NOI−
+- [P1402 酒店之王](https://www.luogu.com.cn/problem/P1402) · 省选/NOI−
 - [P1963 [NOI2009] 变换序列](https://www.luogu.com.cn/problem/P1963) · 省选/NOI−
 - [P2172 [国家集训队] 部落战争](https://www.luogu.com.cn/problem/P2172) · 省选/NOI−
 - [P2175 小Z的游戏分队](https://www.luogu.com.cn/problem/P2175) · 省选/NOI−
 - [P2423 [HEOI2012] 朋友圈](https://www.luogu.com.cn/problem/P2423) · 省选/NOI−
 - [P2445 [SDOI2005] 动物园](https://www.luogu.com.cn/problem/P2445) · 省选/NOI−
 - [P2499 [SDOI2012] 象棋](https://www.luogu.com.cn/problem/P2499) · 省选/NOI−
-- [P2774 方格取数问题](https://www.luogu.com.cn/problem/P2774) · 省选/NOI−
 
 #### 图论进阶
 
-**最近公共祖先 LCA**（19 题）
+**最近公共祖先 LCA**（10 题）
 
-- [P3884 [JLOI2009] 二叉树问题](https://www.luogu.com.cn/problem/P3884) · 普及
-- [P3379 【模板】最近公共祖先（LCA）](https://www.luogu.com.cn/problem/P3379) · 普及
-- [P5836 [USACO19DEC] Milk Visits S](https://www.luogu.com.cn/problem/P5836) · 普及
-- [P10113 [GESP202312 八级] 大量的工作沟通](https://www.luogu.com.cn/problem/P10113) · 普及
-- [P5002 专心OI - 找祖先](https://www.luogu.com.cn/problem/P5002) · 普及
-- [P8805 [蓝桥杯 2022 国 B] 机房](https://www.luogu.com.cn/problem/P8805) · 普及+/提高−
-- [P6869 [COCI 2019/2020 #5] Putovanje](https://www.luogu.com.cn/problem/P6869) · 普及+/提高−
-- [P8972 『GROI-R1』 一切都已过去](https://www.luogu.com.cn/problem/P8972) · 普及+/提高−
-- [P9433 [NAPC-#1] Stage5 - Conveyors](https://www.luogu.com.cn/problem/P9433) · 提高
+- [P2597 [ZJOI2012] 灾难](https://www.luogu.com.cn/problem/P2597) · 提高+/省选−
+- [P2633 Count on a tree](https://www.luogu.com.cn/problem/P2633) · 提高+/省选−
+- [P2934 [USACO09JAN] Safe Travel G](https://www.luogu.com.cn/problem/P2934) · 提高+/省选−
+- [P3533 [POI 2012] RAN-Rendezvous](https://www.luogu.com.cn/problem/P3533) · 提高+/省选−
 - [P1852 [国家集训队] 跳跳棋](https://www.luogu.com.cn/problem/P1852) · 省选/NOI−
-- [P1600 [NOIP 2016 提高组] 天天爱跑步](https://www.luogu.com.cn/problem/P1600) · 省选/NOI−
 - [P2495 【模板】虚树 / [SDOI2011] 消耗战](https://www.luogu.com.cn/problem/P2495) · 省选/NOI−
-- [P2542 [AHOI2005] 航线规划](https://www.luogu.com.cn/problem/P2542) · 省选/NOI−
 - [P3233 [HNOI2014] 世界树](https://www.luogu.com.cn/problem/P3233) · 省选/NOI−
-- [P3241 [HNOI2015] 开店](https://www.luogu.com.cn/problem/P3241) · 省选/NOI−
-- [P3242 [HNOI2015] 接水果](https://www.luogu.com.cn/problem/P3242) · 省选/NOI−
-- [P3248 [HNOI2016] 树](https://www.luogu.com.cn/problem/P3248) · 省选/NOI−
-- [P3250 [HNOI2016] 网络](https://www.luogu.com.cn/problem/P3250) · 省选/NOI−
-- [P3292 [SCOI2016] 幸运数字](https://www.luogu.com.cn/problem/P3292) · 省选/NOI−
+- [P3320 [SDOI2015] 寻宝游戏](https://www.luogu.com.cn/problem/P3320) · 省选/NOI−
+- [P4069 [SDOI2016] 游戏](https://www.luogu.com.cn/problem/P4069) · 省选/NOI−
+- [P4211 [LNOI2014] LCA](https://www.luogu.com.cn/problem/P4211) · 省选/NOI−
 
-**有向图强连通分量 SCC**（23 题）
+**有向图强连通分量 SCC**（10 题）
 
-- [P3916 图的遍历](https://www.luogu.com.cn/problem/P3916) · 普及
-- [P1073 [NOIP 2009 提高组] 最优贸易](https://www.luogu.com.cn/problem/P1073) · 普及+/提高−
-- [P2656 采蘑菇](https://www.luogu.com.cn/problem/P2656) · 普及+/提高−
-- [P3387 【模板】缩点 / 强连通分量](https://www.luogu.com.cn/problem/P3387) · 普及+/提高−
-- [P1262 [POI 1996 R3] 间谍网络](https://www.luogu.com.cn/problem/P1262) · 普及+/提高−
-- [B3609 [图论与代数结构 701] 强连通分量](https://www.luogu.com.cn/problem/B3609) · 普及+/提高−
-- [P2863 [USACO06JAN] The Cow Prom S](https://www.luogu.com.cn/problem/P2863) · 普及+/提高−
-- [P1726 上白泽慧音](https://www.luogu.com.cn/problem/P1726) · 普及+/提高−
-- [P2746 [IOI 1996 / USACO5.3] 校园网 Network of Schools](https://www.luogu.com.cn/problem/P2746) · 普及+/提高−
-- [P2341 [USACO03FALL / HAOI2006] 受欢迎的牛 G](https://www.luogu.com.cn/problem/P2341) · 普及+/提高−
-- [P3627 [APIO2009] 抢掠计划](https://www.luogu.com.cn/problem/P3627) · 普及+/提高−
-- [P2812 校园网络 / [IOI 1996 / USACO5.3] 校园网 Network of Schools 加强版](https://www.luogu.com.cn/problem/P2812) · 提高
-- [P2272 [ZJOI2007] 最大半连通子图](https://www.luogu.com.cn/problem/P2272) · 提高
-- [P3825 [NOI2017] 游戏](https://www.luogu.com.cn/problem/P3825) · 提高+/省选−
 - [P3731 [HAOI2017] 新型城市化](https://www.luogu.com.cn/problem/P3731) · 省选/NOI−
 - [P4126 [AHOI2009] 最小割](https://www.luogu.com.cn/problem/P4126) · 省选/NOI−
 - [P4436 [HNOI/AHOI2018] 游戏](https://www.luogu.com.cn/problem/P4436) · 省选/NOI−
@@ -1438,30 +1003,20 @@
 - [P5241 序列](https://www.luogu.com.cn/problem/P5241) · 省选/NOI−
 - [P7422 「PMOI-2」城市](https://www.luogu.com.cn/problem/P7422) · 省选/NOI−
 - [P9150 邮箱题](https://www.luogu.com.cn/problem/P9150) · 省选/NOI−
-
-**无向图双连通分量 BCC**（21 题）
-
-- [P3388 【模板】割点](https://www.luogu.com.cn/problem/P3388) · 普及+/提高−
-- [P5058 [ZJOI2004] 嗅探器](https://www.luogu.com.cn/problem/P5058) · 普及+/提高−
-- [UVA315 Network](https://www.luogu.com.cn/problem/UVA315) · 普及+/提高−
-- [P8436 【模板】边双连通分量](https://www.luogu.com.cn/problem/P8436) · 普及+/提高−
-- [P8435 【模板】点双连通分量](https://www.luogu.com.cn/problem/P8435) · 普及+/提高−
-- [B3610 [图论与代数结构 801] 无向图的块](https://www.luogu.com.cn/problem/B3610) · 普及+/提高−
-- [P3225 [ICPC 2011 WF / HNOI2012] 矿场搭建](https://www.luogu.com.cn/problem/P3225) · 提高
-- [P3469 [POI 2008] BLO-Blockade](https://www.luogu.com.cn/problem/P3469) · 提高
-- [P2860 [USACO06JAN] Redundant Paths G](https://www.luogu.com.cn/problem/P2860) · 提高
-- [P2783 有机化学之神偶尔会做作弊](https://www.luogu.com.cn/problem/P2783) · 提高
-- [P7924 「EVOI-RD2」旅行家](https://www.luogu.com.cn/problem/P7924) · 提高
 - [P1173 [NOI2016] 网格](https://www.luogu.com.cn/problem/P1173) · 省选/NOI−
-- [P2542 [AHOI2005] 航线规划](https://www.luogu.com.cn/problem/P2542) · 省选/NOI−
+
+**无向图双连通分量 BCC**（10 题）
+
 - [P4082 [USACO17DEC] Push a Box P](https://www.luogu.com.cn/problem/P4082) · 省选/NOI−
 - [P4214 [CERC2015] Juice Junctions](https://www.luogu.com.cn/problem/P4214) · 省选/NOI−
 - [P4606 [SDOI2018] 战略游戏](https://www.luogu.com.cn/problem/P4606) · 省选/NOI−
-- [P6335 [COCI 2007/2008 #1] STAZA](https://www.luogu.com.cn/problem/P6335) · 省选/NOI−
-- [P6618 岛屿 Island](https://www.luogu.com.cn/problem/P6618) · 省选/NOI−
 - [P9760 [COCI 2022/2023 #3] Skrivača](https://www.luogu.com.cn/problem/P9760) · 省选/NOI−
 - [P9829 [ICPC 2020 Shanghai R] Traveling Merchant](https://www.luogu.com.cn/problem/P9829) · 省选/NOI−
 - [P10674 【MX-S1-T3】电动力学](https://www.luogu.com.cn/problem/P10674) · 省选/NOI−
+- [P11102 [ROI 2022] 搬货 (Day 2)](https://www.luogu.com.cn/problem/P11102) · 省选/NOI−
+- [P11852 [TOIP 2023] 公路](https://www.luogu.com.cn/problem/P11852) · 省选/NOI−
+- [P12584 「KTSC 2019 R1」产油国](https://www.luogu.com.cn/problem/P12584) · 省选/NOI−
+- [P12746 [POI 2016 R3] 非凡旅行 Amusing journeys](https://www.luogu.com.cn/problem/P12746) · 省选/NOI−
 
 **欧拉回路与欧拉路径**（10 题）
 
@@ -1480,90 +1035,89 @@
 
 **最大流：模板**（10 题）
 
-- [P1263 [CEOI 2002] Royal guards](https://www.luogu.com.cn/problem/P1263) · 省选/NOI−
-- [P1402 酒店之王](https://www.luogu.com.cn/problem/P1402) · 省选/NOI−
-- [P1963 [NOI2009] 变换序列](https://www.luogu.com.cn/problem/P1963) · 省选/NOI−
-- [P2172 [国家集训队] 部落战争](https://www.luogu.com.cn/problem/P2172) · 省选/NOI−
-- [P2175 小Z的游戏分队](https://www.luogu.com.cn/problem/P2175) · 省选/NOI−
-- [P2423 [HEOI2012] 朋友圈](https://www.luogu.com.cn/problem/P2423) · 省选/NOI−
-- [P2445 [SDOI2005] 动物园](https://www.luogu.com.cn/problem/P2445) · 省选/NOI−
-- [P2499 [SDOI2012] 象棋](https://www.luogu.com.cn/problem/P2499) · 省选/NOI−
-- [P2764 最小路径覆盖问题](https://www.luogu.com.cn/problem/P2764) · 省选/NOI−
-- [P2774 方格取数问题](https://www.luogu.com.cn/problem/P2774) · 省选/NOI−
+- [P1231 教辅的组成](https://www.luogu.com.cn/problem/P1231) · 省选/NOI−
+- [P1251 餐巾计划问题](https://www.luogu.com.cn/problem/P1251) · 省选/NOI−
+- [P1264 [ICPC 2002 Taejon R] K-联赛](https://www.luogu.com.cn/problem/P1264) · 省选/NOI−
+- [P1646 [国家集训队] happiness](https://www.luogu.com.cn/problem/P1646) · 省选/NOI−
+- [P1791 [国家集训队] 人员雇佣](https://www.luogu.com.cn/problem/P1791) · 省选/NOI−
+- [P2045 方格取数加强版](https://www.luogu.com.cn/problem/P2045) · 省选/NOI−
+- [P2050 [NOI2012] 美食节](https://www.luogu.com.cn/problem/P2050) · 省选/NOI−
+- [P2053 [SCOI2007] 修车](https://www.luogu.com.cn/problem/P2053) · 省选/NOI−
+- [P2223 [HNOI2001] 软件开发](https://www.luogu.com.cn/problem/P2223) · 省选/NOI−
+- [P2469 [SDOI2010] 星际竞速](https://www.luogu.com.cn/problem/P2469) · 省选/NOI−
 
 **最大流：二分图匹配、上下界、多源汇、拆点**（10 题）
 
-- [P1263 [CEOI 2002] Royal guards](https://www.luogu.com.cn/problem/P1263) · 省选/NOI−
-- [P1402 酒店之王](https://www.luogu.com.cn/problem/P1402) · 省选/NOI−
-- [P1963 [NOI2009] 变换序列](https://www.luogu.com.cn/problem/P1963) · 省选/NOI−
-- [P2172 [国家集训队] 部落战争](https://www.luogu.com.cn/problem/P2172) · 省选/NOI−
-- [P2175 小Z的游戏分队](https://www.luogu.com.cn/problem/P2175) · 省选/NOI−
-- [P2423 [HEOI2012] 朋友圈](https://www.luogu.com.cn/problem/P2423) · 省选/NOI−
-- [P2445 [SDOI2005] 动物园](https://www.luogu.com.cn/problem/P2445) · 省选/NOI−
-- [P2499 [SDOI2012] 象棋](https://www.luogu.com.cn/problem/P2499) · 省选/NOI−
+- [P2570 [ZJOI2010] 贪吃的老鼠](https://www.luogu.com.cn/problem/P2570) · 省选/NOI−
+- [P2604 [ZJOI2010] 网络扩容](https://www.luogu.com.cn/problem/P2604) · 省选/NOI−
+- [P2754 [CTSC1999] 家园 / 星际转移问题](https://www.luogu.com.cn/problem/P2754) · 省选/NOI−
+- [P2762 太空飞行计划问题](https://www.luogu.com.cn/problem/P2762) · 省选/NOI−
 - [P2764 最小路径覆盖问题](https://www.luogu.com.cn/problem/P2764) · 省选/NOI−
+- [P2770 航空路线问题](https://www.luogu.com.cn/problem/P2770) · 省选/NOI−
 - [P2774 方格取数问题](https://www.luogu.com.cn/problem/P2774) · 省选/NOI−
+- [P2805 [NOI2009] 植物大战僵尸](https://www.luogu.com.cn/problem/P2805) · 省选/NOI−
+- [P2823 时间表](https://www.luogu.com.cn/problem/P2823) · 省选/NOI−
+- [P2857 [USACO06FEB] Steady Cow Assignment G](https://www.luogu.com.cn/problem/P2857) · 省选/NOI−
 
 **最小割：模板与直接应用**（10 题）
 
 - [P1361 小M的作物](https://www.luogu.com.cn/problem/P1361) · 提高+/省选−
-- [P1646 [国家集训队] happiness](https://www.luogu.com.cn/problem/P1646) · 省选/NOI−
-- [P1791 [国家集训队] 人员雇佣](https://www.luogu.com.cn/problem/P1791) · 省选/NOI−
 - [P2046 [NOI2010] 海拔](https://www.luogu.com.cn/problem/P2046) · 省选/NOI−
-- [P2762 太空飞行计划问题](https://www.luogu.com.cn/problem/P2762) · 省选/NOI−
-- [P2774 方格取数问题](https://www.luogu.com.cn/problem/P2774) · 省选/NOI−
-- [P2805 [NOI2009] 植物大战僵尸](https://www.luogu.com.cn/problem/P2805) · 省选/NOI−
 - [P2944 [USACO09MAR] Earthquake Damage 2 G](https://www.luogu.com.cn/problem/P2944) · 省选/NOI−
 - [P3227 [HNOI2013] 切糕](https://www.luogu.com.cn/problem/P3227) · 省选/NOI−
 - [P3260 [JLOI2014] 镜面通道](https://www.luogu.com.cn/problem/P3260) · 省选/NOI−
+- [P3308 [SDOI2014] LIS](https://www.luogu.com.cn/problem/P3308) · 省选/NOI−
+- [P3329 [ZJOI2011] 最小割](https://www.luogu.com.cn/problem/P3329) · 省选/NOI−
+- [P3410 拍照](https://www.luogu.com.cn/problem/P3410) · 省选/NOI−
+- [P3749 [六省联考 2017] 寿司餐厅](https://www.luogu.com.cn/problem/P3749) · 省选/NOI−
+- [P3866 [TJOI2009] 战争游戏](https://www.luogu.com.cn/problem/P3866) · 省选/NOI−
 
 **最小割：闭合图、密度子图、覆盖集、独立集**（10 题）
 
-- [P1361 小M的作物](https://www.luogu.com.cn/problem/P1361) · 提高+/省选−
-- [P1646 [国家集训队] happiness](https://www.luogu.com.cn/problem/P1646) · 省选/NOI−
-- [P1791 [国家集训队] 人员雇佣](https://www.luogu.com.cn/problem/P1791) · 省选/NOI−
-- [P2046 [NOI2010] 海拔](https://www.luogu.com.cn/problem/P2046) · 省选/NOI−
-- [P2762 太空飞行计划问题](https://www.luogu.com.cn/problem/P2762) · 省选/NOI−
-- [P2774 方格取数问题](https://www.luogu.com.cn/problem/P2774) · 省选/NOI−
-- [P2805 [NOI2009] 植物大战僵尸](https://www.luogu.com.cn/problem/P2805) · 省选/NOI−
-- [P2944 [USACO09MAR] Earthquake Damage 2 G](https://www.luogu.com.cn/problem/P2944) · 省选/NOI−
-- [P3227 [HNOI2013] 切糕](https://www.luogu.com.cn/problem/P3227) · 省选/NOI−
-- [P3260 [JLOI2014] 镜面通道](https://www.luogu.com.cn/problem/P3260) · 省选/NOI−
+- [P3872 [TJOI2010] 电影迷](https://www.luogu.com.cn/problem/P3872) · 省选/NOI−
+- [P3973 [TJOI2015] 线性代数](https://www.luogu.com.cn/problem/P3973) · 省选/NOI−
+- [P4001 [ICPC 2006 Beijing R] 狼抓兔子](https://www.luogu.com.cn/problem/P4001) · 省选/NOI−
+- [P4123 [CQOI2016] 不同的最小割](https://www.luogu.com.cn/problem/P4123) · 省选/NOI−
+- [P4174 [NOI2006] 最大获利](https://www.luogu.com.cn/problem/P4174) · 省选/NOI−
+- [P4177 [CEOI 2008] order](https://www.luogu.com.cn/problem/P4177) · 省选/NOI−
+- [P4210 土地划分](https://www.luogu.com.cn/problem/P4210) · 省选/NOI−
+- [P4313 文理分科](https://www.luogu.com.cn/problem/P4313) · 省选/NOI−
+- [P4412 [SHOI2004] 最小生成树](https://www.luogu.com.cn/problem/P4412) · 省选/NOI−
+- [P4474 王者之剑](https://www.luogu.com.cn/problem/P4474) · 省选/NOI−
 
-**费用流：模板与直接应用**（12 题）
+**费用流：模板与直接应用**（10 题）
 
-- [P1006 [NOIP 2008 提高组] 传纸条](https://www.luogu.com.cn/problem/P1006) · 普及+/提高−
-- [P2457 [SDOI2006] 仓库管理员的烦恼](https://www.luogu.com.cn/problem/P2457) · 提高
-- [P3381 【模板】最小费用最大流](https://www.luogu.com.cn/problem/P3381) · 提高+/省选−
-- [P1251 餐巾计划问题](https://www.luogu.com.cn/problem/P1251) · 省选/NOI−
-- [P2045 方格取数加强版](https://www.luogu.com.cn/problem/P2045) · 省选/NOI−
-- [P2050 [NOI2012] 美食节](https://www.luogu.com.cn/problem/P2050) · 省选/NOI−
-- [P2053 [SCOI2007] 修车](https://www.luogu.com.cn/problem/P2053) · 省选/NOI−
-- [P2223 [HNOI2001] 软件开发](https://www.luogu.com.cn/problem/P2223) · 省选/NOI−
-- [P2469 [SDOI2010] 星际竞速](https://www.luogu.com.cn/problem/P2469) · 省选/NOI−
 - [P2488 [SDOI2011] 工作安排](https://www.luogu.com.cn/problem/P2488) · 省选/NOI−
-- [P2499 [SDOI2012] 象棋](https://www.luogu.com.cn/problem/P2499) · 省选/NOI−
-- [P2770 航空路线问题](https://www.luogu.com.cn/problem/P2770) · 省选/NOI−
+- [P2974 [USACO10HOL] Cow War G](https://www.luogu.com.cn/problem/P2974) · 省选/NOI−
+- [P3159 [CQOI2012] 交换棋子](https://www.luogu.com.cn/problem/P3159) · 省选/NOI−
+- [P3296 [SDOI2013] 刺客信条](https://www.luogu.com.cn/problem/P3296) · 省选/NOI−
+- [P3356 火星探险问题](https://www.luogu.com.cn/problem/P3356) · 省选/NOI−
+- [P3357 最长 k 可重线段集问题](https://www.luogu.com.cn/problem/P3357) · 省选/NOI−
+- [P3358 最长 k 可重区间集问题](https://www.luogu.com.cn/problem/P3358) · 省选/NOI−
+- [P3440 [POI 2006] SZK-Schools](https://www.luogu.com.cn/problem/P3440) · 省选/NOI−
+- [P3529 [POI 2011] PRO-Programming Contest](https://www.luogu.com.cn/problem/P3529) · 省选/NOI−
+- [P3705 [SDOI2017] 新生舞会](https://www.luogu.com.cn/problem/P3705) · 省选/NOI−
 
 **费用流：最优匹配、最大权不相交路径、网格图、上下界**（10 题）
 
-- [P2457 [SDOI2006] 仓库管理员的烦恼](https://www.luogu.com.cn/problem/P2457) · 提高
-- [P1251 餐巾计划问题](https://www.luogu.com.cn/problem/P1251) · 省选/NOI−
-- [P2045 方格取数加强版](https://www.luogu.com.cn/problem/P2045) · 省选/NOI−
-- [P2050 [NOI2012] 美食节](https://www.luogu.com.cn/problem/P2050) · 省选/NOI−
-- [P2053 [SCOI2007] 修车](https://www.luogu.com.cn/problem/P2053) · 省选/NOI−
-- [P2223 [HNOI2001] 软件开发](https://www.luogu.com.cn/problem/P2223) · 省选/NOI−
-- [P2469 [SDOI2010] 星际竞速](https://www.luogu.com.cn/problem/P2469) · 省选/NOI−
-- [P2488 [SDOI2011] 工作安排](https://www.luogu.com.cn/problem/P2488) · 省选/NOI−
-- [P2499 [SDOI2012] 象棋](https://www.luogu.com.cn/problem/P2499) · 省选/NOI−
-- [P2770 航空路线问题](https://www.luogu.com.cn/problem/P2770) · 省选/NOI−
+- [P3965 [TJOI2013] 循环格](https://www.luogu.com.cn/problem/P3965) · 省选/NOI−
+- [P3967 [TJOI2014] 匹配](https://www.luogu.com.cn/problem/P3967) · 省选/NOI−
+- [P3980 [NOI2008] 志愿者招募](https://www.luogu.com.cn/problem/P3980) · 省选/NOI−
+- [P4012 深海机器人问题](https://www.luogu.com.cn/problem/P4012) · 省选/NOI−
+- [P4043 [AHOI2014/JSOI2014] 支线剧情](https://www.luogu.com.cn/problem/P4043) · 省选/NOI−
+- [P4134 [BJOI2012] 连连看](https://www.luogu.com.cn/problem/P4134) · 省选/NOI−
+- [P4142 洞穴遇险](https://www.luogu.com.cn/problem/P4142) · 省选/NOI−
+- [P4209 学习小组](https://www.luogu.com.cn/problem/P4209) · 省选/NOI−
+- [P4311 士兵占领](https://www.luogu.com.cn/problem/P4311) · 省选/NOI−
+- [P4452 [国家集训队] 航班安排](https://www.luogu.com.cn/problem/P4452) · 省选/NOI−
 
 #### 图论其他专题
 
 **2-SAT**（10 题）
 
+- [P3513 [POI 2011] KON-Conspiracy](https://www.luogu.com.cn/problem/P3513) · 提高+/省选−
+- [P3825 [NOI2017] 游戏](https://www.luogu.com.cn/problem/P3825) · 提高+/省选−
 - [P3209 [HNOI2010] 平面图判定](https://www.luogu.com.cn/problem/P3209) · 省选/NOI−
-- [P4835 [JSOI2014] 学生选课](https://www.luogu.com.cn/problem/P4835) · 省选/NOI−
 - [P5297 [北京省选集训2019] 完美塔防](https://www.luogu.com.cn/problem/P5297) · 省选/NOI−
 - [P6378 [PA 2010] Riddle](https://www.luogu.com.cn/problem/P6378) · 省选/NOI−
 - [P6898 [ICPC 2014 WF] Metal Processing Plant](https://www.luogu.com.cn/problem/P6898) · 省选/NOI−
@@ -1571,20 +1125,19 @@
 - [P7477 「C.E.L.U-02」划分可重集](https://www.luogu.com.cn/problem/P7477) · 省选/NOI−
 - [P13173 [GCJ 2017 #2] Beaming With Joy](https://www.luogu.com.cn/problem/P13173) · 省选/NOI−
 - [P13583 [NWRRC 2023] Colorful Village](https://www.luogu.com.cn/problem/P13583) · 省选/NOI−
-- [P17588 UTVPI](https://www.luogu.com.cn/problem/P17588) · 省选/NOI−
 
 **朱刘算法**（10 题）
 
-- [P3209 [HNOI2010] 平面图判定](https://www.luogu.com.cn/problem/P3209) · 省选/NOI−
-- [P4835 [JSOI2014] 学生选课](https://www.luogu.com.cn/problem/P4835) · 省选/NOI−
-- [P5297 [北京省选集训2019] 完美塔防](https://www.luogu.com.cn/problem/P5297) · 省选/NOI−
-- [P6378 [PA 2010] Riddle](https://www.luogu.com.cn/problem/P6378) · 省选/NOI−
-- [P6898 [ICPC 2014 WF] Metal Processing Plant](https://www.luogu.com.cn/problem/P6898) · 省选/NOI−
-- [P6965 [NEERC 2016] Binary Code](https://www.luogu.com.cn/problem/P6965) · 省选/NOI−
-- [P7477 「C.E.L.U-02」划分可重集](https://www.luogu.com.cn/problem/P7477) · 省选/NOI−
-- [P13173 [GCJ 2017 #2] Beaming With Joy](https://www.luogu.com.cn/problem/P13173) · 省选/NOI−
-- [P13583 [NWRRC 2023] Colorful Village](https://www.luogu.com.cn/problem/P13583) · 省选/NOI−
-- [P17588 UTVPI](https://www.luogu.com.cn/problem/P17588) · 省选/NOI−
+- [P1194 买礼物](https://www.luogu.com.cn/problem/P1194) · 普及
+- [P1546 [USACO3.1] 最短网络 Agri-Net](https://www.luogu.com.cn/problem/P1546) · 普及
+- [P1547 [USACO05MAR] Out of Hay S](https://www.luogu.com.cn/problem/P1547) · 普及
+- [P1265 公路修建](https://www.luogu.com.cn/problem/P1265) · 普及+/提高−
+- [P1340 [IOI 2003] 兽径管理](https://www.luogu.com.cn/problem/P1340) · 普及+/提高−
+- [P2323 [HNOI2006] 公路修建问题](https://www.luogu.com.cn/problem/P2323) · 普及+/提高−
+- [P2700 逐个击破](https://www.luogu.com.cn/problem/P2700) · 普及+/提高−
+- [P2916 [USACO08NOV] Cheering up the Cow G](https://www.luogu.com.cn/problem/P2916) · 普及+/提高−
+- [P3073 [USACO13FEB] Tractor S](https://www.luogu.com.cn/problem/P3073) · 普及+/提高−
+- [P3623 [APIO2008] 免费道路](https://www.luogu.com.cn/problem/P3623) · 普及+/提高−
 
 **Prüfer 编码**（10 题）
 
@@ -1599,139 +1152,139 @@
 - [P17624 [qaswed12 OI R1] BrrTree](https://www.luogu.com.cn/problem/P17624) · 省选/NOI−
 - [P4002 [清华集训 2017] 生成树计数](https://www.luogu.com.cn/problem/P4002) · NOI/NOI+/CTSC
 
-### 4 数学知识（239 题）
+### 4 数学知识（220 题）
 
 #### 数论
 
 **筛质数**（10 题）
 
-- [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
-- [P1405 苦恼的小明](https://www.luogu.com.cn/problem/P1405) · 提高
-- [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
-- [P2303 [SDOI2012] Longge 的问题](https://www.luogu.com.cn/problem/P2303) · 提高
-- [P2350 [HAOI2012] 外星人](https://www.luogu.com.cn/problem/P2350) · 提高
+- [P1069 [NOIP 2009 普及组] 细胞分裂](https://www.luogu.com.cn/problem/P1069) · 普及+/提高−
+- [P1621 集合](https://www.luogu.com.cn/problem/P1621) · 普及+/提高−
+- [P2092 数字游戏](https://www.luogu.com.cn/problem/P2092) · 普及+/提高−
+- [P2359 三素数数](https://www.luogu.com.cn/problem/P2359) · 普及+/提高−
+- [P2441 角色属性树](https://www.luogu.com.cn/problem/P2441) · 普及+/提高−
+- [P3927 SAC E#1 - 一道中档题 Factorial](https://www.luogu.com.cn/problem/P3927) · 普及+/提高−
+- [P4446 [AHOI2018初中组] 根式化简](https://www.luogu.com.cn/problem/P4446) · 普及+/提高−
+- [P4752 Divided Prime](https://www.luogu.com.cn/problem/P4752) · 普及+/提高−
+- [P4900 食堂](https://www.luogu.com.cn/problem/P4900) · 普及+/提高−
 - [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
-- [P2568 GCD](https://www.luogu.com.cn/problem/P2568) · 提高
-- [P3601 签到题](https://www.luogu.com.cn/problem/P3601) · 提高
-- [P4388 付公主的矩形](https://www.luogu.com.cn/problem/P4388) · 提高
-- [P5091 【模板】扩展欧拉定理](https://www.luogu.com.cn/problem/P5091) · 提高
 
 **分解质因数**（10 题）
 
-- [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
-- [P1405 苦恼的小明](https://www.luogu.com.cn/problem/P1405) · 提高
+- [P1835 素数密度](https://www.luogu.com.cn/problem/P1835) · 普及
+- [P1865 A % B Problem](https://www.luogu.com.cn/problem/P1865) · 普及
+- [P1871 对撞机](https://www.luogu.com.cn/problem/P1871) · 普及
+- [P1857 质数取石子](https://www.luogu.com.cn/problem/P1857) · 普及+/提高−
+- [P18103 [CCPC 2026 长春站] 余镜](https://www.luogu.com.cn/problem/P18103) · 普及+/提高−
 - [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
-- [P2303 [SDOI2012] Longge 的问题](https://www.luogu.com.cn/problem/P2303) · 提高
+- [P2291 [PA 2011] Prime prime power 质数的质数次方](https://www.luogu.com.cn/problem/P2291) · 提高
 - [P2350 [HAOI2012] 外星人](https://www.luogu.com.cn/problem/P2350) · 提高
-- [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
+- [P2485 [SDOI2011] 计算器](https://www.luogu.com.cn/problem/P2485) · 提高
 - [P2568 GCD](https://www.luogu.com.cn/problem/P2568) · 提高
-- [P3601 签到题](https://www.luogu.com.cn/problem/P3601) · 提高
-- [P4388 付公主的矩形](https://www.luogu.com.cn/problem/P4388) · 提高
-- [P5091 【模板】扩展欧拉定理](https://www.luogu.com.cn/problem/P5091) · 提高
 
 **约数个数与约数**（10 题）
 
-- [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
-- [P1405 苦恼的小明](https://www.luogu.com.cn/problem/P1405) · 提高
-- [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
-- [P2303 [SDOI2012] Longge 的问题](https://www.luogu.com.cn/problem/P2303) · 提高
-- [P2350 [HAOI2012] 外星人](https://www.luogu.com.cn/problem/P2350) · 提高
-- [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
-- [P2568 GCD](https://www.luogu.com.cn/problem/P2568) · 提高
-- [P3601 签到题](https://www.luogu.com.cn/problem/P3601) · 提高
-- [P4388 付公主的矩形](https://www.luogu.com.cn/problem/P4388) · 提高
-- [P5091 【模板】扩展欧拉定理](https://www.luogu.com.cn/problem/P5091) · 提高
+- [P1414 又是毕业季II](https://www.luogu.com.cn/problem/P1414) · 普及+/提高−
+- [P3166 [CQOI2014] 数三角形](https://www.luogu.com.cn/problem/P3166) · 普及+/提高−
+- [B4221 [常州市赛 2023] 红绿灯](https://www.luogu.com.cn/problem/B4221) · 普及+/提高−
+- [P6523 「Wdoi-1」加密通信](https://www.luogu.com.cn/problem/P6523) · 普及+/提高−
+- [P6659 [POI 2019/2020 R1] Najmniejsza wspólna wielokrotność / 最小公倍数](https://www.luogu.com.cn/problem/P6659) · 普及+/提高−
+- [P8926 「GMOI R1-T3」Number Pair](https://www.luogu.com.cn/problem/P8926) · 普及+/提高−
+- [P9759 [COCI 2022/2023 #3] Bomboni](https://www.luogu.com.cn/problem/P9759) · 普及+/提高−
+- [P11753 [COCI 2024/2025 #5] 塔楼 / Tornjevi](https://www.luogu.com.cn/problem/P11753) · 普及+/提高−
+- [P1306 斐波那契公约数](https://www.luogu.com.cn/problem/P1306) · 提高
+- [P1447 [NOI2010] 能量采集](https://www.luogu.com.cn/problem/P1447) · 提高
 
 **欧拉函数**（10 题）
 
-- [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
 - [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
 - [P1405 苦恼的小明](https://www.luogu.com.cn/problem/P1405) · 提高
 - [P2303 [SDOI2012] Longge 的问题](https://www.luogu.com.cn/problem/P2303) · 提高
-- [P2350 [HAOI2012] 外星人](https://www.luogu.com.cn/problem/P2350) · 提高
-- [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
-- [P2568 GCD](https://www.luogu.com.cn/problem/P2568) · 提高
 - [P3601 签到题](https://www.luogu.com.cn/problem/P3601) · 提高
 - [P4388 付公主的矩形](https://www.luogu.com.cn/problem/P4388) · 提高
 - [P5091 【模板】扩展欧拉定理](https://www.luogu.com.cn/problem/P5091) · 提高
+- [P8670 [蓝桥杯 2018 国 B] 矩阵求和](https://www.luogu.com.cn/problem/P8670) · 提高
+- [P10496 [ICPC-Hefei 2008 Online] The Luckiest Number](https://www.luogu.com.cn/problem/P10496) · 提高
+- [P12272 [蓝桥杯 2024 国 Python B] 全 X 数](https://www.luogu.com.cn/problem/P12272) · 提高
+- [P12620 [ICPC 2025 NAC] A Totient Quotient](https://www.luogu.com.cn/problem/P12620) · 提高
 
 **快速幂**（10 题）
 
-- [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
-- [P1405 苦恼的小明](https://www.luogu.com.cn/problem/P1405) · 提高
-- [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
-- [P2303 [SDOI2012] Longge 的问题](https://www.luogu.com.cn/problem/P2303) · 提高
-- [P2350 [HAOI2012] 外星人](https://www.luogu.com.cn/problem/P2350) · 提高
-- [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
-- [P2568 GCD](https://www.luogu.com.cn/problem/P2568) · 提高
-- [P3601 签到题](https://www.luogu.com.cn/problem/P3601) · 提高
-- [P4388 付公主的矩形](https://www.luogu.com.cn/problem/P4388) · 提高
-- [P5091 【模板】扩展欧拉定理](https://www.luogu.com.cn/problem/P5091) · 提高
+- [P1609 最小回文数](https://www.luogu.com.cn/problem/P1609) · 普及
+- [P1082 [NOIP 2012 提高组] 同余方程](https://www.luogu.com.cn/problem/P1082) · 普及+/提高−
+- [P2174 小Z的神奇数列](https://www.luogu.com.cn/problem/P2174) · 普及+/提高−
+- [P2613 【模板】有理数取余](https://www.luogu.com.cn/problem/P2613) · 普及+/提高−
+- [P4193 数字](https://www.luogu.com.cn/problem/P4193) · 普及+/提高−
+- [P5431 【模板】模意义下的乘法逆元 2](https://www.luogu.com.cn/problem/P5431) · 普及+/提高−
+- [P7229 [COCI 2015/2016 #3] SLON](https://www.luogu.com.cn/problem/P7229) · 普及+/提高−
+- [P7281 [COCI 2020/2021 #4] Vepar](https://www.luogu.com.cn/problem/P7281) · 普及+/提高−
+- [P1495 【模板】中国剩余定理（CRT）/ 曹冲养猪](https://www.luogu.com.cn/problem/P1495) · 提高
+- [P1516 [ZJOI2002] 青蛙的约会](https://www.luogu.com.cn/problem/P1516) · 提高
 
 **扩展欧几里得算法**（10 题）
 
-- [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
-- [P1405 苦恼的小明](https://www.luogu.com.cn/problem/P1405) · 提高
-- [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
-- [P2303 [SDOI2012] Longge 的问题](https://www.luogu.com.cn/problem/P2303) · 提高
-- [P2350 [HAOI2012] 外星人](https://www.luogu.com.cn/problem/P2350) · 提高
-- [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
-- [P2568 GCD](https://www.luogu.com.cn/problem/P2568) · 提高
-- [P3601 签到题](https://www.luogu.com.cn/problem/P3601) · 提高
-- [P4388 付公主的矩形](https://www.luogu.com.cn/problem/P4388) · 提高
-- [P5091 【模板】扩展欧拉定理](https://www.luogu.com.cn/problem/P5091) · 提高
+- [P1292 倒酒](https://www.luogu.com.cn/problem/P1292) · 普及+/提高−
+- [P2054 [AHOI2005] 洗牌](https://www.luogu.com.cn/problem/P2054) · 提高
+- [P2421 [NOI2002] 荒岛野人](https://www.luogu.com.cn/problem/P2421) · 提高
+- [P3409 值日班长值周班长](https://www.luogu.com.cn/problem/P3409) · 提高
+- [P3868 [TJOI2009] 猜数字](https://www.luogu.com.cn/problem/P3868) · 提高
+- [P3986 斐波那契数列](https://www.luogu.com.cn/problem/P3986) · 提高
+- [P4031 [Code+#2] 可做题2](https://www.luogu.com.cn/problem/P4031) · 提高
+- [P4777 【模板】扩展中国剩余定理（EXCRT）](https://www.luogu.com.cn/problem/P4777) · 提高
+- [P5656 【模板】二元一次不定方程 (exgcd)](https://www.luogu.com.cn/problem/P5656) · 提高
+- [P17361 [ECNA 2024] Marching Orders](https://www.luogu.com.cn/problem/P17361) · 提高
 
 **同余**（10 题）
 
-- [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
-- [P1405 苦恼的小明](https://www.luogu.com.cn/problem/P1405) · 提高
-- [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
-- [P2303 [SDOI2012] Longge 的问题](https://www.luogu.com.cn/problem/P2303) · 提高
-- [P2350 [HAOI2012] 外星人](https://www.luogu.com.cn/problem/P2350) · 提高
-- [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
-- [P2568 GCD](https://www.luogu.com.cn/problem/P2568) · 提高
-- [P3601 签到题](https://www.luogu.com.cn/problem/P3601) · 提高
-- [P4388 付公主的矩形](https://www.luogu.com.cn/problem/P4388) · 提高
-- [P5091 【模板】扩展欧拉定理](https://www.luogu.com.cn/problem/P5091) · 提高
+- [P3951 [NOIP 2017 提高组] 小凯的疑惑](https://www.luogu.com.cn/problem/P3951) · 普及
+- [P4549 【模板】裴蜀定理](https://www.luogu.com.cn/problem/P4549) · 普及
+- [P12952 [GCJ Farewell Round #2] Intruder Outsmarting](https://www.luogu.com.cn/problem/P12952) · 普及+/提高−
+- [P13403 [GCJ 2010 #3] De-RNG-ed](https://www.luogu.com.cn/problem/P13403) · 普及+/提高−
+- [P2231 [HNOI2002] 跳蚤](https://www.luogu.com.cn/problem/P2231) · 提高
+- [P14978 [USACO26JAN1] Mooclear Reactor S](https://www.luogu.com.cn/problem/P14978) · 提高
+- [P4774 [NOI2018] 屠龙勇士](https://www.luogu.com.cn/problem/P4774) · 提高+/省选−
+- [P17070 [ICPC 2017 Shenyang R] Heron and His Triangle](https://www.luogu.com.cn/problem/P17070) · 提高+/省选−
+- [P7779 『JROI-2 / Stoi2039』等你下课](https://www.luogu.com.cn/problem/P7779) · 省选/NOI−
+- [P8380 Two Hypercubes](https://www.luogu.com.cn/problem/P8380) · 省选/NOI−
 
 **中国剩余定理 CRT**（10 题）
 
-- [P1495 【模板】中国剩余定理（CRT）/ 曹冲养猪](https://www.luogu.com.cn/problem/P1495) · 提高
-- [P1516 [ZJOI2002] 青蛙的约会](https://www.luogu.com.cn/problem/P1516) · 提高
-- [P3868 [TJOI2009] 猜数字](https://www.luogu.com.cn/problem/P3868) · 提高
-- [P4777 【模板】扩展中国剩余定理（EXCRT）](https://www.luogu.com.cn/problem/P4777) · 提高
+- [P12364 [蓝桥杯 2022 省 Python B] 寻找整数](https://www.luogu.com.cn/problem/P12364) · 普及+/提高−
 - [P4861 按钮](https://www.luogu.com.cn/problem/P4861) · 提高
 - [P8060 [POI 2003] Sums](https://www.luogu.com.cn/problem/P8060) · 提高
 - [P8178 「EZEC-11」Sequence](https://www.luogu.com.cn/problem/P8178) · 提高
 - [P8961 「WHOI-4」ggcd](https://www.luogu.com.cn/problem/P8961) · 提高
 - [P13107 [GCJ 2019 #1A] Golf Gophers](https://www.luogu.com.cn/problem/P13107) · 提高
-- [P17361 [ECNA 2024] Marching Orders](https://www.luogu.com.cn/problem/P17361) · 提高
+- [P2183 [国家集训队] 礼物](https://www.luogu.com.cn/problem/P2183) · 省选/NOI−
+- [P2284 [HNOI2003] 密室之门](https://www.luogu.com.cn/problem/P2284) · 省选/NOI−
+- [P2480 [SDOI2010] 古代猪文](https://www.luogu.com.cn/problem/P2480) · 省选/NOI−
+- [P3301 [SDOI2013] 方程](https://www.luogu.com.cn/problem/P3301) · 省选/NOI−
 
 **莫比乌斯反演**（10 题）
 
 - [P3172 [CQOI2015] 选数](https://www.luogu.com.cn/problem/P3172) · 省选/NOI−
 - [P3307 [SDOI2013] 项链](https://www.luogu.com.cn/problem/P3307) · 省选/NOI−
 - [P3312 [SDOI2014] 数表](https://www.luogu.com.cn/problem/P3312) · 省选/NOI−
-- [P3327 [SDOI2015] 约数个数和](https://www.luogu.com.cn/problem/P3327) · 省选/NOI−
-- [P3700 [CQOI2017] 小 Q 的表格](https://www.luogu.com.cn/problem/P3700) · 省选/NOI−
-- [P3768 简单的数学题](https://www.luogu.com.cn/problem/P3768) · 省选/NOI−
 - [P3790 文艺数学题](https://www.luogu.com.cn/problem/P3790) · 省选/NOI−
 - [P4152 [WC2014] 时空穿梭](https://www.luogu.com.cn/problem/P4152) · 省选/NOI−
 - [P4318 完全平方数](https://www.luogu.com.cn/problem/P4318) · 省选/NOI−
 - [P4449 于神之怒加强版](https://www.luogu.com.cn/problem/P4449) · 省选/NOI−
+- [P4844 LJJ爱数数](https://www.luogu.com.cn/problem/P4844) · 省选/NOI−
+- [P4917 天守阁的地板](https://www.luogu.com.cn/problem/P4917) · 省选/NOI−
+- [P5218 无聊的水题 II](https://www.luogu.com.cn/problem/P5218) · 省选/NOI−
 
 **积性函数**（10 题）
 
-- [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
-- [P1405 苦恼的小明](https://www.luogu.com.cn/problem/P1405) · 提高
-- [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
-- [P2303 [SDOI2012] Longge 的问题](https://www.luogu.com.cn/problem/P2303) · 提高
-- [P2350 [HAOI2012] 外星人](https://www.luogu.com.cn/problem/P2350) · 提高
-- [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
-- [P2568 GCD](https://www.luogu.com.cn/problem/P2568) · 提高
-- [P3601 签到题](https://www.luogu.com.cn/problem/P3601) · 提高
-- [P4388 付公主的矩形](https://www.luogu.com.cn/problem/P4388) · 提高
-- [P5091 【模板】扩展欧拉定理](https://www.luogu.com.cn/problem/P5091) · 提高
+- [P6156 简单题](https://www.luogu.com.cn/problem/P6156) · 省选/NOI−
+- [P6222 「P6156 简单题」加强版](https://www.luogu.com.cn/problem/P6222) · 省选/NOI−
+- [P6271 [湖北省队互测2014] 一个人的数论](https://www.luogu.com.cn/problem/P6271) · 省选/NOI−
+- [P6624 [省选联考 2020 A 卷] 作业题](https://www.luogu.com.cn/problem/P6624) · 省选/NOI−
+- [P6825 「EZEC-4」求和](https://www.luogu.com.cn/problem/P6825) · 省选/NOI−
+- [P6860 象棋与马](https://www.luogu.com.cn/problem/P6860) · 省选/NOI−
+- [P7360 「JZOI-1」红包](https://www.luogu.com.cn/problem/P7360) · 省选/NOI−
+- [P7496 干杯！再会！](https://www.luogu.com.cn/problem/P7496) · 省选/NOI−
+- [P7504 「HMOI R1」可爱的德丽莎](https://www.luogu.com.cn/problem/P7504) · 省选/NOI−
+- [P4213 【模板】杜教筛](https://www.luogu.com.cn/problem/P4213) · 省选/NOI−
 
 **BSGS**（10 题）
 
@@ -1748,10 +1301,8 @@
 
 #### 线性代数与方程
 
-**高斯消元**（12 题）
+**高斯消元**（10 题）
 
-- [P3812 【模板】线性基](https://www.luogu.com.cn/problem/P3812) · 提高
-- [P3389 【模板】高斯消元法](https://www.luogu.com.cn/problem/P3389) · 提高
 - [P2011 计算电压](https://www.luogu.com.cn/problem/P2011) · 省选/NOI−
 - [P2225 [HNOI2001] 棋盘变换](https://www.luogu.com.cn/problem/P2225) · 省选/NOI−
 - [P2973 [USACO10HOL] Driving Out the Piggies G](https://www.luogu.com.cn/problem/P2973) · 省选/NOI−
@@ -1763,12 +1314,8 @@
 - [P4020 [CTSC2012] 电阻网络](https://www.luogu.com.cn/problem/P4020) · 省选/NOI−
 - [P4111 [HEOI2015] 小 Z 的房间](https://www.luogu.com.cn/problem/P4111) · 省选/NOI−
 
-**矩阵乘法**（14 题）
+**矩阵乘法**（10 题）
 
-- [P2886 [USACO07NOV] Cow Relays G](https://www.luogu.com.cn/problem/P2886) · 普及+/提高−
-- [P3390 【模板】矩阵快速幂](https://www.luogu.com.cn/problem/P3390) · 普及+/提高−
-- [P1962 斐波那契数列](https://www.luogu.com.cn/problem/P1962) · 普及+/提高−
-- [P4513 小白逛公园](https://www.luogu.com.cn/problem/P4513) · 提高
 - [P1357 花园](https://www.luogu.com.cn/problem/P1357) · 提高
 - [P1397 [NOI2013] 矩阵游戏](https://www.luogu.com.cn/problem/P1397) · 提高
 - [P1707 刷题比赛](https://www.luogu.com.cn/problem/P1707) · 提高
@@ -1780,12 +1327,9 @@
 - [P3990 [SHOI2013] 超级跳马](https://www.luogu.com.cn/problem/P3990) · 提高
 - [P4159 [SCOI2009] 迷路](https://www.luogu.com.cn/problem/P4159) · 提高
 
-**线性基**（11 题）
+**线性基**（10 题）
 
-- [P4570 [BJWC2011] 元素](https://www.luogu.com.cn/problem/P4570) · 提高+/省选−
-- [P3292 [SCOI2016] 幸运数字](https://www.luogu.com.cn/problem/P3292) · 省选/NOI−
 - [P3220 [HNOI2012] 与非](https://www.luogu.com.cn/problem/P3220) · 省选/NOI−
-- [P3265 [JLOI2015] 装备购买](https://www.luogu.com.cn/problem/P3265) · 省选/NOI−
 - [P3733 [HAOI2017] 八纵八横](https://www.luogu.com.cn/problem/P3733) · 省选/NOI−
 - [P4151 [WC2011] 最大 XOR 和路径](https://www.luogu.com.cn/problem/P4151) · 省选/NOI−
 - [P4869 albus就是要第一个出场](https://www.luogu.com.cn/problem/P4869) · 省选/NOI−
@@ -1793,39 +1337,39 @@
 - [P5556 圣剑护符](https://www.luogu.com.cn/problem/P5556) · 省选/NOI−
 - [P7949 [✗✓OI R1] 左方之地](https://www.luogu.com.cn/problem/P7949) · 省选/NOI−
 - [P9382 [THUPC 2023 决赛] Freshman Dream](https://www.luogu.com.cn/problem/P9382) · 省选/NOI−
+- [P9580 「Cfz Round 1」Wqs Game](https://www.luogu.com.cn/problem/P9580) · 省选/NOI−
+- [P10591 BZOJ4671 异或图](https://www.luogu.com.cn/problem/P10591) · 省选/NOI−
 
 #### 组合计数
 
 **组合计数**（10 题）
 
-- [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
+- [P1066 [NOIP 2006 提高组] 2^k 进制数](https://www.luogu.com.cn/problem/P1066) · 提高
+- [P1386 座位安排](https://www.luogu.com.cn/problem/P1386) · 提高
+- [P1641 [SCOI2010] 生成字符串](https://www.luogu.com.cn/problem/P1641) · 提高
+- [P2182 翻硬币](https://www.luogu.com.cn/problem/P2182) · 提高
+- [P2290 [HNOI2004] 树的计数](https://www.luogu.com.cn/problem/P2290) · 提高
+- [P2523 [HAOI2011] Problem c](https://www.luogu.com.cn/problem/P2523) · 提高
+- [P2606 [ZJOI2010] 排列计数](https://www.luogu.com.cn/problem/P2606) · 提高
+- [P2675 《瞿葩的数字游戏》T3-三角圣地](https://www.luogu.com.cn/problem/P2675) · 提高
+- [P2768 珍珠项链](https://www.luogu.com.cn/problem/P2768) · 提高
+- [P3807 【模板】卢卡斯定理 / Lucas 定理](https://www.luogu.com.cn/problem/P3807) · 提高
+
+**容斥原理**（10 题）
+
+- [P1385 密令](https://www.luogu.com.cn/problem/P1385) · 普及+/提高−
 - [P1450 [HAOI2008] 硬币购物](https://www.luogu.com.cn/problem/P1450) · 提高
 - [P1715 [USACO16DEC] Lots of Triangles P](https://www.luogu.com.cn/problem/P1715) · 提高
-- [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
 - [P2167 [SDOI2009] Bill的挑战](https://www.luogu.com.cn/problem/P2167) · 提高
 - [P2260 [清华集训 2012] 模积和](https://www.luogu.com.cn/problem/P2260) · 提高
 - [P2332 [SCOI2006] 数字立方体](https://www.luogu.com.cn/problem/P2332) · 提高
-- [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
-- [P2567 [SCOI2010] 幸运数字](https://www.luogu.com.cn/problem/P2567) · 提高
-- [P2768 珍珠项链](https://www.luogu.com.cn/problem/P2768) · 提高
+- [P2992 [USACO10OPEN] Triangle Counting G](https://www.luogu.com.cn/problem/P2992) · 提高
+- [P3813 [FJOI2017] 矩阵填数](https://www.luogu.com.cn/problem/P3813) · 提高
+- [P1316 Mivik 写书](https://www.luogu.com.cn/problem/P1316) · 提高+/省选−
+- [P1819 公共子序列](https://www.luogu.com.cn/problem/P1819) · 提高+/省选−
 
-**容斥原理**（11 题）
+**生成函数**（10 题）
 
-- [P3197 [HNOI2008] 越狱](https://www.luogu.com.cn/problem/P3197) · 普及
-- [P1450 [HAOI2008] 硬币购物](https://www.luogu.com.cn/problem/P1450) · 提高
-- [P2167 [SDOI2009] Bill的挑战](https://www.luogu.com.cn/problem/P2167) · 提高
-- [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
-- [P1715 [USACO16DEC] Lots of Triangles P](https://www.luogu.com.cn/problem/P1715) · 提高
-- [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
-- [P2260 [清华集训 2012] 模积和](https://www.luogu.com.cn/problem/P2260) · 提高
-- [P2332 [SCOI2006] 数字立方体](https://www.luogu.com.cn/problem/P2332) · 提高
-- [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
-- [P2567 [SCOI2010] 幸运数字](https://www.luogu.com.cn/problem/P2567) · 提高
-- [P2768 珍珠项链](https://www.luogu.com.cn/problem/P2768) · 提高
-
-**生成函数**（11 题）
-
-- [P5020 [NOIP 2018 提高组] 货币系统](https://www.luogu.com.cn/problem/P5020) · 普及+/提高−
 - [P2000 拯救世界](https://www.luogu.com.cn/problem/P2000) · 省选/NOI−
 - [P2012 拯救世界2](https://www.luogu.com.cn/problem/P2012) · 省选/NOI−
 - [P3978 [TJOI2015] 概率论](https://www.luogu.com.cn/problem/P3978) · 省选/NOI−
@@ -1839,54 +1383,47 @@
 
 **Burnside 引理与 Polya 定理**（10 题）
 
-- [P3974 [TJOI2015] 组合数学](https://www.luogu.com.cn/problem/P3974) · 省选/NOI−
-- [P8857 [POI 2000 R1 / POI 2002 R3] 滑雪者](https://www.luogu.com.cn/problem/P8857) · 省选/NOI−
-- [P11665 [JOI 2025 Final] 只不过是长的领带 2 / Just Long Neckties 2](https://www.luogu.com.cn/problem/P11665) · 省选/NOI−
-- [P13648 [NOISG 2016] Rock Climbing](https://www.luogu.com.cn/problem/P13648) · 省选/NOI−
-- [P14394 [JOISC 2016] 俄罗斯套娃 / Matryoshka](https://www.luogu.com.cn/problem/P14394) · 省选/NOI−
-- [P2183 [国家集训队] 礼物](https://www.luogu.com.cn/problem/P2183) · 省选/NOI−
-- [P2284 [HNOI2003] 密室之门](https://www.luogu.com.cn/problem/P2284) · 省选/NOI−
-- [P2480 [SDOI2010] 古代猪文](https://www.luogu.com.cn/problem/P2480) · 省选/NOI−
-- [P3301 [SDOI2013] 方程](https://www.luogu.com.cn/problem/P3301) · 省选/NOI−
-- [P4245 【模板】任意模数多项式乘法](https://www.luogu.com.cn/problem/P4245) · 省选/NOI−
+- [P2561 [AHOI2002] 黑白瓷砖](https://www.luogu.com.cn/problem/P2561) · 省选/NOI−
+- [P4980 【模板】Pólya（Polya）定理](https://www.luogu.com.cn/problem/P4980) · 省选/NOI−
+- [P5233 [JSOI2012] 爱之项链](https://www.luogu.com.cn/problem/P5233) · 省选/NOI−
+- [P8633 [蓝桥杯 2015 国 B] 模型染色](https://www.luogu.com.cn/problem/P8633) · 省选/NOI−
+- [P17096 [ICPC 2017 Qingdao R] Floppy Cube](https://www.luogu.com.cn/problem/P17096) · 省选/NOI−
+- [P17206 「DLESS-6」Lost Requiem](https://www.luogu.com.cn/problem/P17206) · 省选/NOI−
+- [P17813 [ICPC 2019 Nanchang R] Summon](https://www.luogu.com.cn/problem/P17813) · 省选/NOI−
+- [P1446 [HNOI2008] Cards](https://www.luogu.com.cn/problem/P1446) · 省选/NOI−
+- [P2565 [SCOI2009] 骰子的学问](https://www.luogu.com.cn/problem/P2565) · 省选/NOI−
+- [P10628 [JOI Open 2024] 图书馆 3 / Library 3](https://www.luogu.com.cn/problem/P10628) · 省选/NOI−
 
 **斯特林数**（10 题）
 
-- [P1390 公约数的和](https://www.luogu.com.cn/problem/P1390) · 提高
-- [P1450 [HAOI2008] 硬币购物](https://www.luogu.com.cn/problem/P1450) · 提高
-- [P1715 [USACO16DEC] Lots of Triangles P](https://www.luogu.com.cn/problem/P1715) · 提高
-- [P2158 [SDOI2008] 仪仗队](https://www.luogu.com.cn/problem/P2158) · 提高
-- [P2167 [SDOI2009] Bill的挑战](https://www.luogu.com.cn/problem/P2167) · 提高
-- [P2260 [清华集训 2012] 模积和](https://www.luogu.com.cn/problem/P2260) · 提高
-- [P2332 [SCOI2006] 数字立方体](https://www.luogu.com.cn/problem/P2332) · 提高
-- [P2398 GCD SUM](https://www.luogu.com.cn/problem/P2398) · 提高
-- [P2567 [SCOI2010] 幸运数字](https://www.luogu.com.cn/problem/P2567) · 提高
-- [P2768 珍珠项链](https://www.luogu.com.cn/problem/P2768) · 提高
+- [P2481 [SDOI2010] 代码拍卖会](https://www.luogu.com.cn/problem/P2481) · 省选/NOI−
+- [P2612 [ZJOI2012] 波浪](https://www.luogu.com.cn/problem/P2612) · 省选/NOI−
+- [P3214 [HNOI2011] 卡农](https://www.luogu.com.cn/problem/P3214) · 省选/NOI−
+- [P3228 [HNOI2013] 数列](https://www.luogu.com.cn/problem/P3228) · 省选/NOI−
+- [P3255 [JLOI2013] 地形生成](https://www.luogu.com.cn/problem/P3255) · 省选/NOI−
+- [P3266 [JLOI2015] 骗我呢](https://www.luogu.com.cn/problem/P3266) · 省选/NOI−
+- [P3330 [ZJOI2011] 看电影](https://www.luogu.com.cn/problem/P3330) · 省选/NOI−
+- [P3734 [HAOI2017] 方案数](https://www.luogu.com.cn/problem/P3734) · 省选/NOI−
+- [P3757 [CQOI2017] 老C的键盘](https://www.luogu.com.cn/problem/P3757) · 省选/NOI−
+- [P4099 [HEOI2013] SAO](https://www.luogu.com.cn/problem/P4099) · 省选/NOI−
 
 #### 概率与博弈
 
-**概率与数学期望**（14 题）
+**概率与数学期望**（10 题）
 
-- [P4316 绿豆蛙的归宿](https://www.luogu.com.cn/problem/P4316) · 普及+/提高−
-- [P2473 [SCOI2008] 奖励关](https://www.luogu.com.cn/problem/P2473) · 提高
-- [P1654 OSU!](https://www.luogu.com.cn/problem/P1654) · 提高
-- [P1850 [NOIP 2016 提高组] 换教室](https://www.luogu.com.cn/problem/P1850) · 提高
-- [P2081 [NOI2012] 迷失游乐园](https://www.luogu.com.cn/problem/P2081) · 省选/NOI−
-- [P3211 [HNOI2011] XOR和路径](https://www.luogu.com.cn/problem/P3211) · 省选/NOI−
-- [P3232 [HNOI2013 / JSOI2013] 游走](https://www.luogu.com.cn/problem/P3232) · 省选/NOI−
-- [P3239 [HNOI2015] 亚瑟王](https://www.luogu.com.cn/problem/P3239) · 省选/NOI−
-- [P3317 [SDOI2014] 重建](https://www.luogu.com.cn/problem/P3317) · 省选/NOI−
-- [P3343 [ZJOI2015] 地震后的幻想乡](https://www.luogu.com.cn/problem/P3343) · 省选/NOI−
 - [P3412 仓鼠找sugar II](https://www.luogu.com.cn/problem/P3412) · 省选/NOI−
-- [P3600 随机数生成器](https://www.luogu.com.cn/problem/P3600) · 省选/NOI−
-- [P3750 [六省联考 2017] 分手是祝愿](https://www.luogu.com.cn/problem/P3750) · 省选/NOI−
-- [P3830 [SHOI2012] 随机树](https://www.luogu.com.cn/problem/P3830) · 省选/NOI−
+- [P4235 Hash?](https://www.luogu.com.cn/problem/P4235) · 省选/NOI−
+- [P4517 [JSOI2018] 防御网络](https://www.luogu.com.cn/problem/P4517) · 省选/NOI−
+- [P4706 取石子](https://www.luogu.com.cn/problem/P4706) · 省选/NOI−
+- [P5298 [PKUWC2018] Minimax](https://www.luogu.com.cn/problem/P5298) · 省选/NOI−
+- [P5299 [PKUWC2018] Slay the Spire](https://www.luogu.com.cn/problem/P5299) · 省选/NOI−
+- [P5415 [YNOI2019] 游戏](https://www.luogu.com.cn/problem/P5415) · 省选/NOI−
+- [P5492 [PKUWC2018] 随机算法](https://www.luogu.com.cn/problem/P5492) · 省选/NOI−
+- [P9475 [_-0 A] 考试](https://www.luogu.com.cn/problem/P9475) · 省选/NOI−
+- [P10141 [USACO24JAN] Merging Cells P](https://www.luogu.com.cn/problem/P10141) · 省选/NOI−
 
-**简单博弈论**（14 题）
+**简单博弈论**（10 题）
 
-- [P1199 [NOIP 2010 普及组] 三国游戏](https://www.luogu.com.cn/problem/P1199) · 普及
-- [P1430 序列取数](https://www.luogu.com.cn/problem/P1430) · 普及+/提高−
-- [P2197 【模板】Nim 游戏](https://www.luogu.com.cn/problem/P2197) · 普及+/提高−
 - [P2148 [SDOI2009] E&D](https://www.luogu.com.cn/problem/P2148) · 提高
 - [P2964 [USACO09NOV] A Coin Game S](https://www.luogu.com.cn/problem/P2964) · 提高
 - [P2975 [USACO10JAN] Taking Turns G](https://www.luogu.com.cn/problem/P2975) · 提高
@@ -1897,15 +1434,12 @@
 - [P4101 [HEOI2014] 人人尽说江南好](https://www.luogu.com.cn/problem/P4101) · 提高
 - [P4279 [SHOI2008] 小约翰的游戏](https://www.luogu.com.cn/problem/P4279) · 提高
 - [P5652 基础博弈练习题](https://www.luogu.com.cn/problem/P5652) · 提高
-- [P4301 [CQOI2013] 新Nim游戏](https://www.luogu.com.cn/problem/P4301) · 提高+/省选−
 
 #### 快速变换
 
-**FFT**（12 题）
+**FFT**（10 题）
 
-- [P3763 [TJOI2017] DNA](https://www.luogu.com.cn/problem/P3763) · 提高+/省选−
 - [P1919 【模板】高精度乘法 / A*B Problem 升级版](https://www.luogu.com.cn/problem/P1919) · 省选/NOI−
-- [P2000 拯救世界](https://www.luogu.com.cn/problem/P2000) · 省选/NOI−
 - [P3321 [SDOI2015] 序列统计](https://www.luogu.com.cn/problem/P3321) · 省选/NOI−
 - [P3338 [ZJOI2014] 力](https://www.luogu.com.cn/problem/P3338) · 省选/NOI−
 - [P3723 [AHOI2017/HNOI2017] 礼物](https://www.luogu.com.cn/problem/P3723) · 省选/NOI−
@@ -1914,96 +1448,107 @@
 - [P4173 残缺的字符串](https://www.luogu.com.cn/problem/P4173) · 省选/NOI−
 - [P4199 万径人踪灭](https://www.luogu.com.cn/problem/P4199) · 省选/NOI−
 - [P4238 【模板】多项式乘法逆](https://www.luogu.com.cn/problem/P4238) · 省选/NOI−
-- [P5432 A/B Problem（高精度除法Ⅱ）](https://www.luogu.com.cn/problem/P5432) · NOI/NOI+/CTSC
+- [P4239 【模板】任意模数多项式乘法逆](https://www.luogu.com.cn/problem/P4239) · 省选/NOI−
 
-### 5 动态规划（244 题）
+### 5 动态规划（200 题）
 
 #### 核心方法
 
 **状态表示与状态计算**（10 题）
 
-- [B2105 矩阵乘法](https://www.luogu.com.cn/problem/B2105) · 普及−
-- [B3662 [语言月赛202209] 山峰](https://www.luogu.com.cn/problem/B3662) · 普及−
-- [B3672 [语言月赛202210] 图书新编](https://www.luogu.com.cn/problem/B3672) · 普及−
-- [B3702 [语言月赛202301] 华小科的旅行开始了](https://www.luogu.com.cn/problem/B3702) · 普及−
-- [B3708 [语言月赛 202302] 神树大人挥动魔杖](https://www.luogu.com.cn/problem/B3708) · 普及−
-- [B3711 [语言月赛202302] 惊蛰](https://www.luogu.com.cn/problem/B3711) · 普及−
-- [B3768 [语言月赛202305] 独行](https://www.luogu.com.cn/problem/B3768) · 普及−
-- [B3798 [NICA #1] 梦熊培养计划](https://www.luogu.com.cn/problem/B3798) · 普及−
-- [B3712 [语言月赛202302] 大碗宽面](https://www.luogu.com.cn/problem/B3712) · 普及
-- [B3747 [语言月赛202304] 扶苏与 1](https://www.luogu.com.cn/problem/B3747) · 普及
+- [P1006 [NOIP 2008 提高组] 传纸条](https://www.luogu.com.cn/problem/P1006) · 普及+/提高−
+- [P1021 [NOIP 1999 提高组] 邮票面值设计（疑似错题）](https://www.luogu.com.cn/problem/P1021) · 普及+/提高−
+- [P1026 [NOIP 2001 提高组] 统计单词个数](https://www.luogu.com.cn/problem/P1026) · 普及+/提高−
+- [P1040 [NOIP 2003 提高组] 加分二叉树](https://www.luogu.com.cn/problem/P1040) · 普及+/提高−
+- [P1063 [NOIP 2006 提高组] 能量项链](https://www.luogu.com.cn/problem/P1063) · 普及+/提高−
+- [P1064 [NOIP 2006 提高组] 金明的预算方案](https://www.luogu.com.cn/problem/P1064) · 普及+/提高−
+- [P1121 环状最大两段子段和](https://www.luogu.com.cn/problem/P1121) · 普及+/提高−
+- [P1131 [ZJOI2007] 时态同步](https://www.luogu.com.cn/problem/P1131) · 普及+/提高−
+- [P1156 [USACO01OPEN] 垃圾陷阱](https://www.luogu.com.cn/problem/P1156) · 普及+/提高−
+- [P1169 [ZJOI2007] 棋盘制作](https://www.luogu.com.cn/problem/P1169) · 普及+/提高−
 
 **边界、初始化与答案表示**（10 题）
 
-- [B2105 矩阵乘法](https://www.luogu.com.cn/problem/B2105) · 普及−
-- [B3662 [语言月赛202209] 山峰](https://www.luogu.com.cn/problem/B3662) · 普及−
-- [B3672 [语言月赛202210] 图书新编](https://www.luogu.com.cn/problem/B3672) · 普及−
-- [B3702 [语言月赛202301] 华小科的旅行开始了](https://www.luogu.com.cn/problem/B3702) · 普及−
-- [B3708 [语言月赛 202302] 神树大人挥动魔杖](https://www.luogu.com.cn/problem/B3708) · 普及−
-- [B3711 [语言月赛202302] 惊蛰](https://www.luogu.com.cn/problem/B3711) · 普及−
-- [B3768 [语言月赛202305] 独行](https://www.luogu.com.cn/problem/B3768) · 普及−
-- [B3798 [NICA #1] 梦熊培养计划](https://www.luogu.com.cn/problem/B3798) · 普及−
-- [B3712 [语言月赛202302] 大碗宽面](https://www.luogu.com.cn/problem/B3712) · 普及
-- [B3747 [语言月赛202304] 扶苏与 1](https://www.luogu.com.cn/problem/B3747) · 普及
+- [P1002 [NOIP 2002 普及组] 过河卒](https://www.luogu.com.cn/problem/P1002) · 普及−
+- [P1028 [NOIP 2001 普及组] 数的计算](https://www.luogu.com.cn/problem/P1028) · 普及−
+- [P1044 [NOIP 2003 普及组] 栈](https://www.luogu.com.cn/problem/P1044) · 普及−
+- [P1048 [NOIP 2005 普及组] 采药](https://www.luogu.com.cn/problem/P1048) · 普及−
+- [P1060 [NOIP 2006 普及组] 开心的金明](https://www.luogu.com.cn/problem/P1060) · 普及−
+- [P1091 [NOIP 2004 提高组] 合唱队形](https://www.luogu.com.cn/problem/P1091) · 普及−
+- [P1130 红牌](https://www.luogu.com.cn/problem/P1130) · 普及−
+- [P1164 小 A 点菜](https://www.luogu.com.cn/problem/P1164) · 普及−
+- [P1203 [IOI 1993 / USACO1.1] 坏掉的项链 Broken Necklace](https://www.luogu.com.cn/problem/P1203) · 普及−
+- [P1216 [IOI 1994 / USACO1.5] 数字三角形 Number Triangles](https://www.luogu.com.cn/problem/P1216) · 普及−
 
 **DP 优化：滚动数组**（10 题）
 
-- [B2105 矩阵乘法](https://www.luogu.com.cn/problem/B2105) · 普及−
-- [B3662 [语言月赛202209] 山峰](https://www.luogu.com.cn/problem/B3662) · 普及−
-- [B3672 [语言月赛202210] 图书新编](https://www.luogu.com.cn/problem/B3672) · 普及−
-- [B3702 [语言月赛202301] 华小科的旅行开始了](https://www.luogu.com.cn/problem/B3702) · 普及−
-- [B3708 [语言月赛 202302] 神树大人挥动魔杖](https://www.luogu.com.cn/problem/B3708) · 普及−
-- [B3711 [语言月赛202302] 惊蛰](https://www.luogu.com.cn/problem/B3711) · 普及−
-- [B3768 [语言月赛202305] 独行](https://www.luogu.com.cn/problem/B3768) · 普及−
-- [B3798 [NICA #1] 梦熊培养计划](https://www.luogu.com.cn/problem/B3798) · 普及−
-- [B3712 [语言月赛202302] 大碗宽面](https://www.luogu.com.cn/problem/B3712) · 普及
-- [B3747 [语言月赛202304] 扶苏与 1](https://www.luogu.com.cn/problem/B3747) · 普及
+- [P1019 [NOIP 2000 提高组] 单词接龙（疑似错题）](https://www.luogu.com.cn/problem/P1019) · 普及
+- [P1025 [NOIP 2001 提高组] 数的划分](https://www.luogu.com.cn/problem/P1025) · 普及
+- [P1057 [NOIP 2008 普及组] 传球游戏](https://www.luogu.com.cn/problem/P1057) · 普及
+- [P1095 [NOIP 2007 普及组] 守望者的逃离](https://www.luogu.com.cn/problem/P1095) · 普及
+- [P1103 书本整理](https://www.luogu.com.cn/problem/P1103) · 普及
+- [P1107 [BJWC2008] 雷涛的小猫](https://www.luogu.com.cn/problem/P1107) · 普及
+- [P1108 [USACO99FALL] 低价购买](https://www.luogu.com.cn/problem/P1108) · 普及
+- [P1171 售货员的难题](https://www.luogu.com.cn/problem/P1171) · 普及+/提高−
+- [P1220 关路灯](https://www.luogu.com.cn/problem/P1220) · 普及+/提高−
+- [P1070 [NOIP 2009 普及组] 道路游戏](https://www.luogu.com.cn/problem/P1070) · 提高
 
 **DP 优化：单调队列与斜率优化**（10 题）
 
 - [P2300 合并神犇](https://www.luogu.com.cn/problem/P2300) · 省选/NOI−
-- [P3084 [USACO13OPEN] Photo G](https://www.luogu.com.cn/problem/P3084) · 省选/NOI−
 - [P3438 [POI 2006] ZAB-Frogs](https://www.luogu.com.cn/problem/P3438) · 省选/NOI−
-- [P2877 [USACO07JAN] Cow School G](https://www.luogu.com.cn/problem/P2877) · 省选/NOI−
 - [P3023 [USACO11OPEN] Soldering G](https://www.luogu.com.cn/problem/P3023) · 省选/NOI−
 - [P3994 高速公路](https://www.luogu.com.cn/problem/P3994) · 省选/NOI−
-- [P4027 [NOI2007] 货币兑换](https://www.luogu.com.cn/problem/P4027) · 省选/NOI−
 - [P4056 [JSOI2009] 火星藏宝图](https://www.luogu.com.cn/problem/P4056) · 省选/NOI−
 - [P4983 忘情](https://www.luogu.com.cn/problem/P4983) · 省选/NOI−
 - [P5308 [COCI 2018/2019 #4] Akvizna](https://www.luogu.com.cn/problem/P5308) · 省选/NOI−
+- [P5468 [NOI2019] 回家路线](https://www.luogu.com.cn/problem/P5468) · 省选/NOI−
+- [P5504 [JSOI2011] 柠檬](https://www.luogu.com.cn/problem/P5504) · 省选/NOI−
+- [P6047 丝之割](https://www.luogu.com.cn/problem/P6047) · 省选/NOI−
 
 #### 基础模型
 
 **数字三角形模型**（10 题）
 
-- [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
-- [P1020 [NOIP 1999 提高组] 导弹拦截](https://www.luogu.com.cn/problem/P1020) · 普及+/提高−
-- [P1799 数列](https://www.luogu.com.cn/problem/P1799) · 普及+/提高−
-- [P2365 [IOI 2002] 任务安排](https://www.luogu.com.cn/problem/P2365) · 普及+/提高−
-- [P5124 [USACO18DEC] Teamwork G](https://www.luogu.com.cn/problem/P5124) · 普及+/提高−
-- [P6390 [COCI 2007/2008 #4] POKLON](https://www.luogu.com.cn/problem/P6390) · 普及+/提高−
-- [P10957 环路运输](https://www.luogu.com.cn/problem/P10957) · 普及+/提高−
-- [P10964 Fence Obstacle Course](https://www.luogu.com.cn/problem/P10964) · 普及+/提高−
-- [P12302 [ICPC 2023 WF] 时差](https://www.luogu.com.cn/problem/P12302) · 普及+/提高−
-- [P12728 [KOI 2021 Round 2] 直升机着陆场](https://www.luogu.com.cn/problem/P12728) · 普及+/提高−
+- [P1113 [USACO02FEB] 杂务](https://www.luogu.com.cn/problem/P1113) · 普及
+- [P1122 最大子树和](https://www.luogu.com.cn/problem/P1122) · 普及
+- [P1137 旅行计划](https://www.luogu.com.cn/problem/P1137) · 普及
+- [P1140 [ICPC 2001 Taejon R] 相似基因](https://www.luogu.com.cn/problem/P1140) · 普及
+- [P1209 [USACO1.3] 修理牛棚 Barn Repair](https://www.luogu.com.cn/problem/P1209) · 普及
+- [P1004 [NOIP 2000 提高组] 方格取数](https://www.luogu.com.cn/problem/P1004) · 普及+/提高−
+- [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
+- [P1006 [NOIP 2008 提高组] 传纸条](https://www.luogu.com.cn/problem/P1006) · 普及+/提高−
+- [P1136 迎接仪式](https://www.luogu.com.cn/problem/P1136) · 提高
+- [P1174 打砖块](https://www.luogu.com.cn/problem/P1174) · 提高
 
 **最长上升子序列模型**（10 题）
 
+- [P1004 [NOIP 2000 提高组] 方格取数](https://www.luogu.com.cn/problem/P1004) · 普及+/提高−
+- [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
+- [P1006 [NOIP 2008 提高组] 传纸条](https://www.luogu.com.cn/problem/P1006) · 普及+/提高−
 - [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
 - [P1020 [NOIP 1999 提高组] 导弹拦截](https://www.luogu.com.cn/problem/P1020) · 普及+/提高−
-- [P1799 数列](https://www.luogu.com.cn/problem/P1799) · 普及+/提高−
-- [P2365 [IOI 2002] 任务安排](https://www.luogu.com.cn/problem/P2365) · 普及+/提高−
-- [P5124 [USACO18DEC] Teamwork G](https://www.luogu.com.cn/problem/P5124) · 普及+/提高−
-- [P6390 [COCI 2007/2008 #4] POKLON](https://www.luogu.com.cn/problem/P6390) · 普及+/提高−
-- [P10957 环路运输](https://www.luogu.com.cn/problem/P10957) · 普及+/提高−
-- [P10964 Fence Obstacle Course](https://www.luogu.com.cn/problem/P10964) · 普及+/提高−
-- [P12302 [ICPC 2023 WF] 时差](https://www.luogu.com.cn/problem/P12302) · 普及+/提高−
-- [P12728 [KOI 2021 Round 2] 直升机着陆场](https://www.luogu.com.cn/problem/P12728) · 普及+/提高−
+- [P1021 [NOIP 1999 提高组] 邮票面值设计（疑似错题）](https://www.luogu.com.cn/problem/P1021) · 普及+/提高−
+- [P1026 [NOIP 2001 提高组] 统计单词个数](https://www.luogu.com.cn/problem/P1026) · 普及+/提高−
+- [P1040 [NOIP 2003 提高组] 加分二叉树](https://www.luogu.com.cn/problem/P1040) · 普及+/提高−
+- [P1043 [NOIP 2003 普及组] 数字游戏](https://www.luogu.com.cn/problem/P1043) · 普及+/提高−
+- [P1052 [NOIP 2005 提高组] 过河](https://www.luogu.com.cn/problem/P1052) · 普及+/提高−
 
 **背包问题**（10 题）
 
-- [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
-- [P1020 [NOIP 1999 提高组] 导弹拦截](https://www.luogu.com.cn/problem/P1020) · 普及+/提高−
+- [P1273 [CHCI 2002 Final Exam #2] 有线电视网](https://www.luogu.com.cn/problem/P1273) · 普及+/提高−
+- [P1282 [CEOI 1997] 多米诺骨牌](https://www.luogu.com.cn/problem/P1282) · 普及+/提高−
+- [P1284 [USACO02FEB] 三角形牧场](https://www.luogu.com.cn/problem/P1284) · 普及+/提高−
+- [P1417 烹调方案](https://www.luogu.com.cn/problem/P1417) · 普及+/提高−
+- [P1537 [MCERC 1999] 弹珠](https://www.luogu.com.cn/problem/P1537) · 普及+/提高−
+- [P1717 钓鱼](https://www.luogu.com.cn/problem/P1717) · 普及+/提高−
+- [P1759 通天之潜水](https://www.luogu.com.cn/problem/P1759) · 普及+/提高−
+- [P1776 宝物筛选](https://www.luogu.com.cn/problem/P1776) · 普及+/提高−
+- [P1941 [NOIP 2014 提高组] 飞扬的小鸟](https://www.luogu.com.cn/problem/P1941) · 普及+/提高−
+- [P1272 [USACO02FEB] 重建道路](https://www.luogu.com.cn/problem/P1272) · 提高
+
+**线性 DP**（10 题）
+
 - [P1799 数列](https://www.luogu.com.cn/problem/P1799) · 普及+/提高−
 - [P2365 [IOI 2002] 任务安排](https://www.luogu.com.cn/problem/P2365) · 普及+/提高−
 - [P5124 [USACO18DEC] Teamwork G](https://www.luogu.com.cn/problem/P5124) · 普及+/提高−
@@ -2012,40 +1557,14 @@
 - [P10964 Fence Obstacle Course](https://www.luogu.com.cn/problem/P10964) · 普及+/提高−
 - [P12302 [ICPC 2023 WF] 时差](https://www.luogu.com.cn/problem/P12302) · 普及+/提高−
 - [P12728 [KOI 2021 Round 2] 直升机着陆场](https://www.luogu.com.cn/problem/P12728) · 普及+/提高−
+- [P13871 [蓝桥杯 2024 省 Java/Python A] 吊坠](https://www.luogu.com.cn/problem/P13871) · 普及+/提高−
+- [P14078 [GESP202509 七级] 金币收集](https://www.luogu.com.cn/problem/P14078) · 普及+/提高−
 
-**线性 DP**（13 题）
+**区间 DP**（10 题）
 
-- [P1115 最大子段和](https://www.luogu.com.cn/problem/P1115) · 普及−
-- [P1091 [NOIP 2004 提高组] 合唱队形](https://www.luogu.com.cn/problem/P1091) · 普及−
-- [P1020 [NOIP 1999 提高组] 导弹拦截](https://www.luogu.com.cn/problem/P1020) · 普及+/提高−
-- [P2365 [IOI 2002] 任务安排](https://www.luogu.com.cn/problem/P2365) · 普及+/提高−
-- [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
-- [P1799 数列](https://www.luogu.com.cn/problem/P1799) · 普及+/提高−
-- [P5124 [USACO18DEC] Teamwork G](https://www.luogu.com.cn/problem/P5124) · 普及+/提高−
-- [P6390 [COCI 2007/2008 #4] POKLON](https://www.luogu.com.cn/problem/P6390) · 普及+/提高−
-- [P10957 环路运输](https://www.luogu.com.cn/problem/P10957) · 普及+/提高−
-- [P10964 Fence Obstacle Course](https://www.luogu.com.cn/problem/P10964) · 普及+/提高−
-- [P12302 [ICPC 2023 WF] 时差](https://www.luogu.com.cn/problem/P12302) · 普及+/提高−
-- [P12728 [KOI 2021 Round 2] 直升机着陆场](https://www.luogu.com.cn/problem/P12728) · 普及+/提高−
-- [P10972 I-Country](https://www.luogu.com.cn/problem/P10972) · 提高
-
-**区间 DP**（24 题）
-
-- [P1435 [IOI 2000] 回文字串](https://www.luogu.com.cn/problem/P1435) · 普及
-- [P1775 石子合并（弱化版）](https://www.luogu.com.cn/problem/P1775) · 普及
-- [P1140 [ICPC 2001 Taejon R] 相似基因](https://www.luogu.com.cn/problem/P1140) · 普及
-- [P1026 [NOIP 2001 提高组] 统计单词个数](https://www.luogu.com.cn/problem/P1026) · 普及+/提高−
-- [P1063 [NOIP 2006 提高组] 能量项链](https://www.luogu.com.cn/problem/P1063) · 普及+/提高−
-- [P1220 关路灯](https://www.luogu.com.cn/problem/P1220) · 普及+/提高−
-- [P4302 [SCOI2003] 字符串折叠](https://www.luogu.com.cn/problem/P4302) · 普及+/提高−
-- [P3205 [HNOI2010] 合唱队](https://www.luogu.com.cn/problem/P3205) · 普及+/提高−
-- [P4290 [HAOI2008] 玩具取名](https://www.luogu.com.cn/problem/P4290) · 普及+/提高−
-- [P4342 [IOI 1998] Polygon](https://www.luogu.com.cn/problem/P4342) · 普及+/提高−
-- [P3146 [USACO16OPEN] 248 G](https://www.luogu.com.cn/problem/P3146) · 普及+/提高−
-- [P10956 金字塔](https://www.luogu.com.cn/problem/P10956) · 普及+/提高−
-- [P1040 [NOIP 2003 提高组] 加分二叉树](https://www.luogu.com.cn/problem/P1040) · 普及+/提高−
-- [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
-- [CF607B Zuma](https://www.luogu.com.cn/problem/CF607B) · 提高
+- [P1388 算式](https://www.luogu.com.cn/problem/P1388) · 普及+/提高−
+- [P1430 序列取数](https://www.luogu.com.cn/problem/P1430) · 普及+/提高−
+- [P1622 释放囚犯](https://www.luogu.com.cn/problem/P1622) · 普及+/提高−
 - [P1389 一个关于序列的游戏](https://www.luogu.com.cn/problem/P1389) · 提高
 - [P2217 [HAOI2007] 分割矩阵](https://www.luogu.com.cn/problem/P2217) · 提高
 - [P2581 [ZJOI2005] Genotype](https://www.luogu.com.cn/problem/P2581) · 提高
@@ -2053,169 +1572,140 @@
 - [P4481 [BJWC2018] 序列合并](https://www.luogu.com.cn/problem/P4481) · 提高
 - [P4539 [SCOI2006] zh_tree](https://www.luogu.com.cn/problem/P4539) · 提高
 - [P4870 [BalticOI 2009] 甲虫 (Day1)](https://www.luogu.com.cn/problem/P4870) · 提高
-- [P4170 [CQOI2007] 涂色](https://www.luogu.com.cn/problem/P4170) · 提高+/省选−
-- [P7914 [CSP-S 2021] 括号序列](https://www.luogu.com.cn/problem/P7914) · 提高+/省选−
 
 **计数类 DP**（10 题）
 
+- [P1004 [NOIP 2000 提高组] 方格取数](https://www.luogu.com.cn/problem/P1004) · 普及+/提高−
+- [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
+- [P1006 [NOIP 2008 提高组] 传纸条](https://www.luogu.com.cn/problem/P1006) · 普及+/提高−
+- [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
+- [P1020 [NOIP 1999 提高组] 导弹拦截](https://www.luogu.com.cn/problem/P1020) · 普及+/提高−
 - [P1070 [NOIP 2009 普及组] 道路游戏](https://www.luogu.com.cn/problem/P1070) · 提高
 - [P1099 [NOIP 2007 提高组] 树网的核](https://www.luogu.com.cn/problem/P1099) · 提高
 - [P1128 [HNOI2001] 求正整数](https://www.luogu.com.cn/problem/P1128) · 提高
 - [P1136 迎接仪式](https://www.luogu.com.cn/problem/P1136) · 提高
 - [P1174 打砖块](https://www.luogu.com.cn/problem/P1174) · 提高
-- [P1896 [SCOI2005] 互不侵犯](https://www.luogu.com.cn/problem/P1896) · 提高
-- [P2228 [HNOI2001] 洋洋吃蛋糕](https://www.luogu.com.cn/problem/P2228) · 提高
-- [P2704 [NOI2001] 炮兵阵地](https://www.luogu.com.cn/problem/P2704) · 提高
-- [P7171 [COCI 2020/2021 #3] Selotejp](https://www.luogu.com.cn/problem/P7171) · 提高
-- [P12467 『FCRT / 1 - 4』Century](https://www.luogu.com.cn/problem/P12467) · 提高
 
 **数位统计 DP**（10 题）
 
-- [P1070 [NOIP 2009 普及组] 道路游戏](https://www.luogu.com.cn/problem/P1070) · 提高
-- [P1099 [NOIP 2007 提高组] 树网的核](https://www.luogu.com.cn/problem/P1099) · 提高
-- [P1128 [HNOI2001] 求正整数](https://www.luogu.com.cn/problem/P1128) · 提高
-- [P1136 迎接仪式](https://www.luogu.com.cn/problem/P1136) · 提高
-- [P1174 打砖块](https://www.luogu.com.cn/problem/P1174) · 提高
-- [P1896 [SCOI2005] 互不侵犯](https://www.luogu.com.cn/problem/P1896) · 提高
-- [P2228 [HNOI2001] 洋洋吃蛋糕](https://www.luogu.com.cn/problem/P2228) · 提高
-- [P2704 [NOI2001] 炮兵阵地](https://www.luogu.com.cn/problem/P2704) · 提高
-- [P7171 [COCI 2020/2021 #3] Selotejp](https://www.luogu.com.cn/problem/P7171) · 提高
-- [P12467 『FCRT / 1 - 4』Century](https://www.luogu.com.cn/problem/P12467) · 提高
+- [P1633 二进制](https://www.luogu.com.cn/problem/P1633) · 提高
+- [P1662 数7](https://www.luogu.com.cn/problem/P1662) · 提高
+- [P2106 Sam 数](https://www.luogu.com.cn/problem/P2106) · 提高
+- [P2188 小Z的 k 紧凑数](https://www.luogu.com.cn/problem/P2188) · 提高
+- [P2518 [HAOI2010] 计数](https://www.luogu.com.cn/problem/P2518) · 提高
+- [P2727 [USACO3.2] 01串 Stringsobits](https://www.luogu.com.cn/problem/P2727) · 提高
+- [P4124 [CQOI2016] 手机号码](https://www.luogu.com.cn/problem/P4124) · 提高
+- [P4127 [AHOI2009] 同类分布](https://www.luogu.com.cn/problem/P4127) · 提高
+- [P4317 花神的数论题](https://www.luogu.com.cn/problem/P4317) · 提高
+- [P5128 好时光](https://www.luogu.com.cn/problem/P5128) · 提高
 
 **状态压缩 DP**（10 题）
 
-- [P1070 [NOIP 2009 普及组] 道路游戏](https://www.luogu.com.cn/problem/P1070) · 提高
-- [P1099 [NOIP 2007 提高组] 树网的核](https://www.luogu.com.cn/problem/P1099) · 提高
-- [P1128 [HNOI2001] 求正整数](https://www.luogu.com.cn/problem/P1128) · 提高
-- [P1136 迎接仪式](https://www.luogu.com.cn/problem/P1136) · 提高
-- [P1174 打砖块](https://www.luogu.com.cn/problem/P1174) · 提高
+- [P1539 [TJOI2011] 01矩阵](https://www.luogu.com.cn/problem/P1539) · 提高
+- [P1648 看守](https://www.luogu.com.cn/problem/P1648) · 提高
+- [P1837 [NEERC 2005] 单人纸牌](https://www.luogu.com.cn/problem/P1837) · 提高
 - [P1896 [SCOI2005] 互不侵犯](https://www.luogu.com.cn/problem/P1896) · 提高
 - [P2228 [HNOI2001] 洋洋吃蛋糕](https://www.luogu.com.cn/problem/P2228) · 提高
+- [P2473 [SCOI2008] 奖励关](https://www.luogu.com.cn/problem/P2473) · 提高
 - [P2704 [NOI2001] 炮兵阵地](https://www.luogu.com.cn/problem/P2704) · 提高
-- [P7171 [COCI 2020/2021 #3] Selotejp](https://www.luogu.com.cn/problem/P7171) · 提高
-- [P12467 『FCRT / 1 - 4』Century](https://www.luogu.com.cn/problem/P12467) · 提高
+- [P2831 [NOIP 2016 提高组] 愤怒的小鸟](https://www.luogu.com.cn/problem/P2831) · 提高
+- [P2915 [USACO08NOV] Mixed Up Cows G](https://www.luogu.com.cn/problem/P2915) · 提高
+- [P3044 [USACO12FEB] Relocation S](https://www.luogu.com.cn/problem/P3044) · 提高
 
-**树形 DP**（24 题）
+**树形 DP**（10 题）
 
-- [P1364 医院设置](https://www.luogu.com.cn/problem/P1364) · 普及
-- [P1352 没有上司的舞会](https://www.luogu.com.cn/problem/P1352) · 普及
-- [P2016 [SEERC 2000] 战略游戏](https://www.luogu.com.cn/problem/P2016) · 普及
-- [P1122 最大子树和](https://www.luogu.com.cn/problem/P1122) · 普及
-- [P2700 逐个击破](https://www.luogu.com.cn/problem/P2700) · 普及+/提高−
-- [P1064 [NOIP 2006 提高组] 金明的预算方案](https://www.luogu.com.cn/problem/P1064) · 普及+/提高−
-- [P2014 [CTSC1997] 选课](https://www.luogu.com.cn/problem/P2014) · 普及+/提高−
-- [P2015 二叉苹果树](https://www.luogu.com.cn/problem/P2015) · 普及+/提高−
-- [P2899 [USACO08JAN] Cell Phone Network G](https://www.luogu.com.cn/problem/P2899) · 普及+/提高−
-- [P3174 [HAOI2009] 毛毛虫](https://www.luogu.com.cn/problem/P3174) · 普及+/提高−
-- [P2585 [ZJOI2006] 三色二叉树](https://www.luogu.com.cn/problem/P2585) · 普及+/提高−
-- [P1273 [CHCI 2002 Final Exam #2] 有线电视网](https://www.luogu.com.cn/problem/P1273) · 普及+/提高−
-- [P2986 [USACO10MAR] Great Cow Gathering G](https://www.luogu.com.cn/problem/P2986) · 普及+/提高−
-- [P3629 [APIO2010] 巡逻](https://www.luogu.com.cn/problem/P3629) · 提高
-- [P2279 [HNOI2003] 消防局的设立](https://www.luogu.com.cn/problem/P2279) · 提高
 - [P1269 信号放大器](https://www.luogu.com.cn/problem/P1269) · 提高
 - [P1270 “访问”美术馆](https://www.luogu.com.cn/problem/P1270) · 提高
-- [P1272 [USACO02FEB] 重建道路](https://www.luogu.com.cn/problem/P1272) · 提高
 - [P1453 城市环路](https://www.luogu.com.cn/problem/P1453) · 提高
 - [P1543 [POI 2004] SZP](https://www.luogu.com.cn/problem/P1543) · 提高
-- [P1642 规划](https://www.luogu.com.cn/problem/P1642) · 提高
+- [P2279 [HNOI2003] 消防局的设立](https://www.luogu.com.cn/problem/P2279) · 提高
 - [P2515 [HAOI2010] 软件安装](https://www.luogu.com.cn/problem/P2515) · 提高
-- [P2606 [ZJOI2010] 排列计数](https://www.luogu.com.cn/problem/P2606) · 提高
 - [P2607 [ZJOI2008] 骑士](https://www.luogu.com.cn/problem/P2607) · 提高
+- [P2977 [USACO10JAN] Cow Telephones G](https://www.luogu.com.cn/problem/P2977) · 提高
+- [P3022 [USACO11OPEN] Odd degrees G](https://www.luogu.com.cn/problem/P3022) · 提高
+- [P3177 [HAOI2015] 树上染色](https://www.luogu.com.cn/problem/P3177) · 提高
 
-**记忆化搜索**（21 题）
+**记忆化搜索**（10 题）
 
-- [P1464 [PacNW 1999] Function](https://www.luogu.com.cn/problem/P1464) · 普及−
-- [P1164 小 A 点菜](https://www.luogu.com.cn/problem/P1164) · 普及−
-- [P1002 [NOIP 2002 普及组] 过河卒](https://www.luogu.com.cn/problem/P1002) · 普及−
-- [P1434 [SHOI2002] 滑雪](https://www.luogu.com.cn/problem/P1434) · 普及
-- [P1189 [COI 2001] SEARCH](https://www.luogu.com.cn/problem/P1189) · 普及
-- [P1466 [USACO2.2] 集合 Subset Sums](https://www.luogu.com.cn/problem/P1466) · 普及
-- [P1544 三倍经验](https://www.luogu.com.cn/problem/P1544) · 普及
-- [P1854 [IOI 1999] 花店橱窗布置](https://www.luogu.com.cn/problem/P1854) · 普及
-- [P2657 [SCOI2009] windy 数](https://www.luogu.com.cn/problem/P2657) · 普及
-- [P1156 [USACO01OPEN] 垃圾陷阱](https://www.luogu.com.cn/problem/P1156) · 普及+/提高−
-- [P1004 [NOIP 2000 提高组] 方格取数](https://www.luogu.com.cn/problem/P1004) · 普及+/提高−
 - [P1278 [COI 2001] 单词游戏](https://www.luogu.com.cn/problem/P1278) · 普及+/提高−
-- [P1470 [IOI 1996 / USACO2.3] 最长前缀 Longest Prefix](https://www.luogu.com.cn/problem/P1470) · 普及+/提高−
 - [P1512 [ICPC 2001 Taejon R] 伊甸园日历游戏](https://www.luogu.com.cn/problem/P1512) · 普及+/提高−
-- [P1622 释放囚犯](https://www.luogu.com.cn/problem/P1622) · 普及+/提高−
-- [P1685 游览](https://www.luogu.com.cn/problem/P1685) · 普及+/提高−
 - [P1880 [NOI1995] 石子合并](https://www.luogu.com.cn/problem/P1880) · 普及+/提高−
 - [P2226 [HNOI2001] 遥控赛车比赛](https://www.luogu.com.cn/problem/P2226) · 普及+/提高−
 - [P2536 [AHOI2005] 病毒检测](https://www.luogu.com.cn/problem/P2536) · 普及+/提高−
-- [P2704 [NOI2001] 炮兵阵地](https://www.luogu.com.cn/problem/P2704) · 提高
-- [P4363 [九省联考 2018] 一双木棋 chess](https://www.luogu.com.cn/problem/P4363) · 提高+/省选−
+- [P2890 [USACO07OPEN] Cheapest Palindrome G](https://www.luogu.com.cn/problem/P2890) · 普及+/提高−
+- [P2921 [USACO08DEC] Trick or Treat on the Farm G](https://www.luogu.com.cn/problem/P2921) · 普及+/提高−
+- [P3609 [USACO17JAN] Hoof, Paper, Scissor G](https://www.luogu.com.cn/problem/P3609) · 普及+/提高−
+- [P3627 [APIO2009] 抢掠计划](https://www.luogu.com.cn/problem/P3627) · 普及+/提高−
+- [P3956 [NOIP 2017 普及组] 棋盘](https://www.luogu.com.cn/problem/P3956) · 普及+/提高−
 
 #### 状态与优化专题
 
 **状态机模型**（10 题）
 
-- [P2491 [SDOI2011] 消防](https://www.luogu.com.cn/problem/P2491) · 提高+/省选−
-- [P3195 [HNOI2008] 玩具装箱](https://www.luogu.com.cn/problem/P3195) · 提高+/省选−
-- [P2300 合并神犇](https://www.luogu.com.cn/problem/P2300) · 省选/NOI−
-- [P3084 [USACO13OPEN] Photo G](https://www.luogu.com.cn/problem/P3084) · 省选/NOI−
-- [P3438 [POI 2006] ZAB-Frogs](https://www.luogu.com.cn/problem/P3438) · 省选/NOI−
-- [P2917 [USACO08NOV] Toys G](https://www.luogu.com.cn/problem/P2917) · 省选/NOI−
-- [P3042 [USACO12JAN] Cow Run G](https://www.luogu.com.cn/problem/P3042) · 省选/NOI−
-- [P3228 [HNOI2013] 数列](https://www.luogu.com.cn/problem/P3228) · 省选/NOI−
-- [P3341 [ZJOI2014] 消棋子](https://www.luogu.com.cn/problem/P3341) · 省选/NOI−
-- [P3229 [HNOI2013] 旅行](https://www.luogu.com.cn/problem/P3229) · NOI/NOI+/CTSC
+- [P1004 [NOIP 2000 提高组] 方格取数](https://www.luogu.com.cn/problem/P1004) · 普及+/提高−
+- [P1005 [NOIP 2007 提高组] 矩阵取数游戏](https://www.luogu.com.cn/problem/P1005) · 普及+/提高−
+- [P1006 [NOIP 2008 提高组] 传纸条](https://www.luogu.com.cn/problem/P1006) · 普及+/提高−
+- [P1018 [NOIP 2000 提高组] 乘积最大](https://www.luogu.com.cn/problem/P1018) · 普及+/提高−
+- [P1020 [NOIP 1999 提高组] 导弹拦截](https://www.luogu.com.cn/problem/P1020) · 普及+/提高−
+- [P1070 [NOIP 2009 普及组] 道路游戏](https://www.luogu.com.cn/problem/P1070) · 提高
+- [P1099 [NOIP 2007 提高组] 树网的核](https://www.luogu.com.cn/problem/P1099) · 提高
+- [P1128 [HNOI2001] 求正整数](https://www.luogu.com.cn/problem/P1128) · 提高
+- [P1136 迎接仪式](https://www.luogu.com.cn/problem/P1136) · 提高
+- [P1174 打砖块](https://www.luogu.com.cn/problem/P1174) · 提高
 
 **单调队列优化 DP**（10 题）
 
-- [P2491 [SDOI2011] 消防](https://www.luogu.com.cn/problem/P2491) · 提高+/省选−
-- [P3195 [HNOI2008] 玩具装箱](https://www.luogu.com.cn/problem/P3195) · 提高+/省选−
-- [P2300 合并神犇](https://www.luogu.com.cn/problem/P2300) · 省选/NOI−
-- [P3084 [USACO13OPEN] Photo G](https://www.luogu.com.cn/problem/P3084) · 省选/NOI−
-- [P3438 [POI 2006] ZAB-Frogs](https://www.luogu.com.cn/problem/P3438) · 省选/NOI−
-- [P2917 [USACO08NOV] Toys G](https://www.luogu.com.cn/problem/P2917) · 省选/NOI−
-- [P3042 [USACO12JAN] Cow Run G](https://www.luogu.com.cn/problem/P3042) · 省选/NOI−
-- [P3228 [HNOI2013] 数列](https://www.luogu.com.cn/problem/P3228) · 省选/NOI−
-- [P3341 [ZJOI2014] 消棋子](https://www.luogu.com.cn/problem/P3341) · 省选/NOI−
-- [P3229 [HNOI2013] 旅行](https://www.luogu.com.cn/problem/P3229) · NOI/NOI+/CTSC
+- [P1973 [NOI2011] NOI 嘉年华](https://www.luogu.com.cn/problem/P1973) · 省选/NOI−
+- [P3267 [JLOI2016/SHOI2016] 侦察守卫](https://www.luogu.com.cn/problem/P3267) · 省选/NOI−
+- [P3643 [APIO2016] 划艇](https://www.luogu.com.cn/problem/P3643) · 省选/NOI−
+- [P4699 [CEOI 2011] Teams](https://www.luogu.com.cn/problem/P4699) · 省选/NOI−
+- [P4765 [CERC2014] The Imp](https://www.luogu.com.cn/problem/P4765) · 省选/NOI−
+- [P5979 [PA 2014] Druzyny](https://www.luogu.com.cn/problem/P5979) · 省选/NOI−
+- [P6001 [CEOI 2016] popeala](https://www.luogu.com.cn/problem/P6001) · 省选/NOI−
+- [P6173 [USACO16FEB] Circular Barn P](https://www.luogu.com.cn/problem/P6173) · 省选/NOI−
+- [P6689 序列](https://www.luogu.com.cn/problem/P6689) · 省选/NOI−
+- [P6734 「Wdsr-2」阴阳玉](https://www.luogu.com.cn/problem/P6734) · 省选/NOI−
 
 **斜率优化 DP**（10 题）
 
-- [P2877 [USACO07JAN] Cow School G](https://www.luogu.com.cn/problem/P2877) · 省选/NOI−
-- [P3023 [USACO11OPEN] Soldering G](https://www.luogu.com.cn/problem/P3023) · 省选/NOI−
-- [P3438 [POI 2006] ZAB-Frogs](https://www.luogu.com.cn/problem/P3438) · 省选/NOI−
-- [P3994 高速公路](https://www.luogu.com.cn/problem/P3994) · 省选/NOI−
-- [P4027 [NOI2007] 货币兑换](https://www.luogu.com.cn/problem/P4027) · 省选/NOI−
-- [P4056 [JSOI2009] 火星藏宝图](https://www.luogu.com.cn/problem/P4056) · 省选/NOI−
-- [P4983 忘情](https://www.luogu.com.cn/problem/P4983) · 省选/NOI−
-- [P5308 [COCI 2018/2019 #4] Akvizna](https://www.luogu.com.cn/problem/P5308) · 省选/NOI−
-- [P5468 [NOI2019] 回家路线](https://www.luogu.com.cn/problem/P5468) · 省选/NOI−
-- [P5504 [JSOI2011] 柠檬](https://www.luogu.com.cn/problem/P5504) · 省选/NOI−
+- [P6302 [NOI2019] 回家路线 加强版](https://www.luogu.com.cn/problem/P6302) · 省选/NOI−
+- [P7747 [COCI 2011/2012 #3] TRAKA](https://www.luogu.com.cn/problem/P7747) · 省选/NOI−
+- [P7926 「EVOI-RD2」大胃王](https://www.luogu.com.cn/problem/P7926) · 省选/NOI−
+- [P8632 [蓝桥杯 2015 国 B] 居民集会](https://www.luogu.com.cn/problem/P8632) · 省选/NOI−
+- [P8726 [蓝桥杯 2020 省 AB3] 旅行家](https://www.luogu.com.cn/problem/P8726) · 省选/NOI−
+- [P9225 「PEOI Rd1」寻宝（treasure）](https://www.luogu.com.cn/problem/P9225) · 省选/NOI−
+- [P9476 [_-0 B] 地铁](https://www.luogu.com.cn/problem/P9476) · 省选/NOI−
+- [P10074 [GDKOI2024 普及组] 刷野 III](https://www.luogu.com.cn/problem/P10074) · 省选/NOI−
+- [P10333 [UESTCPC 2024] 打字](https://www.luogu.com.cn/problem/P10333) · 省选/NOI−
+- [P10602 [CEOI 2009] Harbingers](https://www.luogu.com.cn/problem/P10602) · 省选/NOI−
 
 #### 进阶模型
 
-**基环树 DP**（11 题）
+**基环树 DP**（10 题）
 
-- [P2515 [HAOI2010] 软件安装](https://www.luogu.com.cn/problem/P2515) · 提高
 - [P2081 [NOI2012] 迷失游乐园](https://www.luogu.com.cn/problem/P2081) · 省选/NOI−
 - [P2454 [SCOI2008] 城堡 - 数据加强版](https://www.luogu.com.cn/problem/P2454) · 省选/NOI−
 - [P3472 [POI 2008] MAF-Mafia](https://www.luogu.com.cn/problem/P3472) · 省选/NOI−
 - [P3673 小清新计数题](https://www.luogu.com.cn/problem/P3673) · 省选/NOI−
-- [P4410 [HNOI2009] 无归岛](https://www.luogu.com.cn/problem/P4410) · 省选/NOI−
 - [P5049 [NOIP 2018 提高组] 旅行 加强版](https://www.luogu.com.cn/problem/P5049) · 省选/NOI−
 - [P7563 [JOISC 2021] 最悪の記者 4 (Worst Reporter 4) (Day4)](https://www.luogu.com.cn/problem/P7563) · 省选/NOI−
 - [P7929 [COCI 2021/2022 #1] Logičari](https://www.luogu.com.cn/problem/P7929) · 省选/NOI−
 - [P8288 「DAOI R1」Fireworks](https://www.luogu.com.cn/problem/P8288) · 省选/NOI−
 - [P8439 Altale (Fan-made FTR 7)](https://www.luogu.com.cn/problem/P8439) · 省选/NOI−
+- [P8503 「CGOI-2」No mind to think](https://www.luogu.com.cn/problem/P8503) · 省选/NOI−
 
-**四边形不等式优化**（11 题）
+**四边形不等式优化**（10 题）
 
-- [P1880 [NOI1995] 石子合并](https://www.luogu.com.cn/problem/P1880) · 普及+/提高−
 - [P1912 [NOI2009] 诗人小G](https://www.luogu.com.cn/problem/P1912) · 省选/NOI−
 - [P3515 [POI 2011] Lightning Conductor](https://www.luogu.com.cn/problem/P3515) · 省选/NOI−
 - [P4767 [IOI 2000] 邮局 加强版](https://www.luogu.com.cn/problem/P4767) · 省选/NOI−
-- [P4983 忘情](https://www.luogu.com.cn/problem/P4983) · 省选/NOI−
 - [P5503 [JSOI2016] 灯塔](https://www.luogu.com.cn/problem/P5503) · 省选/NOI−
-- [P6173 [USACO16FEB] Circular Barn P](https://www.luogu.com.cn/problem/P6173) · 省选/NOI−
 - [P6918 [ICPC 2016 WF] Branch Assignment](https://www.luogu.com.cn/problem/P6918) · 省选/NOI−
 - [P7998 [WFOI - 01] 猜数（guess）](https://www.luogu.com.cn/problem/P7998) · 省选/NOI−
 - [P10538 [APIO2024] 星际列车](https://www.luogu.com.cn/problem/P10538) · 省选/NOI−
 - [P10769 「CROI · R2」公交接驳](https://www.luogu.com.cn/problem/P10769) · 省选/NOI−
+- [P10861 [HBCPC2024] MACARON Likes Happy Endings](https://www.luogu.com.cn/problem/P10861) · 省选/NOI−
+- [P10966 K-Anonymous Sequence](https://www.luogu.com.cn/problem/P10966) · 省选/NOI−
 
 **插头 DP**（10 题）
 
@@ -2230,119 +1720,91 @@
 - [P4590 [TJOI2018] 游园会](https://www.luogu.com.cn/problem/P4590) · 省选/NOI−
 - [P8352 [SDOI/SXOI2022] 小 N 的独立集](https://www.luogu.com.cn/problem/P8352) · 省选/NOI−
 
-### 6 贪心（67 题）
+### 6 贪心（40 题）
 
-**贪心策略与正确性证明**（30 题）
+**贪心策略与正确性证明**（10 题）
 
-- [P2240 【深基12.例1】部分背包问题](https://www.luogu.com.cn/problem/P2240) · 普及−
-- [P1208 [USACO1.3] 混合牛奶 Mixing Milk](https://www.luogu.com.cn/problem/P1208) · 普及−
-- [P1031 [NOIP 2002 提高组] 均分纸牌](https://www.luogu.com.cn/problem/P1031) · 普及−
-- [P5639 【CSGRound2】守序者的尊严](https://www.luogu.com.cn/problem/P5639) · 普及−
-- [P6771 [USACO05MAR] Space Elevator 太空电梯](https://www.luogu.com.cn/problem/P6771) · 普及
-- [P1095 [NOIP 2007 普及组] 守望者的逃离](https://www.luogu.com.cn/problem/P1095) · 普及
-- [P1090 [NOIP 2004 提高组] 合并果子](https://www.luogu.com.cn/problem/P1090) · 普及
-- [P1842 [USACO05NOV] 奶牛玩杂技](https://www.luogu.com.cn/problem/P1842) · 普及
-- [P1007 独木桥](https://www.luogu.com.cn/problem/P1007) · 普及
-- [P2630 图像变换](https://www.luogu.com.cn/problem/P2630) · 普及
-- [P3915 树的分解](https://www.luogu.com.cn/problem/P3915) · 普及
-- [P1686 挑战](https://www.luogu.com.cn/problem/P1686) · 普及+/提高−
+- [P1012 [NOIP 1998 提高组] 拼数](https://www.luogu.com.cn/problem/P1012) · 普及+/提高−
+- [P1053 [NOIP 2005 提高组] 篝火晚会](https://www.luogu.com.cn/problem/P1053) · 提高
+- [P1080 [NOIP 2012 提高组] 国王游戏](https://www.luogu.com.cn/problem/P1080) · 提高
+- [P1248 加工生产调度](https://www.luogu.com.cn/problem/P1248) · 提高
+- [P1254 扇区填数](https://www.luogu.com.cn/problem/P1254) · 提高
 - [P1315 [NOIP 2011 提高组] 观光公交](https://www.luogu.com.cn/problem/P1315) · 提高
-- [P7366 [CTSC2002] 月亮森林](https://www.luogu.com.cn/problem/P7366) · 提高
-- [P2168 [NOI2015] 荷马史诗](https://www.luogu.com.cn/problem/P2168) · 提高
-- [P3147 [USACO16OPEN] 262144 P](https://www.luogu.com.cn/problem/P3147) · 提高
-- [P10971 Cookies](https://www.luogu.com.cn/problem/P10971) · 提高
-- [CF1209E2 Rotate Columns (hard version)](https://www.luogu.com.cn/problem/CF1209E2) · 提高+/省选−
-- [P3615 [JOISC 2016] 如厕计划 / Toilets](https://www.luogu.com.cn/problem/P3615) · 提高+/省选−
-- [P4331 [BalticOI 2004] Sequence (Day1)](https://www.luogu.com.cn/problem/P4331) · 省选/NOI−
-- [P4511 [CTSC2015] 日程管理](https://www.luogu.com.cn/problem/P4511) · 省选/NOI−
-- [P4577 [FJOI2018] 领导集团问题](https://www.luogu.com.cn/problem/P4577) · 省选/NOI−
-- [P4597 序列 sequence](https://www.luogu.com.cn/problem/P4597) · 省选/NOI−
-- [P4694 [PA 2013] Raper](https://www.luogu.com.cn/problem/P4694) · 省选/NOI−
-- [P4765 [CERC2014] The Imp](https://www.luogu.com.cn/problem/P4765) · 省选/NOI−
-- [P5633 最小度限制生成树](https://www.luogu.com.cn/problem/P5633) · 省选/NOI−
-- [P6847 [CEOI 2019] Magic Tree](https://www.luogu.com.cn/problem/P6847) · 省选/NOI−
-- [P7219 [JOISC 2020] 星座 3](https://www.luogu.com.cn/problem/P7219) · 省选/NOI−
-- [P10046 [CCPC 2023 北京市赛] 哈密顿](https://www.luogu.com.cn/problem/P10046) · 省选/NOI−
-- [P9499 「RiOI-2」change](https://www.luogu.com.cn/problem/P9499) · NOI/NOI+/CTSC
+- [P1561 [USACO12JAN] Mountain Climbing S](https://www.luogu.com.cn/problem/P1561) · 提高
+- [P1709 [SEERC 2003 / USACO5.5] 隐藏口令 Hidden Password](https://www.luogu.com.cn/problem/P1709) · 提高
+- [P1846 [BalkanOI 2004] 游戏](https://www.luogu.com.cn/problem/P1846) · 提高
+- [P1899 魔法物品](https://www.luogu.com.cn/problem/P1899) · 提高
 
 **排序贪心、区间贪心**（10 题）
 
-- [P4331 [BalticOI 2004] Sequence (Day1)](https://www.luogu.com.cn/problem/P4331) · 省选/NOI−
-- [P4511 [CTSC2015] 日程管理](https://www.luogu.com.cn/problem/P4511) · 省选/NOI−
-- [P4577 [FJOI2018] 领导集团问题](https://www.luogu.com.cn/problem/P4577) · 省选/NOI−
-- [P4597 序列 sequence](https://www.luogu.com.cn/problem/P4597) · 省选/NOI−
-- [P4694 [PA 2013] Raper](https://www.luogu.com.cn/problem/P4694) · 省选/NOI−
-- [P4765 [CERC2014] The Imp](https://www.luogu.com.cn/problem/P4765) · 省选/NOI−
-- [P5633 最小度限制生成树](https://www.luogu.com.cn/problem/P5633) · 省选/NOI−
-- [P6847 [CEOI 2019] Magic Tree](https://www.luogu.com.cn/problem/P6847) · 省选/NOI−
-- [P7219 [JOISC 2020] 星座 3](https://www.luogu.com.cn/problem/P7219) · 省选/NOI−
-- [P10046 [CCPC 2023 北京市赛] 哈密顿](https://www.luogu.com.cn/problem/P10046) · 省选/NOI−
+- [P1007 独木桥](https://www.luogu.com.cn/problem/P1007) · 普及
+- [P1016 [NOIP 1999 普及组/提高组] 旅行家的预算](https://www.luogu.com.cn/problem/P1016) · 普及
+- [P1056 [NOIP 2008 普及组] 排座椅](https://www.luogu.com.cn/problem/P1056) · 普及
+- [P1167 刷题](https://www.luogu.com.cn/problem/P1167) · 普及
+- [P1182 数列分段 Section II](https://www.luogu.com.cn/problem/P1182) · 普及
+- [P1199 [NOIP 2010 普及组] 三国游戏](https://www.luogu.com.cn/problem/P1199) · 普及
+- [P1233 [ICPC 2001 Taejon R] 木棍加工](https://www.luogu.com.cn/problem/P1233) · 普及
+- [P1686 挑战](https://www.luogu.com.cn/problem/P1686) · 普及+/提高−
+- [P1766 液体滴落](https://www.luogu.com.cn/problem/P1766) · 普及+/提高−
+- [P1809 过河问题](https://www.luogu.com.cn/problem/P1809) · 普及+/提高−
 
 **哈夫曼类问题**（10 题）
 
-- [P4331 [BalticOI 2004] Sequence (Day1)](https://www.luogu.com.cn/problem/P4331) · 省选/NOI−
+- [B2168 【模板】哈夫曼编码](https://www.luogu.com.cn/problem/B2168) · 普及
+- [P1249 最大乘积](https://www.luogu.com.cn/problem/P1249) · 普及
+- [P1250 种树](https://www.luogu.com.cn/problem/P1250) · 普及
+- [P1281 [CERC1998] 书的复制](https://www.luogu.com.cn/problem/P1281) · 普及
+- [P1323 删数问题](https://www.luogu.com.cn/problem/P1323) · 普及
+- [P1792 [国家集训队] 种树](https://www.luogu.com.cn/problem/P1792) · 提高
+- [P1552 [APIO2012] 派遣](https://www.luogu.com.cn/problem/P1552) · 提高+/省选−
+- [P6915 [ICPC 2015 WF] Weather Report](https://www.luogu.com.cn/problem/P6915) · 省选/NOI−
+- [P7124 [Ynoi2008] stcm](https://www.luogu.com.cn/problem/P7124) · 省选/NOI−
+- [P9969 [THUPC 2024 初赛] 分治乘法](https://www.luogu.com.cn/problem/P9969) · 省选/NOI−
+
+**反悔贪心等扩展模型**（10 题）
+
 - [P4511 [CTSC2015] 日程管理](https://www.luogu.com.cn/problem/P4511) · 省选/NOI−
 - [P4577 [FJOI2018] 领导集团问题](https://www.luogu.com.cn/problem/P4577) · 省选/NOI−
 - [P4597 序列 sequence](https://www.luogu.com.cn/problem/P4597) · 省选/NOI−
 - [P4694 [PA 2013] Raper](https://www.luogu.com.cn/problem/P4694) · 省选/NOI−
-- [P4765 [CERC2014] The Imp](https://www.luogu.com.cn/problem/P4765) · 省选/NOI−
 - [P5633 最小度限制生成树](https://www.luogu.com.cn/problem/P5633) · 省选/NOI−
 - [P6847 [CEOI 2019] Magic Tree](https://www.luogu.com.cn/problem/P6847) · 省选/NOI−
 - [P7219 [JOISC 2020] 星座 3](https://www.luogu.com.cn/problem/P7219) · 省选/NOI−
 - [P10046 [CCPC 2023 北京市赛] 哈密顿](https://www.luogu.com.cn/problem/P10046) · 省选/NOI−
+- [P10736 [SEERC 2020] Archeologists](https://www.luogu.com.cn/problem/P10736) · 省选/NOI−
+- [P11710 「KTSC 2020 R2」一二三](https://www.luogu.com.cn/problem/P11710) · 省选/NOI−
 
-**反悔贪心等扩展模型**（17 题）
-
-- [P1016 [NOIP 1999 普及组/提高组] 旅行家的预算](https://www.luogu.com.cn/problem/P1016) · 普及
-- [P2949 [USACO09OPEN] Work Scheduling G](https://www.luogu.com.cn/problem/P2949) · 普及
-- [P2107 小 Z 的 AK 计划](https://www.luogu.com.cn/problem/P2107) · 普及+/提高−
-- [P4053 [JSOI2007] 建筑抢修](https://www.luogu.com.cn/problem/P4053) · 提高
-- [CF865D Buy Low Sell High](https://www.luogu.com.cn/problem/CF865D) · 提高
-- [P3620 [APIO/CTSC2007] 数据备份](https://www.luogu.com.cn/problem/P3620) · 提高+/省选−
-- [CF436E Cardboard Box](https://www.luogu.com.cn/problem/CF436E) · 省选/NOI−
-- [P4331 [BalticOI 2004] Sequence (Day1)](https://www.luogu.com.cn/problem/P4331) · 省选/NOI−
-- [P4511 [CTSC2015] 日程管理](https://www.luogu.com.cn/problem/P4511) · 省选/NOI−
-- [P4577 [FJOI2018] 领导集团问题](https://www.luogu.com.cn/problem/P4577) · 省选/NOI−
-- [P4597 序列 sequence](https://www.luogu.com.cn/problem/P4597) · 省选/NOI−
-- [P4694 [PA 2013] Raper](https://www.luogu.com.cn/problem/P4694) · 省选/NOI−
-- [P4765 [CERC2014] The Imp](https://www.luogu.com.cn/problem/P4765) · 省选/NOI−
-- [P5633 最小度限制生成树](https://www.luogu.com.cn/problem/P5633) · 省选/NOI−
-- [P6847 [CEOI 2019] Magic Tree](https://www.luogu.com.cn/problem/P6847) · 省选/NOI−
-- [P7219 [JOISC 2020] 星座 3](https://www.luogu.com.cn/problem/P7219) · 省选/NOI−
-- [P10046 [CCPC 2023 北京市赛] 哈密顿](https://www.luogu.com.cn/problem/P10046) · 省选/NOI−
-
-### 7 计算几何（108 题）
+### 7 计算几何（98 题）
 
 **二维计算几何基础**（10 题）
 
-- [P1337 [JSOI2004] 平衡点 / 吊打XXX](https://www.luogu.com.cn/problem/P1337) · 提高
 - [P1429 平面最近点对（加强版）](https://www.luogu.com.cn/problem/P1429) · 提高
-- [P1715 [USACO16DEC] Lots of Triangles P](https://www.luogu.com.cn/problem/P1715) · 提高
 - [P1863 独眼兔](https://www.luogu.com.cn/problem/P1863) · 提高
 - [P2116 [NEERC 2001] 城墙](https://www.luogu.com.cn/problem/P2116) · 提高
 - [P2589 [ZJOI2006] 碗的叠放](https://www.luogu.com.cn/problem/P2589) · 提高
 - [P2742 【模板】二维凸包 / [USACO5.1] 圈奶牛Fencing the Cows](https://www.luogu.com.cn/problem/P2742) · 提高
 - [P2924 [USACO08DEC] Largest Fence G](https://www.luogu.com.cn/problem/P2924) · 提高
-- [P2992 [USACO10OPEN] Triangle Counting G](https://www.luogu.com.cn/problem/P2992) · 提高
 - [P3194 [HNOI2008] 水平可见直线](https://www.luogu.com.cn/problem/P3194) · 提高
+- [P4675 [BalticOI 2016] Park (day1)](https://www.luogu.com.cn/problem/P4675) · 提高
+- [P6143 [USACO20FEB] Equilateral Triangles P](https://www.luogu.com.cn/problem/P6143) · 提高
+- [P6679 [COCI 2019/2020 #2] Zvijezda](https://www.luogu.com.cn/problem/P6679) · 提高
 
 **二维凸包**（10 题）
 
 - [P1452 [USACO03FALL] Beauty Contest G](https://www.luogu.com.cn/problem/P1452) · 省选/NOI−
 - [P2287 [HNOI2004] 最佳包裹](https://www.luogu.com.cn/problem/P2287) · 省选/NOI−
-- [P2521 [HAOI2011] 防线修建](https://www.luogu.com.cn/problem/P2521) · 省选/NOI−
-- [P3122 [USACO15FEB] Fencing the Herd G](https://www.luogu.com.cn/problem/P3122) · 省选/NOI−
 - [P3187 [HNOI2007] 最小矩形覆盖](https://www.luogu.com.cn/problem/P3187) · 省选/NOI−
 - [P3222 [HNOI2012] 射箭](https://www.luogu.com.cn/problem/P3222) · 省选/NOI−
 - [P3291 [SCOI2016] 妖怪](https://www.luogu.com.cn/problem/P3291) · 省选/NOI−
 - [P3299 [SDOI2013] 保护出题人](https://www.luogu.com.cn/problem/P3299) · 省选/NOI−
 - [P3309 [SDOI2014] 向量集](https://www.luogu.com.cn/problem/P3309) · 省选/NOI−
 - [P3442 [POI 2006] NAJ-The Invasion](https://www.luogu.com.cn/problem/P3442) · 省选/NOI−
+- [P3680 [CERC2016] 凸轮廓线 Convex Contour](https://www.luogu.com.cn/problem/P3680) · 省选/NOI−
+- [P4049 [JSOI2007] 合金](https://www.luogu.com.cn/problem/P4049) · 省选/NOI−
 
 **半平面交**（10 题）
 
 - [P2600 [ZJOI2008] 瞭望塔](https://www.luogu.com.cn/problem/P2600) · 省选/NOI−
-- [P3222 [HNOI2012] 射箭](https://www.luogu.com.cn/problem/P3222) · 省选/NOI−
 - [P3256 [JLOI2013] 赛车](https://www.luogu.com.cn/problem/P3256) · 省选/NOI−
 - [P3493 [POI 2009] WSP-Island](https://www.luogu.com.cn/problem/P3493) · 省选/NOI−
 - [P4196 【模板】半平面交 / [CQOI2006] 凸多边形](https://www.luogu.com.cn/problem/P4196) · 省选/NOI−
@@ -2351,25 +1813,10 @@
 - [P11264 [COTS 2018] 逃遁 Bijeg](https://www.luogu.com.cn/problem/P11264) · 省选/NOI−
 - [P3297 [SDOI2013] 逃考](https://www.luogu.com.cn/problem/P3297) · NOI/NOI+/CTSC
 - [P4250 [SCOI2015] 小凸想跑步](https://www.luogu.com.cn/problem/P4250) · NOI/NOI+/CTSC
+- [P4642 [BJWC2008] 方程](https://www.luogu.com.cn/problem/P4642) · NOI/NOI+/CTSC
 
 **最小圆覆盖**（10 题）
 
-- [P1337 [JSOI2004] 平衡点 / 吊打XXX](https://www.luogu.com.cn/problem/P1337) · 提高
-- [P1429 平面最近点对（加强版）](https://www.luogu.com.cn/problem/P1429) · 提高
-- [P1715 [USACO16DEC] Lots of Triangles P](https://www.luogu.com.cn/problem/P1715) · 提高
-- [P1863 独眼兔](https://www.luogu.com.cn/problem/P1863) · 提高
-- [P2116 [NEERC 2001] 城墙](https://www.luogu.com.cn/problem/P2116) · 提高
-- [P2589 [ZJOI2006] 碗的叠放](https://www.luogu.com.cn/problem/P2589) · 提高
-- [P2742 【模板】二维凸包 / [USACO5.1] 圈奶牛Fencing the Cows](https://www.luogu.com.cn/problem/P2742) · 提高
-- [P2924 [USACO08DEC] Largest Fence G](https://www.luogu.com.cn/problem/P2924) · 提高
-- [P2992 [USACO10OPEN] Triangle Counting G](https://www.luogu.com.cn/problem/P2992) · 提高
-- [P3194 [HNOI2008] 水平可见直线](https://www.luogu.com.cn/problem/P3194) · 提高
-
-**三维计算几何基础**（10 题）
-
-- [P1452 [USACO03FALL] Beauty Contest G](https://www.luogu.com.cn/problem/P1452) · 省选/NOI−
-- [P2287 [HNOI2004] 最佳包裹](https://www.luogu.com.cn/problem/P2287) · 省选/NOI−
-- [P15104 [ICPC 2025 LAC] Just Look Up](https://www.luogu.com.cn/problem/P15104) · 省选/NOI−
 - [P1222 三角形](https://www.luogu.com.cn/problem/P1222) · 省选/NOI−
 - [P1691 [ICPC 2016 WF] Oil](https://www.luogu.com.cn/problem/P1691) · 省选/NOI−
 - [P1742 最小圆覆盖](https://www.luogu.com.cn/problem/P1742) · 省选/NOI−
@@ -2377,23 +1824,37 @@
 - [P2333 [SCOI2006] 一孔之见](https://www.luogu.com.cn/problem/P2333) · 省选/NOI−
 - [P2510 [HAOI2008] 下落的圆盘](https://www.luogu.com.cn/problem/P2510) · 省选/NOI−
 - [P2533 [AHOI2012] 信号塔](https://www.luogu.com.cn/problem/P2533) · 省选/NOI−
+- [P2588 [ZJOI2008] Risk](https://www.luogu.com.cn/problem/P2588) · 省选/NOI−
+- [P3061 [USACO12DEC] Crazy Fences S](https://www.luogu.com.cn/problem/P3061) · 省选/NOI−
+- [P3217 [HNOI2011] 数矩形](https://www.luogu.com.cn/problem/P3217) · 省选/NOI−
 
-**三维凸包**（10 题）
+**三维计算几何基础**（9 题）
 
-- [P1452 [USACO03FALL] Beauty Contest G](https://www.luogu.com.cn/problem/P1452) · 省选/NOI−
+- [P15104 [ICPC 2025 LAC] Just Look Up](https://www.luogu.com.cn/problem/P15104) · 省选/NOI−
 - [P2287 [HNOI2004] 最佳包裹](https://www.luogu.com.cn/problem/P2287) · 省选/NOI−
-- [P2521 [HAOI2011] 防线修建](https://www.luogu.com.cn/problem/P2521) · 省选/NOI−
-- [P3122 [USACO15FEB] Fencing the Herd G](https://www.luogu.com.cn/problem/P3122) · 省选/NOI−
-- [P3187 [HNOI2007] 最小矩形覆盖](https://www.luogu.com.cn/problem/P3187) · 省选/NOI−
-- [P3222 [HNOI2012] 射箭](https://www.luogu.com.cn/problem/P3222) · 省选/NOI−
-- [P3291 [SCOI2016] 妖怪](https://www.luogu.com.cn/problem/P3291) · 省选/NOI−
-- [P3299 [SDOI2013] 保护出题人](https://www.luogu.com.cn/problem/P3299) · 省选/NOI−
-- [P3309 [SDOI2014] 向量集](https://www.luogu.com.cn/problem/P3309) · 省选/NOI−
-- [P3442 [POI 2006] NAJ-The Invasion](https://www.luogu.com.cn/problem/P3442) · 省选/NOI−
+- [P4080 [SDOI2016] 平凡的骰子](https://www.luogu.com.cn/problem/P4080) · NOI/NOI+/CTSC
+- [P4502 [ZJOI2018] 保镖](https://www.luogu.com.cn/problem/P4502) · NOI/NOI+/CTSC
+- [P4724 【模板】三维凸包](https://www.luogu.com.cn/problem/P4724) · NOI/NOI+/CTSC
+- [P9141 [THUPC 2023 初赛] 乱西星上的空战](https://www.luogu.com.cn/problem/P9141) · NOI/NOI+/CTSC
+- [P13184 [GCJ 2017 Finals] Teleporters](https://www.luogu.com.cn/problem/P13184) · NOI/NOI+/CTSC
+- [P13946 [EC Final 2019] Moon](https://www.luogu.com.cn/problem/P13946) · NOI/NOI+/CTSC
+- [P16143 [ICPC 2017 NAIPC] Stars in a Can](https://www.luogu.com.cn/problem/P16143) · NOI/NOI+/CTSC
+
+**三维凸包**（9 题）
+
+- [P2287 [HNOI2004] 最佳包裹](https://www.luogu.com.cn/problem/P2287) · 省选/NOI−
+- [P15104 [ICPC 2025 LAC] Just Look Up](https://www.luogu.com.cn/problem/P15104) · 省选/NOI−
+- [P4080 [SDOI2016] 平凡的骰子](https://www.luogu.com.cn/problem/P4080) · NOI/NOI+/CTSC
+- [P4502 [ZJOI2018] 保镖](https://www.luogu.com.cn/problem/P4502) · NOI/NOI+/CTSC
+- [P4724 【模板】三维凸包](https://www.luogu.com.cn/problem/P4724) · NOI/NOI+/CTSC
+- [P9141 [THUPC 2023 初赛] 乱西星上的空战](https://www.luogu.com.cn/problem/P9141) · NOI/NOI+/CTSC
+- [P13184 [GCJ 2017 Finals] Teleporters](https://www.luogu.com.cn/problem/P13184) · NOI/NOI+/CTSC
+- [P13946 [EC Final 2019] Moon](https://www.luogu.com.cn/problem/P13946) · NOI/NOI+/CTSC
+- [P16143 [ICPC 2017 NAIPC] Stars in a Can](https://www.luogu.com.cn/problem/P16143) · NOI/NOI+/CTSC
 
 **旋转卡壳**（10 题）
 
-- [P3187 [HNOI2007] 最小矩形覆盖](https://www.luogu.com.cn/problem/P3187) · 省选/NOI−
+- [P6247 [SDOI2012] 最近最远点对](https://www.luogu.com.cn/problem/P6247) · 提高+/省选−
 - [P4166 [SCOI2007] 最大土地面积](https://www.luogu.com.cn/problem/P4166) · 省选/NOI−
 - [P4357 [CQOI2016] K 远点对](https://www.luogu.com.cn/problem/P4357) · 省选/NOI−
 - [P8000 [WFOI - 01] 循环节（circle）](https://www.luogu.com.cn/problem/P8000) · 省选/NOI−
@@ -2406,37 +1867,29 @@
 
 **三角剖分**（10 题）
 
-- [P1337 [JSOI2004] 平衡点 / 吊打XXX](https://www.luogu.com.cn/problem/P1337) · 提高
-- [P1429 平面最近点对（加强版）](https://www.luogu.com.cn/problem/P1429) · 提高
-- [P1715 [USACO16DEC] Lots of Triangles P](https://www.luogu.com.cn/problem/P1715) · 提高
-- [P1863 独眼兔](https://www.luogu.com.cn/problem/P1863) · 提高
-- [P2116 [NEERC 2001] 城墙](https://www.luogu.com.cn/problem/P2116) · 提高
-- [P2589 [ZJOI2006] 碗的叠放](https://www.luogu.com.cn/problem/P2589) · 提高
-- [P2742 【模板】二维凸包 / [USACO5.1] 圈奶牛Fencing the Cows](https://www.luogu.com.cn/problem/P2742) · 提高
-- [P2924 [USACO08DEC] Largest Fence G](https://www.luogu.com.cn/problem/P2924) · 提高
-- [P2992 [USACO10OPEN] Triangle Counting G](https://www.luogu.com.cn/problem/P2992) · 提高
-- [P3194 [HNOI2008] 水平可见直线](https://www.luogu.com.cn/problem/P3194) · 提高
+- [P1034 [NOIP 2002 提高组] 矩形覆盖](https://www.luogu.com.cn/problem/P1034) · 普及+/提高−
+- [P1153 点和线](https://www.luogu.com.cn/problem/P1153) · 普及+/提高−
+- [P1302 [CEOI 1998] 可见矩形](https://www.luogu.com.cn/problem/P1302) · 普及+/提高−
+- [P3219 [HNOI2012] 三角形覆盖问题](https://www.luogu.com.cn/problem/P3219) · 省选/NOI−
+- [P3268 [JLOI2016] 圆的异或并](https://www.luogu.com.cn/problem/P3268) · 省选/NOI−
+- [P3428 [POI 2005] AKC-Special Forces Manoeuvres](https://www.luogu.com.cn/problem/P3428) · 省选/NOI−
+- [P3454 [POI 2007] OSI-Axes of Symmetry](https://www.luogu.com.cn/problem/P3454) · 省选/NOI−
+- [P3476 [POI 2008] TRO-Triangles](https://www.luogu.com.cn/problem/P3476) · 省选/NOI−
+- [P1756 [NOI2009] 描边](https://www.luogu.com.cn/problem/P1756) · NOI/NOI+/CTSC
+- [P3316 [SDOI2014] 里面还是外面](https://www.luogu.com.cn/problem/P3316) · NOI/NOI+/CTSC
 
-**扫描线**（18 题）
+**扫描线**（10 题）
 
-- [P1908 逆序对](https://www.luogu.com.cn/problem/P1908) · 普及
-- [P1884 [USACO12FEB] Overplanting S](https://www.luogu.com.cn/problem/P1884) · 普及+/提高−
-- [P5490 【模板】扫描线 & 矩形面积并](https://www.luogu.com.cn/problem/P5490) · 提高
-- [P1972 [SDOI2009] HH 的项链](https://www.luogu.com.cn/problem/P1972) · 提高
-- [P4113 [HEOI2012] 采花](https://www.luogu.com.cn/problem/P4113) · 提高
-- [P1856 [IOI 1998 / USACO5.5] 矩形周长 Picture](https://www.luogu.com.cn/problem/P1856) · 提高
-- [P1502 窗口的星星](https://www.luogu.com.cn/problem/P1502) · 提高
-- [P5816 [CQOI2010] 内部白点](https://www.luogu.com.cn/problem/P5816) · 提高
-- [P1691 [ICPC 2016 WF] Oil](https://www.luogu.com.cn/problem/P1691) · 省选/NOI−
 - [P3081 [USACO13MAR] Hill Walk G](https://www.luogu.com.cn/problem/P3081) · 省选/NOI−
 - [P3108 [USACO14OPEN] Cow Optics G](https://www.luogu.com.cn/problem/P3108) · 省选/NOI−
-- [P3246 [HNOI2016] 序列](https://www.luogu.com.cn/problem/P3246) · 省选/NOI−
-- [P3268 [JLOI2016] 圆的异或并](https://www.luogu.com.cn/problem/P3268) · 省选/NOI−
 - [P3576 [POI 2014] MRO-Ant colony](https://www.luogu.com.cn/problem/P3576) · 省选/NOI−
-- [P3863 序列](https://www.luogu.com.cn/problem/P3863) · 省选/NOI−
 - [P3997 [SHOI2013] 扇形面积并](https://www.luogu.com.cn/problem/P3997) · 省选/NOI−
-- [P4088 [USACO18FEB] Slingshot P](https://www.luogu.com.cn/problem/P4088) · 省选/NOI−
 - [P4406 [CQOI2005] 三角形面积并](https://www.luogu.com.cn/problem/P4406) · 省选/NOI−
+- [P4633 [POI 2004] WYS](https://www.luogu.com.cn/problem/P4633) · 省选/NOI−
+- [P4876 [USACO14MAR] The Lazy Cow G](https://www.luogu.com.cn/problem/P4876) · 省选/NOI−
+- [P4985 反射](https://www.luogu.com.cn/problem/P4985) · 省选/NOI−
+- [P5070 [Ynoi Easy Round 2015] 即便看不到未来](https://www.luogu.com.cn/problem/P5070) · 省选/NOI−
+- [P5302 [GXOI/GZOI2019] 特技飞行](https://www.luogu.com.cn/problem/P5302) · 省选/NOI−
 
 **自适应辛普森积分**（10 题）
 
@@ -2451,61 +1904,11 @@
 - [P7289 「EZEC-5」「KrOI2021」Chasse Neige](https://www.luogu.com.cn/problem/P7289) · NOI/NOI+/CTSC
 - [P7292 「EZEC-5」「KrOI2021」Chasse Neige 加强版](https://www.luogu.com.cn/problem/P7292) · NOI/NOI+/CTSC
 
-### 8 高级搜索与基础专题（121 题）
+### 8 高级搜索与基础专题（65 题）
 
 #### 专题
 
-**模拟退火**（47 题）
-
-- [P1001 A+B Problem](https://www.luogu.com.cn/problem/P1001) · 入门
-- [P1046 [NOIP 2005 普及组] 陶陶摘苹果](https://www.luogu.com.cn/problem/P1046) · 入门
-- [P1047 [NOIP 2005 普及组] 校门外的树](https://www.luogu.com.cn/problem/P1047) · 入门
-- [P1980 [NOIP 2013 普及组] 计数问题](https://www.luogu.com.cn/problem/P1980) · 入门
-- [P1307 [NOIP 2011 普及组] 数字反转](https://www.luogu.com.cn/problem/P1307) · 入门
-- [P1179 [NOIP 2010 普及组] 数字统计](https://www.luogu.com.cn/problem/P1179) · 入门
-- [P2345 [USACO04OPEN] MooFest G](https://www.luogu.com.cn/problem/P2345) · 入门
-- [P1563 [NOIP 2016 提高组] 玩具谜题](https://www.luogu.com.cn/problem/P1563) · 普及−
-- [P1328 [NOIP 2014 提高组] 生活大爆炸版石头剪刀布](https://www.luogu.com.cn/problem/P1328) · 普及−
-- [P1098 [NOIP 2007 提高组] 字符串的展开](https://www.luogu.com.cn/problem/P1098) · 普及−
-- [P2141 [NOIP 2014 普及组] 珠心算测验](https://www.luogu.com.cn/problem/P2141) · 普及−
-- [P11228 [CSP-J 2024] 地图探险](https://www.luogu.com.cn/problem/P11228) · 普及−
-- [P5016 [NOIP 2018 普及组] 龙虎斗](https://www.luogu.com.cn/problem/P5016) · 普及−
-- [P1003 [NOIP 2011 提高组] 铺地毯](https://www.luogu.com.cn/problem/P1003) · 普及−
-- [P2615 [NOIP 2015 提高组] 神奇的幻方](https://www.luogu.com.cn/problem/P2615) · 普及−
-- [P1008 [NOIP 1998 普及组] 三连击](https://www.luogu.com.cn/problem/P1008) · 普及−
-- [P1618 三连击（升级版）](https://www.luogu.com.cn/problem/P1618) · 普及−
-- [P3392 涂条纹](https://www.luogu.com.cn/problem/P3392) · 普及−
-- [P3654 First Step (ファーストステップ)](https://www.luogu.com.cn/problem/P3654) · 普及−
-- [P1449 后缀表达式](https://www.luogu.com.cn/problem/P1449) · 普及−
-- [P1507 NASA的食物计划](https://www.luogu.com.cn/problem/P1507) · 普及−
-- [P1518 [USACO2.4] 两只塔姆沃斯牛 The Tamworth Two](https://www.luogu.com.cn/problem/P1518) · 普及
-- [P7911 [CSP-J 2021] 网络连接](https://www.luogu.com.cn/problem/P7911) · 普及
-- [P1076 [NOIP 2012 普及组] 寻宝](https://www.luogu.com.cn/problem/P1076) · 普及
-- [P1058 [NOIP 2008 普及组] 立体图](https://www.luogu.com.cn/problem/P1058) · 普及
-- [P4387 【深基15.习9】验证栈序列](https://www.luogu.com.cn/problem/P4387) · 普及
-- [P3952 [NOIP 2017 提高组] 时间复杂度](https://www.luogu.com.cn/problem/P3952) · 普及+/提高−
-- [P1185 绘制二叉树](https://www.luogu.com.cn/problem/P1185) · 普及+/提高−
-- [P1433 吃奶酪](https://www.luogu.com.cn/problem/P1433) · 普及+/提高−
-- [P1039 [NOIP 2003 提高组] 侦探推理](https://www.luogu.com.cn/problem/P1039) · 提高
-- [P1054 [NOIP 2005 提高组] 等价表达式](https://www.luogu.com.cn/problem/P1054) · 提高
-- [P1448 [NOI1998] 围巾裁剪](https://www.luogu.com.cn/problem/P1448) · 提高
-- [P5698 [CTSC1998] 算法复杂度](https://www.luogu.com.cn/problem/P5698) · 提高
-- [P9754 [CSP-S 2023] 结构体](https://www.luogu.com.cn/problem/P9754) · 提高+/省选−
-- [P7196 [CTSC2002] 灭鼠行动](https://www.luogu.com.cn/problem/P7196) · 省选/NOI−
-- [P3695 CYaRon!语](https://www.luogu.com.cn/problem/P3695) · 省选/NOI−
-- [P2482 [SDOI2010] 猪国杀](https://www.luogu.com.cn/problem/P2482) · 省选/NOI−
-- [P3959 [NOIP 2017 提高组] 宝藏](https://www.luogu.com.cn/problem/P3959) · 省选/NOI−
-- [P3162 [CQOI2012] 组装](https://www.luogu.com.cn/problem/P3162) · 省选/NOI−
-- [P4005 [清华集训 2017] 小 Y 和地铁](https://www.luogu.com.cn/problem/P4005) · 省选/NOI−
-- [P4044 [AHOI2014/JSOI2014] 保龄球](https://www.luogu.com.cn/problem/P4044) · 省选/NOI−
-- [P4274 [NOI2004] 小H的小屋](https://www.luogu.com.cn/problem/P4274) · 省选/NOI−
-- [P4966 基地建设](https://www.luogu.com.cn/problem/P4966) · 省选/NOI−
-- [P5544 [JSOI2016] 炸弹攻击1](https://www.luogu.com.cn/problem/P5544) · 省选/NOI−
-- [P5928 [清华集训 2014] 文学](https://www.luogu.com.cn/problem/P5928) · 省选/NOI−
-- [P5974 [CEOI 2006] ANTENNA](https://www.luogu.com.cn/problem/P5974) · 省选/NOI−
-- [P6989 [NEERC 2014] Epic Win!](https://www.luogu.com.cn/problem/P6989) · 省选/NOI−
-
-**爬山法**（10 题）
+**模拟退火**（10 题）
 
 - [P3162 [CQOI2012] 组装](https://www.luogu.com.cn/problem/P3162) · 省选/NOI−
 - [P3959 [NOIP 2017 提高组] 宝藏](https://www.luogu.com.cn/problem/P3959) · 省选/NOI−
@@ -2514,15 +1917,21 @@
 - [P4274 [NOI2004] 小H的小屋](https://www.luogu.com.cn/problem/P4274) · 省选/NOI−
 - [P4966 基地建设](https://www.luogu.com.cn/problem/P4966) · 省选/NOI−
 - [P5544 [JSOI2016] 炸弹攻击1](https://www.luogu.com.cn/problem/P5544) · 省选/NOI−
-- [P5928 [清华集训 2014] 文学](https://www.luogu.com.cn/problem/P5928) · 省选/NOI−
 - [P5974 [CEOI 2006] ANTENNA](https://www.luogu.com.cn/problem/P5974) · 省选/NOI−
 - [P6989 [NEERC 2014] Epic Win!](https://www.luogu.com.cn/problem/P6989) · 省选/NOI−
+- [P7218 [JOISC 2020] 伝説の団子職人](https://www.luogu.com.cn/problem/P7218) · 省选/NOI−
 
-**启发式合并**（11 题）
+**爬山法**（5 题）
 
-- [P1955 [NOI2015] 程序自动分析](https://www.luogu.com.cn/problem/P1955) · 普及+/提高−
+- [P14369 [JOISC 2018] 路网服务 / Road Service](https://www.luogu.com.cn/problem/P14369) · 省选/NOI−
+- [P2099 [NOI2007] 调兵遣将](https://www.luogu.com.cn/problem/P2099) · NOI/NOI+/CTSC
+- [P10010 [集训队互测 2023] Grievous Lady](https://www.luogu.com.cn/problem/P10010) · NOI/NOI+/CTSC
+- [P13210 [GCJ 2016 Finals] Radioactive Islands](https://www.luogu.com.cn/problem/P13210) · NOI/NOI+/CTSC
+- [P7558 [JOISC 2021] 曲芸飛行 (Day1)](https://www.luogu.com.cn/problem/P7558) · NOI/NOI+/CTSC
+
+**启发式合并**（10 题）
+
 - [P3521 [POI 2011] ROT-Tree Rotations](https://www.luogu.com.cn/problem/P3521) · 提高+/省选−
-- [P1600 [NOIP 2016 提高组] 天天爱跑步](https://www.luogu.com.cn/problem/P1600) · 省选/NOI−
 - [P4103 [HEOI2014] 大工程](https://www.luogu.com.cn/problem/P4103) · 省选/NOI−
 - [P4219 [BJOI2014] 大融合](https://www.luogu.com.cn/problem/P4219) · 省选/NOI−
 - [P5666 [CSP-S 2019] 树的重心](https://www.luogu.com.cn/problem/P5666) · 省选/NOI−
@@ -2531,21 +1940,12 @@
 - [P7597 「EZEC-8」猜树 加强版](https://www.luogu.com.cn/problem/P7597) · 省选/NOI−
 - [P7880 [Ynoi2006] rldcot](https://www.luogu.com.cn/problem/P7880) · 省选/NOI−
 - [P8026 [ONTAK2015] Bajtocja](https://www.luogu.com.cn/problem/P8026) · 省选/NOI−
+- [P9655 『GROI-R2』 Beside You](https://www.luogu.com.cn/problem/P9655) · 省选/NOI−
 
-**Manacher 算法**（19 题）
+**Manacher 算法**（10 题）
 
-- [P1210 [USACO1.3] 最长的回文 Calf Flac](https://www.luogu.com.cn/problem/P1210) · 普及
-- [P1872 回文串计数](https://www.luogu.com.cn/problem/P1872) · 普及+/提高−
-- [P3805 【模板】Manacher](https://www.luogu.com.cn/problem/P3805) · 提高
-- [P1659 [国家集训队] 拉拉队排练](https://www.luogu.com.cn/problem/P1659) · 提高
-- [P1723 高手过愚人节](https://www.luogu.com.cn/problem/P1723) · 提高
-- [P2601 [ZJOI2009] 对称的正方形](https://www.luogu.com.cn/problem/P2601) · 提高
-- [P3501 [POI 2010] ANT-Antisymmetry](https://www.luogu.com.cn/problem/P3501) · 提高
-- [P8131 [ICPC 2020 WF] Gene Folding](https://www.luogu.com.cn/problem/P8131) · 提高
-- [P12213 [蓝桥杯 2023 国 Python B] 最长回文前后缀](https://www.luogu.com.cn/problem/P12213) · 提高
 - [P3279 [SCOI2013] 密码](https://www.luogu.com.cn/problem/P3279) · 省选/NOI−
 - [P3546 [POI 2012] PRE-Prefixuffix](https://www.luogu.com.cn/problem/P3546) · 省选/NOI−
-- [P4199 万径人踪灭](https://www.luogu.com.cn/problem/P4199) · 省选/NOI−
 - [P4287 [SHOI2011] 双倍回文](https://www.luogu.com.cn/problem/P4287) · 省选/NOI−
 - [P8631 [蓝桥杯 2015 国 AC] 切开字符串](https://www.luogu.com.cn/problem/P8631) · 省选/NOI−
 - [P9482 [NOI2023] 字符串](https://www.luogu.com.cn/problem/P9482) · 省选/NOI−
@@ -2553,49 +1953,46 @@
 - [P12977 泪雨 Namid[A]me](https://www.luogu.com.cn/problem/P12977) · 省选/NOI−
 - [P14061 【MX-X21-T6】[IAMOI R5] 希望有羽毛和翅膀](https://www.luogu.com.cn/problem/P14061) · 省选/NOI−
 - [P14830 [THUPC 2026 初赛] 回响形态](https://www.luogu.com.cn/problem/P14830) · 省选/NOI−
+- [P16693 Tokitsukaze and Palindrome Border](https://www.luogu.com.cn/problem/P16693) · 省选/NOI−
 
 **最小表示法**（10 题）
 
-- [P3162 [CQOI2012] 组装](https://www.luogu.com.cn/problem/P3162) · 省选/NOI−
-- [P3959 [NOIP 2017 提高组] 宝藏](https://www.luogu.com.cn/problem/P3959) · 省选/NOI−
-- [P4005 [清华集训 2017] 小 Y 和地铁](https://www.luogu.com.cn/problem/P4005) · 省选/NOI−
-- [P4044 [AHOI2014/JSOI2014] 保龄球](https://www.luogu.com.cn/problem/P4044) · 省选/NOI−
-- [P4274 [NOI2004] 小H的小屋](https://www.luogu.com.cn/problem/P4274) · 省选/NOI−
-- [P4966 基地建设](https://www.luogu.com.cn/problem/P4966) · 省选/NOI−
-- [P5544 [JSOI2016] 炸弹攻击1](https://www.luogu.com.cn/problem/P5544) · 省选/NOI−
-- [P5928 [清华集训 2014] 文学](https://www.luogu.com.cn/problem/P5928) · 省选/NOI−
-- [P5974 [CEOI 2006] ANTENNA](https://www.luogu.com.cn/problem/P5974) · 省选/NOI−
-- [P6989 [NEERC 2014] Epic Win!](https://www.luogu.com.cn/problem/P6989) · 省选/NOI−
+- [P3375 【模板】KMP](https://www.luogu.com.cn/problem/P3375) · 普及+/提高−
+- [P3449 [POI 2006] PAL-Palindromes](https://www.luogu.com.cn/problem/P3449) · 普及+/提高−
+- [P3618 误会](https://www.luogu.com.cn/problem/P3618) · 普及+/提高−
+- [P4391 [BalticOI 2009] Radio Transmission 无线传输](https://www.luogu.com.cn/problem/P4391) · 普及+/提高−
+- [P5546 [POI 2000 R3] 公共串](https://www.luogu.com.cn/problem/P5546) · 普及+/提高−
+- [P9149 串串题](https://www.luogu.com.cn/problem/P9149) · 提高
+- [P11435 [Code+#8 决赛] 报数Ⅱ](https://www.luogu.com.cn/problem/P11435) · 提高
+- [P3193 [HNOI2008] GT考试](https://www.luogu.com.cn/problem/P3193) · 提高+/省选−
+- [P3426 [POI 2005] SZA-Template](https://www.luogu.com.cn/problem/P3426) · 提高+/省选−
+- [P5770 [JSOI2016] 无界单词](https://www.luogu.com.cn/problem/P5770) · 提高+/省选−
 
-**构造**（14 题）
+**构造**（10 题）
 
-- [P1827 [USACO3.4] 美国血统 American Heritage](https://www.luogu.com.cn/problem/P1827) · 普及−
-- [P1160 队列安排](https://www.luogu.com.cn/problem/P1160) · 普及
-- [P11229 [CSP-J 2024] 小木棍](https://www.luogu.com.cn/problem/P11229) · 普及
-- [P2893 [USACO08FEB] Making the Grade G](https://www.luogu.com.cn/problem/P2893) · 提高
-- [P3220 [HNOI2012] 与非](https://www.luogu.com.cn/problem/P3220) · 省选/NOI−
 - [P3226 [HNOI2012] 集合选数](https://www.luogu.com.cn/problem/P3226) · 省选/NOI−
 - [P3553 [POI 2013] INS-Inspector](https://www.luogu.com.cn/problem/P3553) · 省选/NOI−
 - [P3566 [POI 2014] KLO-Bricks](https://www.luogu.com.cn/problem/P3566) · 省选/NOI−
 - [P3599 Koishi Loves Construction](https://www.luogu.com.cn/problem/P3599) · 省选/NOI−
 - [P3640 [APIO2013] 出题人](https://www.luogu.com.cn/problem/P3640) · 省选/NOI−
 - [P3666 [USACO17OPEN] COWBASIC P](https://www.luogu.com.cn/problem/P3666) · 省选/NOI−
-- [P3715 [BJOI2017] 魔法咒语](https://www.luogu.com.cn/problem/P3715) · 省选/NOI−
 - [P3765 总统选举](https://www.luogu.com.cn/problem/P3765) · 省选/NOI−
 - [P3830 [SHOI2012] 随机树](https://www.luogu.com.cn/problem/P3830) · 省选/NOI−
+- [P3981 琅泽难题](https://www.luogu.com.cn/problem/P3981) · 省选/NOI−
+- [P4226 [清华集训 2017] 避难所](https://www.luogu.com.cn/problem/P4226) · 省选/NOI−
 
 **打表**（10 题）
 
-- [P3162 [CQOI2012] 组装](https://www.luogu.com.cn/problem/P3162) · 省选/NOI−
-- [P3959 [NOIP 2017 提高组] 宝藏](https://www.luogu.com.cn/problem/P3959) · 省选/NOI−
-- [P4005 [清华集训 2017] 小 Y 和地铁](https://www.luogu.com.cn/problem/P4005) · 省选/NOI−
-- [P4044 [AHOI2014/JSOI2014] 保龄球](https://www.luogu.com.cn/problem/P4044) · 省选/NOI−
-- [P4274 [NOI2004] 小H的小屋](https://www.luogu.com.cn/problem/P4274) · 省选/NOI−
-- [P4966 基地建设](https://www.luogu.com.cn/problem/P4966) · 省选/NOI−
-- [P5544 [JSOI2016] 炸弹攻击1](https://www.luogu.com.cn/problem/P5544) · 省选/NOI−
-- [P5928 [清华集训 2014] 文学](https://www.luogu.com.cn/problem/P5928) · 省选/NOI−
-- [P5974 [CEOI 2006] ANTENNA](https://www.luogu.com.cn/problem/P5974) · 省选/NOI−
-- [P6989 [NEERC 2014] Epic Win!](https://www.luogu.com.cn/problem/P6989) · 省选/NOI−
+- [P1022 [NOIP 2000 普及组] 计算器的改良](https://www.luogu.com.cn/problem/P1022) · 普及
+- [P1058 [NOIP 2008 普及组] 立体图](https://www.luogu.com.cn/problem/P1058) · 普及
+- [P1061 [NOIP 2006 普及组] Jam 的计数法](https://www.luogu.com.cn/problem/P1061) · 普及
+- [P1065 [NOIP 2006 提高组] 作业调度方案](https://www.luogu.com.cn/problem/P1065) · 普及
+- [P1124 [ZJOI2001] 文件压缩](https://www.luogu.com.cn/problem/P1124) · 普及+/提高−
+- [P1175 表达式的转换](https://www.luogu.com.cn/problem/P1175) · 普及+/提高−
+- [P1185 绘制二叉树](https://www.luogu.com.cn/problem/P1185) · 普及+/提高−
+- [P1039 [NOIP 2003 提高组] 侦探推理](https://www.luogu.com.cn/problem/P1039) · 提高
+- [P1050 [NOIP 2005 普及组] 循环](https://www.luogu.com.cn/problem/P1050) · 提高
+- [P1054 [NOIP 2005 提高组] 等价表达式](https://www.luogu.com.cn/problem/P1054) · 提高
 
 ## 本地预览
 
