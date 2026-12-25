@@ -1008,7 +1008,7 @@
       set.add(nodeId);
     }
     saveCollapsed();
-    buildDag(!willExpand);
+    buildDag(true);
   }
 
   function expandAllDag() {
@@ -1229,45 +1229,59 @@
 
       var rect = document.createElementNS(NS, 'rect');
       rect.setAttribute('width', CW); rect.setAttribute('height', CH);
-      rect.setAttribute('rx', '12');
-      rect.setAttribute('class', 'dag-box');
+      rect.setAttribute('rx', '14');
+      rect.setAttribute('class', 'dag-box dag-chapter-box');
       rect.setAttribute('stroke', ch.color);
-      rect.setAttribute('fill', ch.soft);
       g.appendChild(rect);
 
       var bar = document.createElementNS(NS, 'rect');
-      bar.setAttribute('width', '6'); bar.setAttribute('height', CH - 14);
-      bar.setAttribute('x', '0'); bar.setAttribute('y', '7'); bar.setAttribute('rx', '3');
+      bar.setAttribute('width', '7'); bar.setAttribute('height', CH - 14);
+      bar.setAttribute('x', '1'); bar.setAttribute('y', '7'); bar.setAttribute('rx', '3.5');
       bar.setAttribute('fill', ch.color);
       bar.setAttribute('class', 'dag-bar-accent');
       g.appendChild(bar);
 
-      var t = document.createElementNS(NS, 'text');
-      t.setAttribute('x', '20'); t.setAttribute('y', '22');
-      t.setAttribute('class', 'dag-t');
-      t.textContent = ch.label;
-      g.appendChild(t);
+      var parts = String(ch.label).split(/\s+/);
+      var num = /^\d+$/.test(parts[0]) ? parts[0] : '';
+      var nm = num ? parts.slice(1).join(' ') : ch.label;
 
+      var badge = document.createElementNS(NS, 'circle');
+      badge.setAttribute('cx', '38'); badge.setAttribute('cy', String(CH / 2)); badge.setAttribute('r', '14');
+      badge.setAttribute('class', 'dag-chapter-badge');
+      badge.setAttribute('fill', ch.color);
+      g.appendChild(badge);
+      var bt = document.createElementNS(NS, 'text');
+      bt.setAttribute('x', '38'); bt.setAttribute('y', String(CH / 2 + 4.5));
+      bt.setAttribute('text-anchor', 'middle');
+      bt.setAttribute('class', 'dag-chapter-num');
+      bt.textContent = num || '·';
+      g.appendChild(bt);
+
+      var total = 0;
+      ch.children.forEach(function (sb) { total += sb.children.length; });
+      var t = document.createElementNS(NS, 'text');
+      t.setAttribute('x', '62'); t.setAttribute('y', '21');
+      t.setAttribute('class', 'dag-chapter-title');
+      t.textContent = nm;
+      g.appendChild(t);
       var sub = document.createElementNS(NS, 'text');
-      sub.setAttribute('x', '20'); sub.setAttribute('y', '38');
-      sub.setAttribute('class', 'dag-s');
-      sub.textContent = ch.children.length + ' 个小节';
+      sub.setAttribute('x', '62'); sub.setAttribute('y', '37');
+      sub.setAttribute('class', 'dag-chapter-meta');
+      sub.textContent = ch.children.length + ' 个小节 · ' + total + ' 条';
       g.appendChild(sub);
 
       var tog = document.createElementNS(NS, 'g');
       tog.setAttribute('class', 'dag-toggle');
-      var tb = document.createElementNS(NS, 'circle');
-      tb.setAttribute('cx', CW - 20); tb.setAttribute('cy', CH / 2); tb.setAttribute('r', '11');
-      tb.setAttribute('class', 'dag-toggle-bg');
-      tog.appendChild(tb);
       var tt = document.createElementNS(NS, 'text');
-      tt.setAttribute('x', CW - 20); tt.setAttribute('y', CH / 2 + 4);
+      tt.setAttribute('x', String(CW - 18)); tt.setAttribute('y', String(CH / 2 + 5));
       tt.setAttribute('text-anchor', 'middle');
-      tt.setAttribute('class', 'dag-toggle-t');
+      tt.setAttribute('class', 'dag-chevron');
       tt.textContent = ch.collapsed ? '▸' : '▾';
       tog.appendChild(tt);
-      tog.addEventListener('click', function (e) { e.stopPropagation(); toggleCollapse(ch.id); });
+      tog.addEventListener('click', function (e2) { e2.stopPropagation(); toggleCollapse(ch.id); });
       g.appendChild(tog);
+
+      g.addEventListener('click', function (e2) { e2.stopPropagation(); toggleCollapse(ch.id); });
       gNodes.appendChild(g);
     });
 
@@ -1530,7 +1544,7 @@
 
     svg.addEventListener('wheel', function (e) {
       e.preventDefault();
-      var k = state.k * (e.deltaY > 0 ? 0.92 : 1.08);
+      var k = state.k * Math.exp(-e.deltaY * 0.0012);
       k = Math.max(0.15, Math.min(2, k));
       var r = svg.getBoundingClientRect();
       var px = e.clientX - r.left, py = e.clientY - r.top;

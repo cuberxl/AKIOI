@@ -1743,3 +1743,13 @@ body.dag-panel-open .dag-legend { opacity: .25; }
   color: var(--text-2); font: inherit; font-size: 12px; cursor: pointer;
 }
 .dag-edge-toggle.on { color: var(--accent); border-color: var(--accent); }
+
+/* ---------- 章节卡片 ---------- */
+.dag-chapter-box { fill: var(--card); stroke-opacity: .4; }
+.dag-chapter-badge { fill-opacity: .16; }
+.dag-chapter-num { fill: var(--text); font-size: 12px; font-weight: 700; }
+.dag-chapter-title { fill: var(--text); font-size: 14px; font-weight: 700; }
+.dag-chapter-meta { fill: var(--muted); font-size: 10px; }
+.dag-chevron { fill: var(--muted); font-size: 14px; }
+.dag-chapter:hover .dag-chapter-box { stroke-opacity: .8; }
+.dag-chapter:hover .dag-chevron { fill: var(--accent); }
