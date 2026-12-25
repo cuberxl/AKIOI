@@ -664,9 +664,11 @@
       g.sets.push(s);
     });
 
+    var GORDER = { 'CSP-J': 0, 'CSP-S': 1, 'NOIP': 2 };
+    groups.sort(function (x, y) { return (GORDER[x.name] === undefined ? 9 : GORDER[x.name]) - (GORDER[y.name] === undefined ? 9 : GORDER[y.name]); });
     groups.forEach(function (g) {
       var title = el('h2', 'exam-section-title');
-      title.appendChild(el('span', null, g.name === 'CSP' ? 'CSP-J / CSP-S' : 'NOIP'));
+      title.appendChild(el('span', null, ({ 'CSP-J': 'CSP-J 真题汇编', 'CSP-S': 'CSP-S 真题汇编', 'NOIP': 'NOIP 真题汇编' })[g.name] || g.name));
       title.appendChild(el('span', 'exam-section-count', g.sets.length + ' 套'));
       list.appendChild(title);
 
