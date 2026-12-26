@@ -1558,7 +1558,7 @@
 
     svg.addEventListener('wheel', function (e) {
       e.preventDefault();
-      var k = state.k * Math.exp(-e.deltaY * 0.0012);
+      var k = state.k * Math.exp(-e.deltaY * 0.0004);
       k = Math.max(0.15, Math.min(2, k));
       var r = svg.getBoundingClientRect();
       var px = e.clientX - r.left, py = e.clientY - r.top;
@@ -1681,6 +1681,7 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
+
 
 
 
