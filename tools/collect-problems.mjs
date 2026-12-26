@@ -42,46 +42,53 @@ const nodeTags = readJson(join(here, 'node-tags.json'));
 const pool = existsSync(join(here, 'tag-pool.json')) ? readJson(join(here, 'tag-pool.json')) : {};
 const used = new Set();
 const result = {};
-const usedCount = {};
+const QUOTA = 20;
 
 function candidatesFor(item) {
   const seen = new Map();
   (nodeTags[item.id] || []).forEach((tid) => {
     (pool[String(tid)] || []).forEach((p) => { if (!seen.has(p.pid)) seen.set(p.pid, p); });
   });
-  // 从易到难挑（暂无评定 difficulty=0 排最后），保证每个节点都有简单题
+  // 从易到难排序（暂无评定的排最后）
   return [...seen.values()].sort((a, b) => (a.difficulty || 99) - (b.difficulty || 99));
 }
 
-// 第一轮：全局唯一，每条最多 10 题
+// 在排序好的候选里均匀取样，保证难度跨度（从易到难都覆盖）
+function spread(list, n) {
+  if (list.length <= n) return list.slice();
+  const out = [];
+  for (let i = 0; i < n; i++) {
+    const idx = Math.round(i * (list.length - 1) / (n - 1));
+    const p = list[idx];
+    if (!out.some((x) => x.pid === p.pid)) out.push(p);
+  }
+  return out;
+}
+
+// 第一轮：全局唯一，每条最多 QUOTA 题
 outline.forEach((item) => {
-  const picked = [];
-  candidatesFor(item).forEach((p) => {
-    if (picked.length >= 10) return;
-    if (used.has(p.pid)) return;
-    picked.push(p.pid);
-    used.add(p.pid);
-    usedCount[p.pid] = (usedCount[p.pid] || 0) + 1;
-  });
-  if (picked.length) result[item.id] = picked;
+  const avail = candidatesFor(item).filter((p) => !used.has(p.pid));
+  const picked = spread(avail, QUOTA);
+  picked.forEach((p) => used.add(p.pid));
+  if (picked.length) result[item.id] = picked.map((p) => p.pid);
 });
 
-// 第二轮：本条的标签池不够 10 题的，允许复用（只复用自己的标签题，绝不跨类借题）
+// 第二轮：本条的标签池不够 QUOTA 的，允许复用（只复用自己的标签题）
 outline.forEach((item) => {
   const have = new Set(result[item.id] || []);
-  if (have.size >= 10) return;
+  if (have.size >= QUOTA) return;
   const picked = result[item.id] || [];
-  candidatesFor(item).forEach((p) => {
-    if (picked.length >= 10) return;
-    if (have.has(p.pid)) return;
+  for (const p of candidatesFor(item)) {
+    if (picked.length >= QUOTA) break;
+    if (have.has(p.pid)) continue;
     picked.push(p.pid);
     have.add(p.pid);
-  });
+  }
   if (picked.length) result[item.id] = picked;
 });
 
 writeFileSync(join(here, 'node-problems.json'), JSON.stringify(result), 'utf8');
 const counts = Object.values(result).map((a) => a.length);
-console.log(`nodes=${outline.length} withProblems=${Object.keys(result).length} >=10:${counts.filter((c) => c >= 10).length} >=5:${counts.filter((c) => c >= 5).length}`);
+console.log(`nodes=${outline.length} withProblems=${Object.keys(result).length} >=20:${counts.filter((c) => c >= 20).length} >=10:${counts.filter((c) => c >= 10).length}`);
 const empty = outline.filter((i) => !result[i.id]).map((i) => i.title);
 if (empty.length) console.log('无题节点: ' + empty.join(' / '));
