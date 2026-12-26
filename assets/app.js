@@ -1022,6 +1022,7 @@
     var S = window.AKIOI_SYLLABUS;
     var set = loadCollapsed();
     set.clear();
+    set.add('root');
     if (S && S.nodes) {
       var seen = {};
       S.nodes.forEach(function (n) {
@@ -1101,6 +1102,8 @@
     });
     root.children.sort(function (a, b) { return (parseInt(a.label, 10) || 0) - (parseInt(b.label, 10) || 0); });
     root.children = root.children.filter(function (ch) { return ch.children.some(function (sb) { return sb.children.length; }); });
+    root.collapsed = collapsed.has('root');
+    var showChapters = root.collapsed ? [] : root.children;
 
     // ---- 布局常量（左→右树） ----
     var PAD = 28, GX = 52, GY = 12;
@@ -1110,7 +1113,7 @@
 
     // 先算子树高度
     var visibleLeaves = [];
-    root.children.forEach(function (ch) {
+    showChapters.forEach(function (ch) {
       var chH = CH;
       if (!ch.collapsed) {
         var h = 0;
@@ -1130,7 +1133,7 @@
     });
 
     // 颜色（按章节）
-    root.children.forEach(function (ch, i) {
+    showChapters.forEach(function (ch, i) {
       ch.hue = Math.round((i * 360) / Math.max(1, root.children.length));
       ch.color = 'hsl(' + ch.hue + ', 68%, 55%)';
       ch.soft = 'hsl(' + ch.hue + ', 68%, 55%, .07)';
@@ -1138,7 +1141,7 @@
 
     // 垂直排布
     var y = PAD;
-    root.children.forEach(function (ch) {
+    showChapters.forEach(function (ch) {
       ch.y = y;
       if (!ch.collapsed) {
         var sy = y;
@@ -1216,10 +1219,21 @@
     rs.setAttribute('class', 'dag-root-s');
     rs.textContent = (S.nodes ? S.nodes.length : all.length) + ' 个知识点';
     rootG.appendChild(rs);
+    var rchev = document.createElementNS(NS, 'text');
+    rchev.setAttribute('x', PAD + RW - 14); rchev.setAttribute('y', rootY + RH / 2 + 5);
+    rchev.setAttribute('text-anchor', 'middle');
+    rchev.setAttribute('class', 'dag-chevron');
+    rchev.textContent = root.collapsed ? '▸' : '▾';
+    rootG.appendChild(rchev);
+    rootG.style.cursor = 'pointer';
+    rootG.addEventListener('click', function (e) { e.stopPropagation(); toggleCollapse('root'); });
+    var rtip = document.createElementNS(NS, 'title');
+    rtip.textContent = root.collapsed ? '展开章节' : '折叠全部章节';
+    rootG.appendChild(rtip);
     gNodes.appendChild(rootG);
 
     // ---- 章节 ----
-    root.children.forEach(function (ch) {
+    showChapters.forEach(function (ch) {
       var cx = PAD + RW + GX;
       gTree.appendChild(makeEdge(PAD + RW, rootY + RH / 2, cx, ch.y + CH / 2, 'dag-edge tree', 'var(--muted)'));
 
@@ -1286,7 +1300,7 @@
     });
 
     // ---- 小节 ----
-    root.children.forEach(function (ch) {
+    showChapters.forEach(function (ch) {
       if (ch.collapsed) return;
       var sx = PAD + RW + GX + CW + GX;
       ch.children.forEach(function (sb) {
@@ -1420,7 +1434,7 @@
     var legend = document.getElementById('dag-legend');
     if (legend) {
       legend.innerHTML = '';
-      root.children.forEach(function (ch) {
+      showChapters.forEach(function (ch) {
         var item = el('span', 'dag-legend-item');
         var dot = el('i');
         dot.style.background = ch.color;
