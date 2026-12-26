@@ -49,8 +49,8 @@ function candidatesFor(item) {
   (nodeTags[item.id] || []).forEach((tid) => {
     (pool[String(tid)] || []).forEach((p) => { if (!seen.has(p.pid)) seen.set(p.pid, p); });
   });
-  const want = Math.max(0, Math.min(7, item.level - 1));
-  return [...seen.values()].sort((a, b) => Math.abs(a.difficulty - want) - Math.abs(b.difficulty - want));
+  // 从易到难挑（暂无评定 difficulty=0 排最后），保证每个节点都有简单题
+  return [...seen.values()].sort((a, b) => (a.difficulty || 99) - (b.difficulty || 99));
 }
 
 // 第一轮：全局唯一，每条最多 10 题
