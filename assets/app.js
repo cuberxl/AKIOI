@@ -946,6 +946,30 @@
 
   /* ================= 图谱：折叠 / 展开 ================= */
 
+  // 文本按宽度折行（CJK 记 1，ASCII 记 0.55）
+  function wrapLabel(text, maxUnits, maxLines) {
+    var lines = [], cur = '', units = 0;
+    for (var i = 0; i < text.length; i++) {
+      var ch = text[i];
+      var u = ch.charCodeAt(0) > 255 ? 1 : 0.55;
+      if (units + u > maxUnits && cur) {
+        lines.push(cur);
+        cur = ''; units = 0;
+        if (lines.length >= maxLines) break;
+        if (ch === ' ') continue;
+      }
+      cur += ch; units += u;
+    }
+    if (cur) lines.push(cur);
+    if (lines.length > maxLines) lines.length = maxLines;
+    var used = lines.join('').length;
+    if (used < text.length && lines.length) {
+      var last = lines[lines.length - 1];
+      lines[lines.length - 1] = last.slice(0, Math.max(0, last.length - 1)) + '…';
+    }
+    return lines;
+  }
+
   var DAG_COLLAPSE_KEY = 'akioi.dag.collapsed.v1';
   var dagCollapsed = null;
 
@@ -1108,7 +1132,7 @@
     // ---- 布局常量（左→右树） ----
     var PAD = 28, GX = 52, GY = 12;
     var RW = 188, RH = 50, CW = 200, CH = 46, SW = 188, SH = 38;
-    var LW = 162, LH = 40, LCOLS = 3, LGX = 8, LGY = 8;
+    var LW = 168, LH = 46, LCOLS = 3, LGX = 8, LGY = 8;
     var NS = 'http://www.w3.org/2000/svg';
 
     // 先算子树高度
@@ -1379,11 +1403,17 @@
       ringFg.setAttribute('transform', 'rotate(-90 ' + cx + ' ' + cy + ')');
       g.appendChild(ringFg);
 
-      var t1 = document.createElementNS(NS, 'text');
-      t1.setAttribute('x', '13'); t1.setAttribute('y', '24');
-      t1.setAttribute('class', 'dag-t');
-      t1.textContent = n.name.length > 9 ? n.name.slice(0, 9) + '…' : n.name;
-      g.appendChild(t1);
+      var lines = wrapLabel(n.name, 11.6, 2);
+      var lineH = 13;
+      var baseY = lines.length > 1 ? 21 : 27;
+      lines.forEach(function (ln, li) {
+        var tx = document.createElementNS(NS, 'text');
+        tx.setAttribute('x', '13');
+        tx.setAttribute('y', String(baseY + li * lineH));
+        tx.setAttribute('class', 'dag-leaf-t');
+        tx.textContent = ln;
+        g.appendChild(tx);
+      });
 
       var tip = document.createElementNS(NS, 'title');
       tip.textContent = n.name + '\n' + n.label + '\n已完成 ' + n.hit + '/' + n.problems.length;
