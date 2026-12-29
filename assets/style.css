@@ -1765,3 +1765,12 @@ body.dag-panel-open .dag-legend { opacity: .25; }
 .dag-node .dag-leaf-t { fill: var(--text); font-size: 12px; font-weight: 600; }
 .dag-node .dag-card-prog { fill: var(--text-2); font-size: 9.5px; }
 .dag-node .dag-card-check { fill: #34d399; font-size: 14px; font-weight: 700; }
+
+/* ---------- 状态色：仿原版（可做=蓝，进行中=琥珀，完成=绿） ---------- */
+.dag-node .dag-box.dag-card { stroke: #38bdf8; stroke-width: 1.5; }
+.dag-node.in-progress .dag-box.dag-card { stroke: #fbbf24; stroke-width: 2; }
+.dag-node.is-full .dag-box.dag-card { stroke: #34d399; stroke-width: 2; }
+[data-theme="dark"] .dag-node.is-full .dag-box.dag-card { fill: #0d1f18; }
+.dag-node .dag-card-id { font-size: 10px; }
+.dag-node .dag-leaf-t { font-size: 13px; }
+.dag-node .dag-card-prog { font-size: 10px; }

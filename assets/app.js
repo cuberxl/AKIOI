@@ -1087,6 +1087,17 @@
 
     var collapsed = loadCollapsed();
 
+    var codeMap = {};
+    (function () {
+      var cnt = {};
+      S.nodes.forEach(function (x) {
+        var m = /^(\d+)/.exec(x.sec || '');
+        var c = m ? m[1] : '0';
+        cnt[c] = (cnt[c] || 0) + 1;
+        codeMap[x.id] = c + '-' + (cnt[c] < 10 ? '0' : '') + cnt[c];
+      });
+    })();
+
     var all = S.nodes.map(function (n) {
       return {
         id: n.id, name: n.title, sub: n.sub, sec: n.sec, level: n.level, phase: n.phase, diff: n.diff,
@@ -1370,7 +1381,7 @@
     // ---- 叶子（仿「信奥通关」原版节点：id 行 + 标题 + 进度 + 完成 ✓） ----
     visibleLeaves.forEach(function (n) {
       var g = document.createElementNS(NS, 'g');
-      g.setAttribute('class', 'dag-node' + (n.pct === 100 ? ' is-full' : ''));
+      g.setAttribute('class', 'dag-node' + (n.pct === 100 ? ' is-full' : (n.pct > 0 ? ' in-progress' : '')));
       g.setAttribute('transform', 'translate(' + n.x + ',' + n.y + ')');
       g.setAttribute('data-id', n.id);
 
@@ -1390,7 +1401,8 @@
       var t0 = document.createElementNS(NS, 'text');
       t0.setAttribute('class', 'dag-card-id');
       t0.setAttribute('x', '14'); t0.setAttribute('y', '15');
-      t0.textContent = n.label;
+      var ly = n.phase === 'B' ? '入门层' : (n.phase === 'P' ? '提高层' : 'NOI层');
+      t0.textContent = (codeMap[n.id] || n.id) + ' · ' + ly;
       g.appendChild(t0);
 
       var lines = wrapLabel(n.name, 11.5, 2);
