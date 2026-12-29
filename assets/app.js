@@ -1132,7 +1132,7 @@
     // ---- 布局常量（左→右树） ----
     var PAD = 28, GX = 52, GY = 12;
     var RW = 188, RH = 50, CW = 200, CH = 46, SW = 188, SH = 38;
-    var LW = 168, LH = 46, LCOLS = 3, LGX = 8, LGY = 8;
+    var LW = 170, LH = 62, LCOLS = 3, LGX = 8, LGY = 8;
     var NS = 'http://www.w3.org/2000/svg';
 
     // 先算子树高度
@@ -1367,53 +1367,56 @@
       });
     });
 
-    // ---- 叶子（紧凑小卡） ----
+    // ---- 叶子（仿「信奥通关」原版节点：id 行 + 标题 + 进度 + 完成 ✓） ----
     visibleLeaves.forEach(function (n) {
       var g = document.createElementNS(NS, 'g');
-      g.setAttribute('class', 'dag-node');
+      g.setAttribute('class', 'dag-node' + (n.pct === 100 ? ' is-full' : ''));
       g.setAttribute('transform', 'translate(' + n.x + ',' + n.y + ')');
       g.setAttribute('data-id', n.id);
 
       var rect = document.createElementNS(NS, 'rect');
+      rect.setAttribute('class', 'dag-box dag-card');
       rect.setAttribute('width', n.w); rect.setAttribute('height', n.h);
-      rect.setAttribute('rx', '9');
-      rect.setAttribute('class', 'dag-box' + (n.pct === 100 ? ' is-full' : ''));
-      rect.setAttribute('stroke', n.color);
-      rect.setAttribute('stroke-opacity', (0.18 + 0.82 * (n.pct / 100)).toFixed(2));
+      rect.setAttribute('rx', '10');
       g.appendChild(rect);
 
       var bar = document.createElementNS(NS, 'rect');
       bar.setAttribute('class', 'dag-bar-accent');
-      bar.setAttribute('width', '5'); bar.setAttribute('height', n.h - 10);
-      bar.setAttribute('x', '0'); bar.setAttribute('y', '5'); bar.setAttribute('rx', '2.5');
+      bar.setAttribute('width', '5'); bar.setAttribute('height', n.h - 12);
+      bar.setAttribute('x', '0'); bar.setAttribute('y', '6'); bar.setAttribute('rx', '3');
       bar.setAttribute('fill', n.color);
       g.appendChild(bar);
 
-      var R = 8, C = 2 * Math.PI * R, cx = n.w - 16, cy = n.h / 2;
-      var ringBg = document.createElementNS(NS, 'circle');
-      ringBg.setAttribute('cx', cx); ringBg.setAttribute('cy', cy); ringBg.setAttribute('r', R);
-      ringBg.setAttribute('class', 'dag-ring-bg');
-      g.appendChild(ringBg);
-      var ringFg = document.createElementNS(NS, 'circle');
-      ringFg.setAttribute('cx', cx); ringFg.setAttribute('cy', cy); ringFg.setAttribute('r', R);
-      ringFg.setAttribute('class', 'dag-ring-fg');
-      ringFg.setAttribute('stroke', n.pct === 100 ? '#10b981' : n.color);
-      ringFg.setAttribute('stroke-dasharray', C.toFixed(2));
-      ringFg.setAttribute('stroke-dashoffset', (C * (1 - n.pct / 100)).toFixed(2));
-      ringFg.setAttribute('transform', 'rotate(-90 ' + cx + ' ' + cy + ')');
-      g.appendChild(ringFg);
+      var t0 = document.createElementNS(NS, 'text');
+      t0.setAttribute('class', 'dag-card-id');
+      t0.setAttribute('x', '14'); t0.setAttribute('y', '15');
+      t0.textContent = n.label;
+      g.appendChild(t0);
 
-      var lines = wrapLabel(n.name, 11.6, 2);
-      var lineH = 13;
-      var baseY = lines.length > 1 ? 21 : 27;
+      var lines = wrapLabel(n.name, 11.5, 2);
       lines.forEach(function (ln, li) {
         var tx = document.createElementNS(NS, 'text');
-        tx.setAttribute('x', '13');
-        tx.setAttribute('y', String(baseY + li * lineH));
         tx.setAttribute('class', 'dag-leaf-t');
+        tx.setAttribute('x', '14');
+        tx.setAttribute('y', String(30 + li * 13));
         tx.textContent = ln;
         g.appendChild(tx);
       });
+
+      var tp = document.createElementNS(NS, 'text');
+      tp.setAttribute('class', 'dag-card-prog');
+      tp.setAttribute('x', '14');
+      tp.setAttribute('y', String(n.h - 5));
+      tp.textContent = n.hit + '/' + n.problems.length + ' 题';
+      g.appendChild(tp);
+
+      if (n.pct === 100) {
+        var tc = document.createElementNS(NS, 'text');
+        tc.setAttribute('class', 'dag-card-check');
+        tc.setAttribute('x', String(n.w - 16)); tc.setAttribute('y', '34');
+        tc.textContent = '✓';
+        g.appendChild(tc);
+      }
 
       var tip = document.createElementNS(NS, 'title');
       tip.textContent = n.name + '\n' + n.label + '\n已完成 ' + n.hit + '/' + n.problems.length;

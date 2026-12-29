@@ -1756,3 +1756,12 @@ body.dag-panel-open .dag-legend { opacity: .25; }
 
 /* ---------- 叶子卡片文字：更小 + 折行 ---------- */
 .dag-leaf-t { fill: var(--text); font-size: 11px; font-weight: 600; }
+
+/* ---------- 节点卡片：仿「信奥通关」原版 ---------- */
+.dag-node .dag-box.dag-card { fill: var(--card); stroke: var(--muted); stroke-width: 1.5; stroke-opacity: 1; transition: filter .15s; }
+.dag-node:hover .dag-box.dag-card { filter: brightness(1.18); }
+.dag-node.is-full .dag-box.dag-card { stroke: #34d399; stroke-width: 2; }
+.dag-node .dag-card-id { fill: var(--muted); font-size: 9.5px; font-weight: 600; }
+.dag-node .dag-leaf-t { fill: var(--text); font-size: 12px; font-weight: 600; }
+.dag-node .dag-card-prog { fill: var(--text-2); font-size: 9.5px; }
+.dag-node .dag-card-check { fill: #34d399; font-size: 14px; font-weight: 700; }

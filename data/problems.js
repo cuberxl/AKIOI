@@ -2,7 +2,7 @@
 window.AKIOI_DATA = {
   "site": "AKIOI",
   "title": "AKIOI · 洛谷题单",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "total": 2824,
   "chapters": [
     {
